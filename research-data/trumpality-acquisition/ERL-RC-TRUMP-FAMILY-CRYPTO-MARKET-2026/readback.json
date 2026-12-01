@@ -2,7 +2,7 @@
   "append_only_verified": true,
   "finding_authorized": false,
   "group_id": "ERL-RC-TRUMP-FAMILY-CRYPTO-MARKET-2026",
-  "intake_cycles": 201,
+  "intake_cycles": 202,
   "pending_candidate_count": 838,
   "pending_sha256": "93407cfc1d982ca8b7e29469cc13f45345a961c6b8bf4c68bc5a6a7aa121e2a6",
   "producer_commits": [
@@ -206,7 +206,8 @@
     "4184746d62efe7240e418bf6465f24a9edec2afa",
     "4184746d62efe7240e418bf6465f24a9edec2afa",
     "4184746d62efe7240e418bf6465f24a9edec2afa",
-    "4184746d62efe7240e418bf6465f24a9edec2afa"
+    "4184746d62efe7240e418bf6465f24a9edec2afa",
+    "9caabe7bfd86d2a54856056caefeb3589f591acf"
   ],
   "publication_authorized": false,
   "scan_record_count": 188445,
