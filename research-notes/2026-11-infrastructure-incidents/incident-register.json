@@ -632,7 +632,15 @@
       "ai_role": "NOT_ESTABLISHED_BY_THIS_INTAKE",
       "shared_cause": "NOT_ESTABLISHED_BY_THIS_INTAKE",
       "finding_authorized": false,
-      "publication_authorized": false
+      "publication_authorized": false,
+      "evidence_updates": [
+        {
+          "date": "2026-12-02",
+          "posture": "PRIMARY_ORDER_RETRIEVED_DEADLINE_AND_SCOPE_CORRECTED",
+          "statement": "EO 14434 is authenticated. Section 3(a) uses existing statutory AI scope; section 3(b) requires proposed text to the President within 60 days. An adopted replacement definition on November 28 was not established.",
+          "decision_note": "research-notes/2026-11-infrastructure-incidents/market-timeline-2026-12-02/SI_AI_DECISION_RECONSTRUCTION_2026-12-02.md"
+        }
+      ]
     },
     {
       "id": "NOV26-023",
@@ -980,6 +988,113 @@
       "shared_cause": "NOT_ESTABLISHED_BY_THIS_INTAKE",
       "finding_authorized": false,
       "publication_authorized": false
+    },
+    {
+      "id": "NOV26-035",
+      "title": "Unified NVIDIA/outages/Iran/market timeline package",
+      "record_class": "AUTHORED_MARKET_CHRONOLOGY_ATTACHMENT",
+      "event_date": "2026-12-02",
+      "event_time_utc": null,
+      "first_public_report_date": "2026-12-02",
+      "evidence_posture": "SOURCE_BOUNDED_RESEARCH_INTAKE",
+      "source_bounded_statement": "Owner authorized filing of the original timeline ZIP: 37 event entries, 31 instruments and daily prices through December 1. Correlation and timing remain descriptive.",
+      "sources": [
+        {
+          "url": "https://github.com/StegVerse-Labs/Executive_Rhetoric_Ledger/blob/main/research-notes/2026-11-infrastructure-incidents/market-timeline-2026-12-02/NVIDIA_Outages_Iran_Market_Timeline_2026-12-02.zip",
+          "source_bytes_custodied": false
+        }
+      ],
+      "unknowns_and_next_evidence": [
+        "Independent review; longer control window and exact intraday first-public timestamps; retain rolling-versus-fixed futures and disclosure-versus-occurrence distinctions."
+      ],
+      "actor_attribution": "NOT_ESTABLISHED_BY_THIS_INTAKE",
+      "ai_role": "RETAIN_CASE_SPECIFIC_SOURCE_POSTURE",
+      "shared_cause": "NOT_ESTABLISHED_BY_THIS_INTAKE",
+      "finding_authorized": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "NOV26-036",
+      "title": "EO 14434 decision, statutory scope and November 28 submission deadline",
+      "record_class": "PRIMARY_EXECUTIVE_ORDER_WITH_DEADLINE_RECONSTRUCTION",
+      "event_date": "2026-09-29",
+      "event_time_utc": null,
+      "first_public_report_date": "2026-09-29",
+      "evidence_posture": "SOURCE_BOUNDED_RESEARCH_INTAKE",
+      "source_bounded_statement": "The EO directs executive terminology substitution, initially uses the existing statutory AI scope, and requires proposed legislative text to the President within 60 days. November 28 is the calculated submission deadline, not automatic enactment.",
+      "sources": [
+        {
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/",
+          "source_bytes_custodied": false
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600656/html/DCPD-202600656.htm",
+          "source_bytes_custodied": false
+        }
+      ],
+      "unknowns_and_next_evidence": [
+        "Obtain APST transmittal and actual proposed language, any successor instrument and publication date; no public record located is not proof that no internal submission occurred."
+      ],
+      "actor_attribution": "NOT_ESTABLISHED_BY_THIS_INTAKE",
+      "ai_role": "RETAIN_CASE_SPECIFIC_SOURCE_POSTURE",
+      "shared_cause": "NOT_ESTABLISHED_BY_THIS_INTAKE",
+      "finding_authorized": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "NOV26-037",
+      "title": "Pre-deadline agency implementation and November 28 SEC intention",
+      "record_class": "IMPLEMENTATION_CHRONOLOGY_AND_REPORTED_FUTURE_INTENT",
+      "event_date": "2026-11-28",
+      "event_time_utc": null,
+      "first_public_report_date": "2026-11-28",
+      "evidence_posture": "SOURCE_BOUNDED_RESEARCH_INTAKE",
+      "source_bounded_statement": "Treasury's October proposal and BIS's November announcement/effective rule show earlier SI terminology uptake. Bloomberg reports a November 28 Trump statement about a future SEC terminology mandate; adopted rule text was not located in this review.",
+      "sources": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-26/html/2026-21786.htm",
+          "source_bytes_custodied": false
+        },
+        {
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-19/html/2026-23529.htm",
+          "source_bytes_custodied": false
+        },
+        {
+          "url": "https://ca.finance.yahoo.com/news/trump-says-sec-plans-mandate-203825733.html",
+          "source_bytes_custodied": false
+        },
+        {
+          "url": "https://www.sec.gov/newsroom/podcasts/material-matters-sec-chairman-paul-atkins/director-david-woodcock-back-basics-sec-enforcement",
+          "source_bytes_custodied": false
+        }
+      ],
+      "unknowns_and_next_evidence": [
+        "Custody original post; locate actual SEC rule/guidance and exact affected persons/obligations; do not treat older agency adoption as newly imposed Nov 28."
+      ],
+      "actor_attribution": "NOT_ESTABLISHED_BY_THIS_INTAKE",
+      "ai_role": "RETAIN_CASE_SPECIFIC_SOURCE_POSTURE",
+      "shared_cause": "NOT_ESTABLISHED_BY_THIS_INTAKE",
+      "finding_authorized": false,
+      "publication_authorized": false
+    },
+    {
+      "id": "NOV26-038",
+      "title": "Owner hypothesis connecting outages to breaches or SI/AI implementation",
+      "record_class": "OWNER_CAUSAL_HYPOTHESIS_NOT_A_FINDING",
+      "event_date": "2026-12-02",
+      "event_time_utc": null,
+      "first_public_report_date": "2026-12-02",
+      "evidence_posture": "SOURCE_BOUNDED_RESEARCH_INTAKE",
+      "source_bounded_statement": "Owner says: I suspect the outages are either actual external breaches or related to the Nov 28 SI/AI decisions.",
+      "sources": [],
+      "unknowns_and_next_evidence": [
+        "Test separately against forensic intrusion dates and agency/vendor change-management records; preserve the hypothesis's stated uncertainty and consider concurrent technical explanations."
+      ],
+      "actor_attribution": "NOT_ESTABLISHED_BY_THIS_INTAKE",
+      "ai_role": "RETAIN_CASE_SPECIFIC_SOURCE_POSTURE",
+      "shared_cause": "NOT_ESTABLISHED_BY_THIS_INTAKE",
+      "finding_authorized": false,
+      "publication_authorized": false
     }
   ],
   "completion": {
@@ -1014,6 +1129,19 @@
         "NOV26-018"
       ],
       "reason": "Owner supplied Forbes article; traced CIA AI-attribution reporting, official ARTEX advisory, and directly relevant adjacent sources."
+    },
+    {
+      "date": "2026-12-02",
+      "record_ids": [
+        "NOV26-035",
+        "NOV26-036",
+        "NOV26-037",
+        "NOV26-038"
+      ],
+      "updated_records": [
+        "NOV26-022"
+      ],
+      "reason": "Owner requested exact timeline attachment and actual SI/AI decision reconstruction."
     }
   ]
 }

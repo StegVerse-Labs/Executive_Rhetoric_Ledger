@@ -6,7 +6,7 @@
 - Activation group: `ERL-RC-CYBER-SABOTAGE-LINEAGE-2026`.
 - Umbrella owner: [ERL #63](https://github.com/StegVerse-Labs/Executive_Rhetoric_Ledger/issues/63).
 - Bounded intake owner: [ERL #269](https://github.com/StegVerse-Labs/Executive_Rhetoric_Ledger/issues/269).
-- Current canonical aggregate read: generation 326. No incident-specific canonical Goal Task ID or COSV was found. Do not self-allocate one.
+- Current canonical aggregate read: generation 354. No incident-specific canonical Goal Task ID or COSV was found. Do not self-allocate one.
 - Existing `SS-EVIDENCE-COMPARISON-001` / COSV `40000100100000` is the verified ERL/KV storage-contract reference, not a new incident execution claim.
 - Repository authority: `ERL_MIRROR_HANDOFF.md`; source-storage contract: `docs/ERL_KV_STORAGE_MIRROR_HANDOFF.md`.
 - Authorization: owner asked “Please enter them.” after the coverage audit. This grants bounded repository intake; findings and publication remain separate.
@@ -14,7 +14,7 @@
 ## Filed artifacts
 
 - `research-notes/2026-11-infrastructure-incidents/README.md`: coverage inventory and continuation.
-- `research-notes/2026-11-infrastructure-incidents/incident-register.json`: 29 separately typed incident, context, warning, response and hypothesis records, with source URLs and exact next evidence.
+- `research-notes/2026-11-infrastructure-incidents/incident-register.json`: 38 separately typed incident, context, warning, response and hypothesis records, with source URLs and exact next evidence.
 - `coordination/2026-11-infrastructure-intake-owner-reconciliation.json`: non-authorizing owner reconciliation request.
 - Existing cyber candidate and activation registry link this bounded intake; no duplicate research candidate group is created.
 
@@ -56,3 +56,10 @@ The register now contains **30 records**, preserving the initial 29 unchanged. N
 The Forbes link adds incident-specific ARTEX reporting for the existing CIA/ODNI intrusion entry, including reported NGA impact. NOV26-010 retains its earlier state plus an evidence update; it is not counted as a new breach. NOV26-018 now links the official November 13 FBI FLASH-20261113-001, whose text uses both AI/LLM and SI terminology. No legal terminology change is inferred from that wording.
 
 Four new source records cover that attribution report, the separately reported Cloud One intrusion, the WSJ maritime-cyber lead, and Signal's first-party agent-access policy. The register now contains **34 records**. Counts include reports, warnings, responses and hypotheses as well as incidents; they are not a count of independent attacks. Forbes/NYT source dependence, CNN suspicion, agency data classifications, publication/update dates and unresolved relationships remain explicit. Existing records are preserved; source custody and independent review remain pending.
+
+
+## December 2 — unified market timeline and SI/AI decision reconstruction
+
+Owner-authorized filing retains the [original ZIP](../research-notes/2026-11-infrastructure-incidents/market-timeline-2026-12-02/NVIDIA_Outages_Iran_Market_Timeline_2026-12-02.zip) and a [decision reconstruction](../research-notes/2026-11-infrastructure-incidents/market-timeline-2026-12-02/SI_AI_DECISION_RECONSTRUCTION_2026-12-02.md). The unchanged ZIP holds the 37-entry/31-instrument analysis; its SHA-256 is `18d810fc3530a4b5d535a97f08dff495d29a9ea172dabe7c0d3cdcb0ccec9b29`. The incident register now contains **38 typed records**, preserving the prior 34 and appending evidence to NOV26-022.
+
+EO 14434's September 29 directive and initial statutory scope are now authenticated. November 28 was a proposed-legislation submission deadline to the President, not an automatic new definition. Pre-deadline agency implementation and the reported November 28 SEC intention are recorded separately. The owner's breach-or-implementation hypothesis remains a hypothesis requiring incident-specific forensic and change-management evidence. No successor definition, independent review or sovereign custody is claimed. Generation 354 still supplies no incident-specific canonical Goal/COSV; bounded owner #269 and existing owner-reconciliation request remain the continuation surfaces.
