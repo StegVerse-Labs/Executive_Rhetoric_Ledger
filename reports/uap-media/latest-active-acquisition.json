@@ -14,7 +14,7 @@
   "results": [
     {
       "receipt": "assessments/uap-media/evidence/official-records/UAP-OFFICIAL-NASA-STUDY-2023.native.receipt.json",
-      "sha256": "235b3cd77d079d6c2aad5f90ddd169bed3aaf3896f32dfda64114f75663deada",
+      "sha256": "5fde534cadea1b9898315254a287e12a60ba443ce3cace437708deda0ae114c0",
       "source_id": "UAP-OFFICIAL-NASA-STUDY-2023",
       "status": "COMPLETE"
     },
@@ -37,15 +37,14 @@
     },
     {
       "receipt": "assessments/uap-media/evidence/media-primary/UAP-MEDIA-NETFLIX-ENCOUNTERS-2023.native.receipt.json",
-      "sha256": "f4072d67f7aca67a3eb60c67dcd2a01ec036957a39fcd3eaf48001143c426d89",
+      "sha256": "f408e04740b1f3622ef63f867305abbeb3c86ee197bcadd0ed8499aa9b68cb8d",
       "source_id": "UAP-MEDIA-NETFLIX-ENCOUNTERS-2023",
       "status": "COMPLETE"
     },
     {
-      "receipt": "assessments/uap-media/evidence/media-primary/UAP-MEDIA-NETFLIX-INVESTIGATION-ALIEN-2024.native.receipt.json",
-      "sha256": "7961fb336b714eb79178cbbbb213fa459d01020f1b56cbd2ef3aa3eb95607204",
+      "error": "public source transport incomplete after 3 attempts: IncompleteRead: IncompleteRead(2047589 bytes read)",
       "source_id": "UAP-MEDIA-NETFLIX-INVESTIGATION-ALIEN-2024",
-      "status": "COMPLETE"
+      "status": "RETRY"
     }
   ]
 }
