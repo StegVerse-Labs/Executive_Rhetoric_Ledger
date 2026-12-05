@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_FB00FCA0957E14CC",
+  "byte_length": 106379,
+  "candidate_path": "discovery_candidates/2026-12-05/CAND-ABC335F3ED9F955A5A9C.json",
+  "capture_id": "CAP-ABC335F3ED9F955A5A9C",
+  "capture_status": "captured",
+  "captured_at": "2026-12-05T12:23:08Z",
+  "content_sha256": "abc335f3ed9f955a5a9c7331dc463ac4a733f43b4d8269f0f45f5f663919270d",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-05/abc335f3ed9f955a5a9c7331dc463ac4a733f43b4d8269f0f45f5f663919270d.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/ice-boston-arrests-criminal-alien-felon-dominican-republic"
+}

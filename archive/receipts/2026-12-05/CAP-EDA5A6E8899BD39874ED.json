@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_631040680F8F80A7",
+  "byte_length": 108418,
+  "candidate_path": "discovery_candidates/2026-12-05/CAND-EDA5A6E8899BD39874ED.json",
+  "capture_id": "CAP-EDA5A6E8899BD39874ED",
+  "capture_status": "captured",
+  "captured_at": "2026-12-05T12:23:08Z",
+  "content_sha256": "eda5a6e8899bd39874eda8a6b77a19ab3b22b73901e9fc9f93242b59f9d6b56a",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-05/eda5a6e8899bd39874eda8a6b77a19ab3b22b73901e9fc9f93242b59f9d6b56a.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/ice-miami-arrests-venezuelan-criminal-illegal-alien-convicted-narcotics-crimes"
+}

@@ -1,0 +1,14 @@
+{
+  "adapter_id": "WBTV_REISINI_ROOS_OPERATION_CHARLOTTES_WEB",
+  "byte_length": 210178,
+  "candidate_path": "discovery_candidates/2026-12-05/CAND-1315D011F20D896257E8.json",
+  "capture_id": "CAP-1315D011F20D896257E8",
+  "capture_status": "captured",
+  "captured_at": "2026-12-05T12:23:08Z",
+  "content_sha256": "1315d011f20d896257e828e1713b606e42a27178af420e0d2b2394b8b25cb9c1",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-05/1315d011f20d896257e828e1713b606e42a27178af420e0d2b2394b8b25cb9c1.html",
+  "review_status": "candidate-review-required",
+  "source_class": "local-reporting",
+  "source_uri": "https://www.wbtv.com/2026/07/22/charlotte-women-file-claims-notice-against-us-government-after-arrest-during-operation-charlottes-web/"
+}

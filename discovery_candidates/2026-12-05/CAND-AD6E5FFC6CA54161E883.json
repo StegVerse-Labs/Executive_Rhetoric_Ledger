@@ -1,0 +1,15 @@
+{
+  "automation_authority": {
+    "captured": true,
+    "promoted": false,
+    "proposed": true
+  },
+  "candidate_id": "CAND-AD6E5FFC6CA54161E883",
+  "candidate_status": "candidate-review-required",
+  "claimed_use": "discovery-candidate",
+  "content_sha256": "ad6e5ffc6ca54161e88335fee9256e4b5a235c023d4ba3d7fd7894db5fe863a9",
+  "normalized_payload": null,
+  "review_notes": "Capture proves retained source content and provenance only; it does not establish truth or final ledger classification.",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/ice-washington-dc-arrests-afghani-criminal-alien-convicted-felony-abduction"
+}

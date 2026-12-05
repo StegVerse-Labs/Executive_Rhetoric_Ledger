@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_1E2217DF3E3F7F46",
+  "byte_length": 105714,
+  "candidate_path": "discovery_candidates/2026-12-05/CAND-4153E01802DCD7131CB9.json",
+  "capture_id": "CAP-4153E01802DCD7131CB9",
+  "capture_status": "captured",
+  "captured_at": "2026-12-05T12:23:08Z",
+  "content_sha256": "4153e01802dcd7131cb958acbb6f9a9a94c9f018d292d91d0b5c90857d12de22",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-05/4153e01802dcd7131cb958acbb6f9a9a94c9f018d292d91d0b5c90857d12de22.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/ice-arrests-convicted-sex-criminal-who-victimized-child-utah"
+}

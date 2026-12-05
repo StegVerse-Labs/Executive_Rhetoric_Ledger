@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_7497DEA50CB7312D",
+  "byte_length": 106707,
+  "candidate_path": "discovery_candidates/2026-12-05/CAND-8AD12FB6B4A3034BB97E.json",
+  "capture_id": "CAP-8AD12FB6B4A3034BB97E",
+  "capture_status": "captured",
+  "captured_at": "2026-12-05T12:23:08Z",
+  "content_sha256": "8ad12fb6b4a3034bb97ec9efc1e5c443da8e7bf65157976f917ab79876fc61ff",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-05/8ad12fb6b4a3034bb97ec9efc1e5c443da8e7bf65157976f917ab79876fc61ff.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/ice-hsi-los-angeles-arrests-mexican-national-voting-illegally"
+}

@@ -1,0 +1,650 @@
+{
+  "automation_authority": {
+    "may_assert_causation": false,
+    "may_assert_identity": false,
+    "may_link": true,
+    "may_publish": false
+  },
+  "edges": [
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-063D46A7646DD147F528",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-2F645CCBEEE128339DFA",
+      "target": "CLUSTER-AE5CFF3D98C2CCF02917"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-077756BD638195C371EA",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-5292956E94B9C231A04F",
+      "target": "CLUSTER-2F1D399969551DC7B336"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-2AC4C8FE39AC78D0B300",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-4153E01802DCD7131CB9",
+      "target": "CLUSTER-3889B7038D0D36B12243"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-2B401C57ECE17C09A98A",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-8AD12FB6B4A3034BB97E",
+      "target": "CLUSTER-0C8280AA0F99702D305A"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-2FBBE8585E7577FA018A",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-1152B6EFF359820A2394",
+      "target": "CLUSTER-696945D4E380BFAE8370"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-34D4A05279D39392C9AF",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-81D4DA2109DC2E9DF46D",
+      "target": "CLUSTER-B4DA0C734F2C8400B198"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-36E62DE8FAB76F4F540C",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-F524DD505B27392F0C0C",
+      "target": "CLUSTER-815370127587A9342432"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-3CDE37EB1F9D9550C34A",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-4F26E9E392ADA8B6AAA9",
+      "target": "CLUSTER-6D8BFED1A29FDAEFA097"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-3E9C0CC47EEE10987A8F",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-7F80B0EC93FCA0CC2676",
+      "target": "CLUSTER-D6DAFBF376BD03E1FFB5"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-40D304F8E051C68DD53E",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-5D3A12541FA4785388E6",
+      "target": "CLUSTER-E67FD0A17AE02A8E2E51"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-43C34A181E538B006ACA",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-ABC335F3ED9F955A5A9C",
+      "target": "CLUSTER-DC83767C9F0D57CFBF3B"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-5219DA7BFFF41D6709A3",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-1315D011F20D896257E8",
+      "target": "CLUSTER-0B776071E25D216AABD1"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-601377FA42EF0F6F70C7",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-AD6E5FFC6CA54161E883",
+      "target": "CLUSTER-6D13E8B90237E486E13D"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-617A8B3A3ADE985922AE",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-13087C57D1B3915D3FF0",
+      "target": "CLUSTER-3E51F7BF248602DFA6E0"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-653224CFB46E070031C2",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-D9A54AD35F6BFDE8F5C8",
+      "target": "CLUSTER-5182B59FEA4DC415C1F2"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-699B82A1BE52CCEA16C1",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-9A9678EAF5349ACE3801",
+      "target": "CLUSTER-9818657D44BD11425FBE"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-75109C3308E561E50A15",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-2EA841FA123984717974",
+      "target": "CLUSTER-AA363DBD1E7177061B8D"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-76BEB5CA96FD46180678",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-3C764F82D8C2E6954EA8",
+      "target": "CLUSTER-8E4E6FB192F2315E7290"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-918598AFE4B0B4BC1DD3",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-0FEB837DD17E9B0182A7",
+      "target": "CLUSTER-668CC3F64E89B56AA1AE"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 0.7333333333333333,
+      "edge_id": "EDGE-9DCCCA02ECAB3F2082E6",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-0F3AF283716033428C78",
+      "target": "CLUSTER-9A00BD384547457065C5"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 0.8,
+      "edge_id": "EDGE-C2081F4D6918851E4E45",
+      "evidence_basis": "normalized payload title or fixture identifier",
+      "relationship_type": "topical-overlap",
+      "review_status": "edge-review-required",
+      "source": "CAND-1152B6EFF359820A2394",
+      "target": "TOPIC-4839A663BD02E7A5EC45"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-DA909DE0BA4CD934E7EF",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-1172F59A94F3C9558105",
+      "target": "CLUSTER-E60A3B7CD14B93507952"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 0.7333333333333333,
+      "edge_id": "EDGE-DF12C03A034D583F0F69",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-EE75177E498FD870507C",
+      "target": "CLUSTER-9A00BD384547457065C5"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-E01304F812AACB8263B9",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-13CF9AF1E9809A630C82",
+      "target": "CLUSTER-B485152DA1792FC2D302"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-E4EEA180B16FBD3BC876",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-F0D143374946E44ACAB8",
+      "target": "CLUSTER-290B2AB8568EF034E234"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-F3430B4328F0AB18DB02",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-23FBB47E282937E2B43D",
+      "target": "CLUSTER-905DC294DA0EDAD46FC4"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-F3BF86EB1415A5E72D57",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-EDA5A6E8899BD39874ED",
+      "target": "CLUSTER-3AFF938E8764317A0D11"
+    },
+    {
+      "causation_asserted": false,
+      "confidence": 1.0,
+      "edge_id": "EDGE-F4E7574C4A60E698741B",
+      "evidence_basis": "normalized-token-jaccard",
+      "relationship_type": "member-of-cluster",
+      "review_status": "edge-review-required",
+      "source": "CAND-9AF9AF0DDAB88B87EE6E",
+      "target": "CLUSTER-4070B2C9D587626A837E"
+    }
+  ],
+  "generated_from": [
+    "incident_clusters/generated.json",
+    "discovery_candidates/2026-07-20/CAND-1152B6EFF359820A2394.json",
+    "discovery_candidates/2026-12-05/CAND-0F3AF283716033428C78.json",
+    "discovery_candidates/2026-12-05/CAND-0FEB837DD17E9B0182A7.json",
+    "discovery_candidates/2026-12-05/CAND-1152B6EFF359820A2394.json",
+    "discovery_candidates/2026-12-05/CAND-1172F59A94F3C9558105.json",
+    "discovery_candidates/2026-12-05/CAND-13087C57D1B3915D3FF0.json",
+    "discovery_candidates/2026-12-05/CAND-1315D011F20D896257E8.json",
+    "discovery_candidates/2026-12-05/CAND-13CF9AF1E9809A630C82.json",
+    "discovery_candidates/2026-12-05/CAND-23FBB47E282937E2B43D.json",
+    "discovery_candidates/2026-12-05/CAND-2EA841FA123984717974.json",
+    "discovery_candidates/2026-12-05/CAND-2F645CCBEEE128339DFA.json",
+    "discovery_candidates/2026-12-05/CAND-3C764F82D8C2E6954EA8.json",
+    "discovery_candidates/2026-12-05/CAND-4153E01802DCD7131CB9.json",
+    "discovery_candidates/2026-12-05/CAND-4F26E9E392ADA8B6AAA9.json",
+    "discovery_candidates/2026-12-05/CAND-5292956E94B9C231A04F.json",
+    "discovery_candidates/2026-12-05/CAND-5D3A12541FA4785388E6.json",
+    "discovery_candidates/2026-12-05/CAND-7F80B0EC93FCA0CC2676.json",
+    "discovery_candidates/2026-12-05/CAND-81D4DA2109DC2E9DF46D.json",
+    "discovery_candidates/2026-12-05/CAND-8AD12FB6B4A3034BB97E.json",
+    "discovery_candidates/2026-12-05/CAND-9A9678EAF5349ACE3801.json",
+    "discovery_candidates/2026-12-05/CAND-9AF9AF0DDAB88B87EE6E.json",
+    "discovery_candidates/2026-12-05/CAND-ABC335F3ED9F955A5A9C.json",
+    "discovery_candidates/2026-12-05/CAND-AD6E5FFC6CA54161E883.json",
+    "discovery_candidates/2026-12-05/CAND-D9A54AD35F6BFDE8F5C8.json",
+    "discovery_candidates/2026-12-05/CAND-EDA5A6E8899BD39874ED.json",
+    "discovery_candidates/2026-12-05/CAND-EE75177E498FD870507C.json",
+    "discovery_candidates/2026-12-05/CAND-F0D143374946E44ACAB8.json",
+    "discovery_candidates/2026-12-05/CAND-F524DD505B27392F0C0C.json"
+  ],
+  "graph_id": "GRAPH-E61E074A3B1CDC30C322",
+  "graph_status": "candidate-graph",
+  "nodes": [
+    {
+      "label": "CAND-0F3AF283716033428C78",
+      "node_id": "CAND-0F3AF283716033428C78",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-0FEB837DD17E9B0182A7",
+      "node_id": "CAND-0FEB837DD17E9B0182A7",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "Reported DHS and FBI accountability-chain sequence",
+      "node_id": "CAND-1152B6EFF359820A2394",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-1172F59A94F3C9558105",
+      "node_id": "CAND-1172F59A94F3C9558105",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-13087C57D1B3915D3FF0",
+      "node_id": "CAND-13087C57D1B3915D3FF0",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-1315D011F20D896257E8",
+      "node_id": "CAND-1315D011F20D896257E8",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-13CF9AF1E9809A630C82",
+      "node_id": "CAND-13CF9AF1E9809A630C82",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-23FBB47E282937E2B43D",
+      "node_id": "CAND-23FBB47E282937E2B43D",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-2EA841FA123984717974",
+      "node_id": "CAND-2EA841FA123984717974",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-2F645CCBEEE128339DFA",
+      "node_id": "CAND-2F645CCBEEE128339DFA",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-3C764F82D8C2E6954EA8",
+      "node_id": "CAND-3C764F82D8C2E6954EA8",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-4153E01802DCD7131CB9",
+      "node_id": "CAND-4153E01802DCD7131CB9",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-4F26E9E392ADA8B6AAA9",
+      "node_id": "CAND-4F26E9E392ADA8B6AAA9",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-5292956E94B9C231A04F",
+      "node_id": "CAND-5292956E94B9C231A04F",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-5D3A12541FA4785388E6",
+      "node_id": "CAND-5D3A12541FA4785388E6",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-7F80B0EC93FCA0CC2676",
+      "node_id": "CAND-7F80B0EC93FCA0CC2676",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-81D4DA2109DC2E9DF46D",
+      "node_id": "CAND-81D4DA2109DC2E9DF46D",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-8AD12FB6B4A3034BB97E",
+      "node_id": "CAND-8AD12FB6B4A3034BB97E",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-9A9678EAF5349ACE3801",
+      "node_id": "CAND-9A9678EAF5349ACE3801",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-9AF9AF0DDAB88B87EE6E",
+      "node_id": "CAND-9AF9AF0DDAB88B87EE6E",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-ABC335F3ED9F955A5A9C",
+      "node_id": "CAND-ABC335F3ED9F955A5A9C",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-AD6E5FFC6CA54161E883",
+      "node_id": "CAND-AD6E5FFC6CA54161E883",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-D9A54AD35F6BFDE8F5C8",
+      "node_id": "CAND-D9A54AD35F6BFDE8F5C8",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-EDA5A6E8899BD39874ED",
+      "node_id": "CAND-EDA5A6E8899BD39874ED",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-EE75177E498FD870507C",
+      "node_id": "CAND-EE75177E498FD870507C",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-F0D143374946E44ACAB8",
+      "node_id": "CAND-F0D143374946E44ACAB8",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CAND-F524DD505B27392F0C0C",
+      "node_id": "CAND-F524DD505B27392F0C0C",
+      "node_type": "candidate",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-0B776071E25D216AABD1",
+      "node_id": "CLUSTER-0B776071E25D216AABD1",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-0C8280AA0F99702D305A",
+      "node_id": "CLUSTER-0C8280AA0F99702D305A",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-290B2AB8568EF034E234",
+      "node_id": "CLUSTER-290B2AB8568EF034E234",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-2F1D399969551DC7B336",
+      "node_id": "CLUSTER-2F1D399969551DC7B336",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-3889B7038D0D36B12243",
+      "node_id": "CLUSTER-3889B7038D0D36B12243",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-3AFF938E8764317A0D11",
+      "node_id": "CLUSTER-3AFF938E8764317A0D11",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-3E51F7BF248602DFA6E0",
+      "node_id": "CLUSTER-3E51F7BF248602DFA6E0",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-4070B2C9D587626A837E",
+      "node_id": "CLUSTER-4070B2C9D587626A837E",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-5182B59FEA4DC415C1F2",
+      "node_id": "CLUSTER-5182B59FEA4DC415C1F2",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-668CC3F64E89B56AA1AE",
+      "node_id": "CLUSTER-668CC3F64E89B56AA1AE",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-696945D4E380BFAE8370",
+      "node_id": "CLUSTER-696945D4E380BFAE8370",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-6D13E8B90237E486E13D",
+      "node_id": "CLUSTER-6D13E8B90237E486E13D",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-6D8BFED1A29FDAEFA097",
+      "node_id": "CLUSTER-6D8BFED1A29FDAEFA097",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-815370127587A9342432",
+      "node_id": "CLUSTER-815370127587A9342432",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-8E4E6FB192F2315E7290",
+      "node_id": "CLUSTER-8E4E6FB192F2315E7290",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-905DC294DA0EDAD46FC4",
+      "node_id": "CLUSTER-905DC294DA0EDAD46FC4",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-9818657D44BD11425FBE",
+      "node_id": "CLUSTER-9818657D44BD11425FBE",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-9A00BD384547457065C5",
+      "node_id": "CLUSTER-9A00BD384547457065C5",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-AA363DBD1E7177061B8D",
+      "node_id": "CLUSTER-AA363DBD1E7177061B8D",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-AE5CFF3D98C2CCF02917",
+      "node_id": "CLUSTER-AE5CFF3D98C2CCF02917",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-B485152DA1792FC2D302",
+      "node_id": "CLUSTER-B485152DA1792FC2D302",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-B4DA0C734F2C8400B198",
+      "node_id": "CLUSTER-B4DA0C734F2C8400B198",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-D6DAFBF376BD03E1FFB5",
+      "node_id": "CLUSTER-D6DAFBF376BD03E1FFB5",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-DC83767C9F0D57CFBF3B",
+      "node_id": "CLUSTER-DC83767C9F0D57CFBF3B",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-E60A3B7CD14B93507952",
+      "node_id": "CLUSTER-E60A3B7CD14B93507952",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "CLUSTER-E67FD0A17AE02A8E2E51",
+      "node_id": "CLUSTER-E67FD0A17AE02A8E2E51",
+      "node_type": "cluster",
+      "review_status": "candidate-review-required"
+    },
+    {
+      "label": "DHS-FBI-ACCOUNTABILITY-SEQUENCE-2026-07",
+      "node_id": "TOPIC-4839A663BD02E7A5EC45",
+      "node_type": "topic",
+      "review_status": "candidate-review-required"
+    }
+  ],
+  "review_status": "graph-review-required"
+}

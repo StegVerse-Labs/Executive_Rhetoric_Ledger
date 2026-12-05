@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_5E4E3B4610D7110F",
+  "byte_length": 107893,
+  "candidate_path": "discovery_candidates/2026-12-05/CAND-13CF9AF1E9809A630C82.json",
+  "capture_id": "CAP-13CF9AF1E9809A630C82",
+  "capture_status": "captured",
+  "captured_at": "2026-12-05T12:23:08Z",
+  "content_sha256": "13cf9af1e9809a630c82ea1e64163127b47f264be032a969e9fa2c408c5ab6c2",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-05/13cf9af1e9809a630c82ea1e64163127b47f264be032a969e9fa2c408c5ab6c2.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/convicted-kidnapper-mexico-behind-bars-following-ice-arrest-utah"
+}

@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_40A39E98C506CBC0",
+  "byte_length": 108122,
+  "candidate_path": "discovery_candidates/2026-12-05/CAND-7F80B0EC93FCA0CC2676.json",
+  "capture_id": "CAP-7F80B0EC93FCA0CC2676",
+  "capture_status": "captured",
+  "captured_at": "2026-12-05T12:23:08Z",
+  "content_sha256": "7f80b0ec93fca0cc267614753e0d95d7effc0b494d611fd341c04cd3891cb395",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-05/7f80b0ec93fca0cc267614753e0d95d7effc0b494d611fd341c04cd3891cb395.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/illegal-alien-lottery-winners-luck-runs-out-ice-boston-arrest"
+}

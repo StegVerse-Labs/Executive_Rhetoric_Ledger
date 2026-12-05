@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_3A683CC13F39DB0B",
+  "byte_length": 105117,
+  "candidate_path": "discovery_candidates/2026-12-05/CAND-EE75177E498FD870507C.json",
+  "capture_id": "CAP-EE75177E498FD870507C",
+  "capture_status": "captured",
+  "captured_at": "2026-12-05T12:23:08Z",
+  "content_sha256": "ee75177e498fd870507cdb9f60265a65336e84554c579f5fe0d39d25840bd92b",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-05/ee75177e498fd870507cdb9f60265a65336e84554c579f5fe0d39d25840bd92b.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/ice-hsi-houston-arrests-nigerian-national-illegal-voting"
+}

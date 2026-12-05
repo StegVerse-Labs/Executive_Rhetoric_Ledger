@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_CBP_MEDIA_RELEASES_651B884874528357",
+  "byte_length": 113195,
+  "candidate_path": "discovery_candidates/2026-12-05/CAND-3C764F82D8C2E6954EA8.json",
+  "capture_id": "CAP-3C764F82D8C2E6954EA8",
+  "capture_status": "captured",
+  "captured_at": "2026-12-05T12:23:08Z",
+  "content_sha256": "3c764f82d8c2e6954ea8048b5c16ad6610ae29fd85d94950eefac0bca42589df",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-05/3c764f82d8c2e6954ea8048b5c16ad6610ae29fd85d94950eefac0bca42589df.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.cbp.gov/newsroom/local-media-release/us-border-patrol-highlights-third-country-removal-consequences"
+}

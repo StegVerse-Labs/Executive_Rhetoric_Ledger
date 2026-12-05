@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_9045F02D24A6EC28",
+  "byte_length": 105219,
+  "candidate_path": "discovery_candidates/2026-12-05/CAND-0F3AF283716033428C78.json",
+  "capture_id": "CAP-0F3AF283716033428C78",
+  "capture_status": "captured",
+  "captured_at": "2026-12-05T12:23:08Z",
+  "content_sha256": "0f3af283716033428c78f390a43c66d0c90b01341bf75e7d74085f915a086fc9",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-05/0f3af283716033428c78f390a43c66d0c90b01341bf75e7d74085f915a086fc9.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/ice-hsi-syracuse-arrests-ukrainian-national-illegal-voting"
+}

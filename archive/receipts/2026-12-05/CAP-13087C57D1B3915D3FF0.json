@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_39FC6735F998AC3D",
+  "byte_length": 116568,
+  "candidate_path": "discovery_candidates/2026-12-05/CAND-13087C57D1B3915D3FF0.json",
+  "capture_id": "CAP-13087C57D1B3915D3FF0",
+  "capture_status": "captured",
+  "captured_at": "2026-12-05T12:23:08Z",
+  "content_sha256": "13087c57d1b3915d3ff058c149b928b1ba912e8ecf0fbc697125b47af31f1e80",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-05/13087c57d1b3915d3ff058c149b928b1ba912e8ecf0fbc697125b47af31f1e80.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/ice-cracks-down-criminal-illegal-aliens-indiana-arrests-115-over-several-weeks"
+}

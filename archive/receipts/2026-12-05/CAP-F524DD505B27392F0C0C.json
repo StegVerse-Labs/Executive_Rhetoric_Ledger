@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_DB9D54AAD1B66092",
+  "byte_length": 107176,
+  "candidate_path": "discovery_candidates/2026-12-05/CAND-F524DD505B27392F0C0C.json",
+  "capture_id": "CAP-F524DD505B27392F0C0C",
+  "capture_status": "captured",
+  "captured_at": "2026-12-05T12:23:08Z",
+  "content_sha256": "f524dd505b27392f0c0cf9211e5bd4348bb0c08fc26f22ed923758dd3af06842",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-05/f524dd505b27392f0c0cf9211e5bd4348bb0c08fc26f22ed923758dd3af06842.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/hsi-investigation-leads-perjury-conviction-man-who-lied-about-his-involvement-rwandan"
+}

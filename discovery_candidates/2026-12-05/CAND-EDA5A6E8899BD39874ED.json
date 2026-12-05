@@ -1,0 +1,15 @@
+{
+  "automation_authority": {
+    "captured": true,
+    "promoted": false,
+    "proposed": true
+  },
+  "candidate_id": "CAND-EDA5A6E8899BD39874ED",
+  "candidate_status": "candidate-review-required",
+  "claimed_use": "discovery-candidate",
+  "content_sha256": "eda5a6e8899bd39874eda8a6b77a19ab3b22b73901e9fc9f93242b59f9d6b56a",
+  "normalized_payload": null,
+  "review_notes": "Capture proves retained source content and provenance only; it does not establish truth or final ledger classification.",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/ice-miami-arrests-venezuelan-criminal-illegal-alien-convicted-narcotics-crimes"
+}

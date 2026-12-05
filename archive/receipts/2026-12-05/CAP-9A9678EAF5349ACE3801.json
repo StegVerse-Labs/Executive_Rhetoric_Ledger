@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_9C47211EFE2C31E2",
+  "byte_length": 106592,
+  "candidate_path": "discovery_candidates/2026-12-05/CAND-9A9678EAF5349ACE3801.json",
+  "capture_id": "CAP-9A9678EAF5349ACE3801",
+  "capture_status": "captured",
+  "captured_at": "2026-12-05T12:23:08Z",
+  "content_sha256": "9a9678eaf5349ace3801f5666afaed1969037f4ae53b529bdb704ee9cf218654",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-05/9a9678eaf5349ace3801f5666afaed1969037f4ae53b529bdb704ee9cf218654.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/ice-houston-arrested-previously-removed-ms-13-gang-member"
+}
