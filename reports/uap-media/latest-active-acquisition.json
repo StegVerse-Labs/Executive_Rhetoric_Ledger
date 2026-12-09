@@ -25,25 +25,25 @@
     },
     {
       "receipt": "assessments/uap-media/evidence/official-records/UAP-OFFICIAL-HOUSE-HEARING-2023.native.receipt.json",
-      "sha256": "4afd07a959803ce0b6cfcd0e4120ae38d7c6a24e52f30f3a46bda4b1252ce27e",
+      "sha256": "b1d5b73ba24fc5c081ba2ed3aed51a6b7f59e3110d7c1a365643c7f8dc7ad942",
       "source_id": "UAP-OFFICIAL-HOUSE-HEARING-2023",
       "status": "COMPLETE"
     },
     {
       "receipt": "assessments/uap-media/evidence/official-records/UAP-OFFICIAL-HOUSE-HEARING-2024.native.receipt.json",
-      "sha256": "71737207a61efdd3a099f414ca08deea0803a2549bb37a84ac1a010d77d3a0b8",
+      "sha256": "01d39d9bbaef4455562db6f3767ae8346d8f234f1444a88c47508df36f7e83a1",
       "source_id": "UAP-OFFICIAL-HOUSE-HEARING-2024",
       "status": "COMPLETE"
     },
     {
       "receipt": "assessments/uap-media/evidence/media-primary/UAP-MEDIA-NETFLIX-ENCOUNTERS-2023.native.receipt.json",
-      "sha256": "889aac72d8ab10942b3913f8a497d378fa496f8595b27e0c2650b2efc50dd5f4",
+      "sha256": "af06eada3f540c50fe03f93db636c46fe6559fd3929caca9ace0df28cc759195",
       "source_id": "UAP-MEDIA-NETFLIX-ENCOUNTERS-2023",
       "status": "COMPLETE"
     },
     {
       "receipt": "assessments/uap-media/evidence/media-primary/UAP-MEDIA-NETFLIX-INVESTIGATION-ALIEN-2024.native.receipt.json",
-      "sha256": "6006ae19200f5260a91481ae26759d2066b7691557df8142187a0822b4423a34",
+      "sha256": "bebaa165c59ceae40bf3ca57b112cf3e0a4006b8fa3ba3de2e92ad7ef3972984",
       "source_id": "UAP-MEDIA-NETFLIX-INVESTIGATION-ALIEN-2024",
       "status": "COMPLETE"
     }
