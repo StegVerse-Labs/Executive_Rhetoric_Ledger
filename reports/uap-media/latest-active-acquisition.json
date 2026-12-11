@@ -14,12 +14,12 @@
   "results": [
     {
       "receipt": "assessments/uap-media/evidence/official-records/UAP-OFFICIAL-NASA-STUDY-2023.native.receipt.json",
-      "sha256": "c42c34d16bfcd54ec4b8b1a17a6972c67117a51ba96f0d5138647f4e6fdcd0e6",
+      "sha256": "29d35f3141559bee651b8f8fb451e507e484e7c5ba7b41de35baa03a532ab95d",
       "source_id": "UAP-OFFICIAL-NASA-STUDY-2023",
       "status": "COMPLETE"
     },
     {
-      "error": "public source transport incomplete after 3 attempts: HTTPError: HTTP Error 403: Forbidden",
+      "error": "public source transport incomplete after 3 attempts: HTTPError: HTTP Error 404: Not Found",
       "source_id": "UAP-OFFICIAL-ODNI-FY2024",
       "status": "RETRY"
     },
@@ -37,13 +37,13 @@
     },
     {
       "receipt": "assessments/uap-media/evidence/media-primary/UAP-MEDIA-NETFLIX-ENCOUNTERS-2023.native.receipt.json",
-      "sha256": "e19acec37f148b8b017549a2771e7be8a2cf3716bc81c8cda6c743720b18a615",
+      "sha256": "cc4759c0cd21a3a73560288f79d0c5eafff9eceb054008a76494e94defec772c",
       "source_id": "UAP-MEDIA-NETFLIX-ENCOUNTERS-2023",
       "status": "COMPLETE"
     },
     {
       "receipt": "assessments/uap-media/evidence/media-primary/UAP-MEDIA-NETFLIX-INVESTIGATION-ALIEN-2024.native.receipt.json",
-      "sha256": "722da4f3da3e5b0e51758becc8f6ec7498ba003e385a38f4362384daf8a8e7d8",
+      "sha256": "8c83a2cbc0e54118ba34a57581415bfc5fc11020bb8631c0b6fa3c44f13a4dd6",
       "source_id": "UAP-MEDIA-NETFLIX-INVESTIGATION-ALIEN-2024",
       "status": "COMPLETE"
     }
