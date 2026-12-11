@@ -1,0 +1,97 @@
+{
+  "schema": "stegverse.erl.authored-research-linkage/v1",
+  "artifact_id": "ERL-2026-12-10-AI-SI-PROJECT2025-COMBINED-REVIEW",
+  "file": {
+    "path": "research-notes/2026-11-infrastructure-incidents/ai-si-project2025-2026-12-10/Project_2025_AI_SI_Combined_Review_2026-12-10.json",
+    "sha256": "875188e1af14c9357ef89aae0567be4e1b050e3db5ed5e88f5dc0f181bb7f311",
+    "size_bytes": 75686,
+    "media_type": "application/json"
+  },
+  "origin": "Owner-requested ChatGPT research synthesis, packaged December 10, 2026",
+  "filed_at_utc": "2026-12-11T01:09:18Z",
+  "entry_authorization": "Add this combined file to ERL and link it to the related outage, AI/SI policy, and Project 2025 records.",
+  "classification": "AUTHORED_RESEARCH_INTAKE_PENDING_INDEPENDENT_REVIEW",
+  "original_content_preserved": true,
+  "finding_authorized": false,
+  "publication_authorized": false,
+  "embedded_confidence_labels": "Author assessments preserved as authored, not ERL-independent verification.",
+  "registry_observation": {
+    "generation": 423,
+    "incident_goal_found": false,
+    "canonical_goal_task_id": null,
+    "cosv": null,
+    "identity_not_self_allocated": true
+  },
+  "owners": {
+    "outage_intake": "https://github.com/StegVerse-Labs/Executive_Rhetoric_Ledger/issues/269",
+    "cyber_umbrella": "https://github.com/StegVerse-Labs/Executive_Rhetoric_Ledger/issues/63",
+    "project_2025": "https://github.com/StegVerse-Labs/Executive_Rhetoric_Ledger/issues/240"
+  },
+  "relationships": [
+    {
+      "relationship": "CONTEXTUAL_ANALYSIS_NOT_INCIDENT_ATTRIBUTION",
+      "target_record_ids": [
+        "NOV26-001",
+        "NOV26-002",
+        "NOV26-003",
+        "NOV26-004",
+        "NOV26-005",
+        "NOV26-006",
+        "NOV26-007",
+        "NOV26-008",
+        "NOV26-009",
+        "NOV26-010",
+        "NOV26-028",
+        "NOV26-029",
+        "NOV26-031",
+        "NOV26-032",
+        "NOV26-033"
+      ],
+      "target_path": "research-notes/2026-11-infrastructure-incidents/incident-register.json"
+    },
+    {
+      "relationship": "POLICY_AND_OVERSIGHT_COMPARISON",
+      "target_record_ids": [
+        "NOV26-016",
+        "NOV26-017",
+        "NOV26-018",
+        "NOV26-019",
+        "NOV26-020",
+        "NOV26-021",
+        "NOV26-022",
+        "NOV26-023",
+        "NOV26-024",
+        "NOV26-026",
+        "NOV26-027",
+        "NOV26-034",
+        "NOV26-035",
+        "NOV26-036",
+        "NOV26-037",
+        "NOV26-038"
+      ],
+      "target_path": "research-notes/2026-11-infrastructure-incidents/incident-register.json"
+    },
+    {
+      "relationship": "PROJECT2025_INSTITUTIONAL_AUTHORITY_COMPARISON",
+      "target_ref": "https://github.com/StegVerse-Labs/Executive_Rhetoric_Ledger/issues/240"
+    },
+    {
+      "relationship": "CONTINUES_EXISTING_SI_DEADLINE_RECONSTRUCTION",
+      "target_path": "research-notes/2026-11-infrastructure-incidents/market-timeline-2026-12-02/SI_AI_DECISION_RECONSTRUCTION_2026-12-02.md"
+    }
+  ],
+  "component_count": 3,
+  "structured_findings_count": 8,
+  "addendum_primary_sources_count": 15,
+  "bounds": [
+    "No new primary-source revalidation performed in this archival filing.",
+    "Links express research relevance, not a common cause or adjudicated political intent.",
+    "No claim of authentic InTr traversal, sovereign admission, independent review, runtime execution, release or publication.",
+    "Historical status fields embedded in the immutable source remain descriptions of its creation time."
+  ],
+  "next_review": [
+    "Independently verify the eight structured findings and source locators.",
+    "Check later litigation decisions and distinguish separate statutes.",
+    "Reconcile canonical ownership without reusing the exhausted storage-contract task as a new incident claim."
+  ]
+}

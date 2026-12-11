@@ -1,0 +1,551 @@
+{
+  "schema_version": "1.0.0",
+  "document_id": "PROJECT_2025_AI_SI_COMBINED_REVIEW_2026-12-10",
+  "title": "Combined Project 2025, AI/SI and available-evidence review",
+  "created_date": "2026-12-10",
+  "timezone": "America/Chicago",
+  "status": "READY_FOR_REVIEW",
+  "merge_method": "Lossless packaging of the three identified deliverables; no new factual research or reconciliation of conclusions.",
+  "reading_order": [
+    "D01",
+    "D02",
+    "D03"
+  ],
+  "component_index": {
+    "original_assessment": "D01",
+    "evidence_report": "D02",
+    "structured_addendum": "D03"
+  },
+  "scope_notes": [
+    "All report text and the complete JSON addendum are embedded; separate input files are not needed to read them.",
+    "External sources remain URL references; their full contents are not embedded.",
+    "Hashes bind the original input bytes, not the truth of claims.",
+    "Original documents are preserved."
+  ],
+  "components": [
+    {
+      "component_id": "D01",
+      "filename": "Project_2025_AI_SI_Assessment_2026-12-10.md",
+      "media_type": "text/markdown",
+      "sha256": "e79e6a189a2a3fbd24bc5abeafee7e36cf6cbf4ecdf3b43252d4ede29facc212",
+      "byte_count": 12802,
+      "original_utf8_text": "# Executive control, AI/SI policy and Project 2025\n\nAssessment date: December 10, 2026. Scope: the cumulative policy argument in the supplied conversation, compared with published primary documents. This is a document-based institutional assessment, not a forensic determination of the cause of individual outages or market trades.\n\nThe strongest supported finding is an accumulation of executive discretion over personnel, agency policy, procurement and access to advanced technology. Several measures closely match Project 2025 recommendations. Financial disclosures also establish substantial crypto-related business proceeds. Together, these justify scrutiny of regulatory capture and conflicts of interest. They do not establish that the outages, Iran incidents and market declines were jointly manufactured.\n\n## Mapping\n\nPage numbers below are the book's printed pages, not the PDF viewer's page count. “Direct policy match” means similar recommendations and adopted text; it does not establish exclusive authorship, causation or complete implementation.\n\n| Project 2025 location | Recommendation, briefly | Comparison document | Assessment |\n|---|---|---|---|\n| pp. 80–81 | Reinstate Schedule F. | January 20, 2025 workforce order | Direct policy match: policy-influencing career positions receive different personnel treatment. The order expressly disclaims a requirement for personal or political support. |\n| p. 49 | Expand OIRA review to independent agencies. | February 18, 2025 agency order, §§3–7 | Direct policy match on regulatory review; additional executive control includes performance, spending coordination and legal interpretation. |\n| p. 48 | Use procurement to advance presidential priorities. | July 23, 2025 federal AI procurement order | Structural alignment: eligibility for federal purchasing becomes a means of influencing vendors. This does not establish that every procurement standard is improper. |\n| p. 155 | Dismiss CISA's cybersecurity advisory committee. | DHS advisory-committee termination, effective March 7, 2025 | Related direction, not an exact identity match: the notice names different bodies, including AI safety and cyber-investigation advisers. |\n| p. 106 | Increase intelligence use of AI. | June 2, 2026 frontier-model order | Alignment on government capability; the specific early-access framework is an additional feature of the order. |\n| pp. 227–228 | Accelerate post-quantum cryptography. | June 22, 2026 cryptographic-security order | Direct policy alignment, with a national-security rationale that also has a history outside Project 2025. |\n| pp. 852–853 | Restrict Chinese access through US cloud services. | BIS remote-computing rule announcement, November 16, 2026 | Close subject-matter alignment; not proof the book caused this rule or any outage. |\n| pp. 107, 215 | Protect independent analysis; resist loyalty-driven distortion. | Claims of deliberate destruction of competence | Counterevidence to treating the entire book as a uniform instruction to suppress expertise. |\n\nI found no specific instruction in the reviewed passages for the AI-to-SI renaming, the 2026 ban proposal, coordinated outages or a crypto crash. This is a scoped finding, not a claim that every passage, private draft or implementation document has been examined.\n\n## The institutional mechanism\n\nThe February 18 order is particularly significant. It brings significant independent-agency regulations into OIRA review, adds White House coordination and directs executive-branch employees to follow presidential or attorney-general legal interpretations. Its monetary-policy exclusion matters: it does not put Federal Reserve interest-rate decisions under this mechanism. Its assertions also remain subject to applicable law and judicial review.\n\nThe relevant analytical question is cumulative: if political leaders gain greater influence over staffing, rules, procurement and access decisions, how much independent capacity remains to challenge a threat designation or expose selective treatment? A collection of individually justified changes can produce a substantial shift in who can contest executive decisions.\n\nDeregulation and centralization can coexist. An administration can remove general constraints while retaining selective authority over grants, contracts, export permissions and security designations. The concern is strongest where permission is discretionary, reasons are undisclosed, similarly situated firms receive different treatment, and meaningful appeal or independent review is absent.\n\n## What the AI/SI measures actually do\n\nThe June 2 order creates voluntary government-first frontier access, potentially up to 30 days before other trusted partners; it also provides for government/developer selection of those partners and classified benchmarking. It expressly denies authority for mandatory model licensing under that section. Early government access is documented; blanket executive ownership or unrestricted exclusive use is not.\n\nThe September 23 Sanders bill, S. 5493, is a proposal, not an enacted ban in the records located. It combines broad capability-based restrictions with a presidentially appointed regulator, approvals and enforcement. Government-overthrow capability appears in its definition. It also contains departmental conflict rules, whistleblower protection and judicial review. Its defensive-cybersecurity funding exception is narrow, not a general exemption for government use of banned models.\n\nThe September 29 renaming order initially imports the existing statutory AI definition. Its 60-day deadline concerns submitting proposed legislative language to the President; it is not a deadline for Congress to enact a definition. I did not locate a public successor definition during this review. That does not establish whether an internal proposal was submitted.\n\nThese are separate instruments. In particular, the administration's broad renaming of AI as SI does not automatically turn every AI system into artificial superintelligence under the separate bill. Nor does proposed protection of the federal government automatically mean protection of a particular incumbent against lawful opposition.\n\n## Chronology and its implications\n\n| Date | Documented policy step | Analytical significance |\n|---|---|---|\n| January 20, 2025 | Workforce order | Personnel mechanism precedes the outages discussed. |\n| January 23, 2025 | Separate AI and digital-finance orders | AI and crypto already share an executive-policy adviser; the institutional connection predates the crash. |\n| February 18, 2025 | Independent-agency order | Central executive supervision is explicit. |\n| March 7, 2025 | DHS advisory terminations effective | External advice channels are removed; performance consequences require separate measurement. |\n| July 23, 2025 | Federal AI procurement order | Purchasing requirements and national-security exceptions create differential treatment. |\n| June 2, 2026 | Frontier-model access order | Government-first access framework precedes November events. |\n| September 23, 2026 | S. 5493 introduced | Ban proposal precedes the renaming order. |\n| September 29, 2026 | AI/SI renaming order | Terminology changes; a legislative-definition proposal is requested. |\n| November 16, 2026 | BIS remote-access announcement | Treasury and NSC involvement is expressly acknowledged. |\n\nThis sequence establishes policy infrastructure before the November events. It does not establish that officials created those events. To show exploitation of a crisis, identify the subsequent decision, its additional authority or access, beneficiaries and implementation. To show manufacture, obtain evidence linking actors to the incident itself. These are different evidentiary tasks, and the first does not require proving the second.\n\n## Financial benefit: evidence and limits\n\nTrump's 2026 OGE filing lists, under DT Marks Defi LLC, $65,625,000 in WLF Holdco equity-sale proceeds and $236,250,000 in token-sale proceeds distributed by World Liberty Financial LLC. Locator: Schedule 1 for Part 2, page 8 of 23, entries 124.2–124.3, physical PDF page 855. These are disclosed entity-related proceeds, not a calculated total of personal net wealth or profits from the December crash. Other wallet entries should not simply be added, because duplication and ownership allocation require reconciliation.\n\nSubstantial private financial interests alongside public authority over an industry create concrete conflict-of-interest concerns. Proving a particular policy was designed to enrich an official requires an additional link: beneficial ownership, a policy-dependent financial advantage, relevant timing, communications or preferential treatment. A disclosure alone does not prove a quid pro quo, advance trading knowledge or deliberate market disruption.\n\n## How to test the stronger version of the concern\n\n| Proposition | Discriminating evidence |\n|---|---|\n| Independent competence is deliberately displaced. | Qualifications, dissent records, reasons for removals, replacement appointments, retained aligned personnel and measurable capability losses. |\n| Threat classifications favor executive allies. | Comparable model evaluations, exception decisions, partner-selection records and appeal outcomes. |\n| Crisis response expands authority. | Before/after contracts, access agreements, staffing, mandates, budgets and actual data permissions. |\n| Officials privately benefit. | Reconciled disclosures, beneficial ownership, payment counterparties, policy-linked contracts and transaction dates. |\n| Incidents were manufactured. | Forensic artifacts, authenticated operational communications, access logs or other evidence tying perpetrators to specific incidents. |\n\nAn intention to remove independent constraints is analytically different from an intention to make government generally incompetent. Competence losses may be deliberate, knowingly accepted or unintended; personnel and operational evidence must distinguish those possibilities. Likewise, a policy can be deliberately exploitative without its authors having caused the crisis used to justify it.\n\nThe defensible cumulative concern is selective concentration of authority and access, combined with weakened contestability and financial conflicts. The next decisive evidence is how classifications, exceptions, procurement and financial benefits are actually distributed—not another temporal overlap alone.\n\n## Primary sources\n\n- [Project 2025, Mandate for Leadership: The Conservative Promise (2023), original book hosted on a mirror](https://legalectric.org/f/2024/07/2025_MandateForLeadership_FULL.pdf). The original Heritage download endpoint redirected during review; the accessible book contains the original authorship and publication details.\n- [Workforce order, January 20, 2025](https://www.whitehouse.gov/presidential-actions/2025/01/restoring-accountability-to-policy-influencing-positions-within-the-federal-workforce/).\n- [Independent-agency order, February 18, 2025](https://www.whitehouse.gov/presidential-actions/2025/02/ensuring-accountability-for-all-agencies/).\n- [DHS termination notice, March 13 publication; March 7 effective date](https://www.govinfo.gov/content/pkg/FR-2025-03-13/html/2025-04011.htm).\n- [AI procurement order, July 23, 2025](https://www.whitehouse.gov/presidential-actions/2025/07/preventing-woke-ai-in-the-federal-government/).\n- [AI policy order, January 23, 2025](https://www.whitehouse.gov/presidential-actions/2025/01/removing-barriers-to-american-leadership-in-artificial-intelligence/).\n- [Digital-finance order, January 23, 2025](https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/).\n- [Frontier-model order, EO 14409, June 2, 2026, §3](https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/).\n- [Cryptographic-security order, June 22, 2026](https://www.govinfo.gov/content/pkg/FR-2026-06-25/html/2026-12909.htm).\n- [S. 5493, introduced text, September 23, 2026](https://www.govinfo.gov/content/pkg/BILLS-119s5493is/xhtml/BILLS-119s5493is.html) and [official introduced-version record](https://www.govinfo.gov/app/details/BILLS-119s5493is/).\n- [Renaming order, EO 14434, September 29, 2026, §§2–3](https://www.whitehouse.gov/presidential-actions/2026/09/inaugurating-the-era-of-super-intelligence/).\n- [BIS remote-access announcement, November 16, 2026](https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology).\n- [Trump 2026 annual OGE disclosure](https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/69AEAA9D7455ACD585258E27002DDEE1/$FILE/Donald-J-Trump-2026-278ANNUAL.pdf).\n"
+    },
+    {
+      "component_id": "D02",
+      "filename": "Available_Evidence_AI_Control_Oversight_2026-12-10.md",
+      "media_type": "text/markdown",
+      "sha256": "ccea0029f83ed97402d43e611662cd3f211c72bec94b3735d1fa2d6d9a1731c4",
+      "byte_count": 15507,
+      "original_utf8_text": "# Evidence available now: AI access, executive leverage, oversight and financial interests\n\nResearch date: December 10, 2026, America/Chicago. This is an evidentiary addendum to the Project 2025 assessment, not a claim that every incident in the conversation has received a forensic investigation. Court outcomes below are the latest merits decisions located; this review is not a certified complete docket or an assurance that no subsequent order exists.\n\n## Answer\n\nWe do not have to wait for another crisis to investigate selective access, retaliation, weakened oversight or conflicts of interest. Existing agency announcements, court decisions, audits, waivers and corporate filings provide concrete evidence. Some matters remain undisclosed; their disclosure, rather than another incident, would make them assessable.\n\nThe earlier assessment understated the existing record by describing these mainly as future evidentiary tests. The findings below strengthen the case for investigating selective executive control. They do not establish that the FAA, bank, Apple, national-security-network or other outages were manufactured, or that Iran incidents and crypto declines formed one operation.\n\n## Findings and precise limits\n\n### E01 — Federal exclusion and a judicial finding of retaliation\n\nGSA announced on February 27, 2026 that it was removing Anthropic from USAi.gov and the Multiple Award Schedule under the President's directive. On April 3 it announced restoration following the March 26 injunction. These are agency acknowledgments of an implemented exclusion and reversal, not merely proposed powers. [S01–S02]\n\nOn August 27, Judge Rita F. Lin largely granted Anthropic summary judgment. The opinion found retaliation, due-process violations and unlawful action under the Administrative Procedure Act in the challenged measures, including the Section 3252 designation. It examined government explanations against the administrative record, finding punishment for criticism rather than an adequately supported sabotage concern. This is a court finding, subject to appellate proceedings, rather than an allegation adopted from company publicity. [S03, pp. 1–2, 53–59]\n\n**Significance:** There is an adjudicated example relevant to the hypothesis that a national-security label can be used against an independently positioned model provider. It does not adjudicate the causes of unrelated outages or establish a universal policy of retaliation.\n\n### E02 — A separate security designation survived judicial review\n\nThe September 25 D.C. Circuit majority upheld the separate Section 4713 procurement exclusion, emphasizing the military's need for dependable performance for lawful uses and the stalled contract negotiations. Judge Henderson dissented. Anthropic's later SEC prospectus reports a rehearing petition and government appeals in the litigation. Do not describe E01 as eliminating every restriction, or E02 as reversing E01: the proceedings concern different authorities. [S04, pp. 4–9, 42–51; S05, printed pp. 76–77 and litigation discussion]\n\n**Significance:** The dispute provides evidence about who controls military use conditions. It also shows functioning judicial review with materially different outcomes. A complete current enforceability analysis requires the subsequent docket, stays and mandates.\n\n### E03 — A model shutdown followed by announced deeper government collaboration\n\nAnthropic's June 12 statement attributes its Fable 5/Mythos 5 shutdown to an export directive covering foreign nationals. The company disputes the technical rationale; that dispute is not independently resolved here. [S06, principal statement]\n\nIts June 30 restoration announcement says restrictions were lifted, describes earlier approval for selected US organizations, and commits to expanded pre-release government access, advance threat reporting, dedicated staff and compute for joint research. These are announced operational commitments, with more substance than an aspiration to cooperate. They are not independent proof that every commitment was implemented, that government demanded them as the price of restoration, or that the subsequent November outages supplied their rationale. [S07, restoration introduction and final government-partnership section]\n\n**Significance:** The public record already connects access disruption, selective restoration and a subsequent commitment to deeper collaboration. The compulsory directive and negotiation records would distinguish a necessary security response from inconsistent or coercive treatment.\n\n### E04 — A documented ethics exception spanning AI policy and investments\n\nThe White House's published AI waiver authorizes David Sacks to participate in specified generally applicable policy matters affecting listed financial interests. It records extensive completed or planned divestment and restrictions on new interests. It excludes specific-party matters. The March 5, 2025 crypto waiver also permits defined general policy work while retaining a specific-party limitation. These are actual, bounded exceptions, not proof of a breach or profit. Their existence does not establish present holdings or compliance with every condition. [S08, §§III–VI; S09, §§V–VI and schedules]\n\n**Significance:** Investigators can test identified interests against participation, recusal and divestment records now. A waiver is a disclosed legal mechanism, not itself an unlawful act. Whether its safeguards worked requires transaction and ethics records.\n\n### E05 — A concrete World Liberty regulatory decision\n\nOn August 14, 2026, OCC granted preliminary conditional approval to World Liberty Trust Company. The decision addresses Trump-family conflict concerns, says career staff reviewed the application and includes DT Marks SC passivity commitments signed by Eric Trump. It is not final permission to commence banking. Nor does this decision alone prove preferential handling. The document distinguishes relevant legal entities and foreign interests; a political speech's ownership assertions should not substitute for that entity analysis. [S10, pp. 1–2, 5–7, 12–15]\n\n**Significance:** There is an identifiable approval, applicant, reviewer rationale and enforceable conditions to compare with peer decisions. The next test is equal treatment: processing times, approval standards, communications, recusals, exceptions and enforcement. The earlier OGE proceeds establish financial interests, but this review does not calculate incremental profit from the approval.\n\n**Comparator actually checked:** OCC also gave Agora National Trust Bank preliminary conditional approval on September 18, 2026 for a business including stablecoin issuance. Its approval likewise requires preopening conditions and reserves OCC's ability to rescind. Thus, this category of permission was not unique to World Liberty. A finding of favoritism needs a more detailed comparison than the fact of approval. [S15, pp. 1–3]\n\n### E06 — Treasury access and a demonstrated control failure\n\nGAO's April 28 report found a DOGE employee had access to three payment systems, including inadvertent temporary modification rights in one. GAO found no evidence of changes to system data, but did document payment information transmitted without required encryption or approval. Its page lists several recommendations still open as of October 2026. The audited access period was in 2025; publication in 2026 does not make this a new 2026 intrusion. [S11, findings and recommendation status]\n\n**Significance:** Both an access expansion and an information-handling failure are documented. Neither is evidence that this employee caused later bank outages, modified payments or acted for a foreign adversary.\n\n### E07 — Oversight bodies could not obtain necessary records\n\nGAO's September 29 report describes DOGE access to more than 23 systems at four agencies, with insufficient detail to determine permissions. SBA and VA did not supply requested system-access information. Its August personnel report separately describes missing EOP training and disclosure records. These findings establish failures to provide evidence to oversight; they do not establish that every missing training activity or disclosure never occurred. [S12, findings; S13, findings]\n\n**Significance:** The inability to verify safeguards is itself a present governance problem. It is not necessary to wait for damage to establish that oversight lacked required visibility. Attributing the withholding to a coordinated intention still requires reasons, communications and responsibility chains.\n\n### E08 — An important historical comparison\n\nNIST announced pre- and post-release access agreements with Anthropic and OpenAI on August 29, 2024. Government evaluation access therefore predates the current administration. Any claim that all such collaboration originated as a response to recent crises fails this comparison. The useful question is what changed in scope, discretion, enforcement and access terms. [S14]\n\n## Relationship to the Project 2025 assessment\n\n| Earlier mapped mechanism | New evidence | Assessment |\n|---|---|---|\n| Procurement as presidential leverage, p. 48 | E01–E02 | An actual exclusion, restoration and two judicial outcomes now test the mechanism. No evidence here establishes that the blueprint directed this particular case. |\n| Central control of agencies, p. 49 | E04–E05 | Waiver and licensing records identify particular decisions requiring conflict and equal-treatment review. |\n| Increased government AI capability, p. 106 | E03, E08 | Access arrangements are real; their pre-2025 history and voluntary/compulsory differences must be retained. |\n| Reduced outside challenge and independent scrutiny | E06–E07 | Audits document access-control and oversight problems. They do not establish an intentional national failure program. |\n\nThe page references retain the earlier report's printed-page convention. This is an institutional comparison, not a claim that Project 2025 ordered every decision, encouraged personal enrichment, or caused an incident.\n\n## What is available now, what is undisclosed, and what depends on future conduct?\n\n| Evidence question | Present availability | What would resolve the remainder |\n|---|---|---|\n| Has national-security authority been applied to a US model provider? | Yes: agency actions and judicial records. | Subsequent docket and implementation records define present scope. |\n| Has government collaboration expanded beyond policy language? | Yes: company-announced commitments. | Executed agreements, staffing, compute allocation and access logs establish delivery. |\n| Are there actual financial interests and ethics exceptions? | Yes: disclosures, waiver schedules and a licensing decision. | Updated holdings, sale confirmations, recusals and decision participation. |\n| Have oversight and security controls failed? | Yes: audits identify specific findings. | Corrective-action evidence and complete agency production. |\n| Were particular firms treated more favorably than equivalent competitors? | Partly assessable now. | Comparable applications, model evaluations and exception decisions. |\n| Was there a quid pro quo or coordinated manipulation? | Not established by this evidence set. | Communications, beneficial-owner transactions, technical artifacts or compelled disclosure. |\n| Will future definitions or exceptions be abused? | Future actions cannot yet be observed. | Preserve dated baselines and assess each new decision against the same criteria. |\n\nMissing public records are not evidence that they do not exist. Their availability can change through publication, discovery, oversight or records requests without another crisis. No records requests, messages to officials, new monitoring tasks or ERL writes were performed in this review. This report also does not estimate market effects or insider trading.\n\n## Source register\n\nSources were accessed December 10, 2026. Company statements and issuer filings are primary evidence of what the company asserted, not independent validation of all technical or causal claims.\n\n- S01 — [GSA removal announcement, February 27, 2026](https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-stands-with-president-trump-on-national-security-ai-directive-02272026).\n- S02 — [GSA restoration announcement, April 3, 2026](https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-issues-statement-on-anthropic-preliminary-injunction-04032026).\n- S03 — [District court opinion, August 27, 2026, Dkt. 250, primary court document on a mirror](https://business.cch.com/CybersecurityPrivacy/anthropicorder082826.pdf); [official GovInfo metadata](https://www.govinfo.gov/app/details/USCOURTS-cand-3_26-cv-01996/USCOURTS-cand-3_26-cv-01996-5). Official PDF retrieval failed, so the same dated opinion was read on the mirror.\n- S04 — [D.C. Circuit opinion, September 25, 2026, cases 26-1049/26-1162](https://www.govinfo.gov/content/pkg/USCOURTS-caDC-26-01049/pdf/USCOURTS-caDC-26-01049-0.pdf).\n- S05 — [Anthropic SEC prospectus, litigation and export-control risk disclosures](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm).\n- S06 — [Anthropic directive statement, June 12, 2026](https://www.anthropic.com/news/fable-mythos-access).\n- S07 — [Anthropic restoration and collaboration statement, June 30, 2026, updated July 1](https://www.anthropic.com/news/redeploying-fable-5).\n- S08 — [White House AI-assets waiver for Sacks, published PDF](https://www.whitehouse.gov/wp-content/uploads/2025/06/David-Sacks.pdf). The upload directory is not used as proof of the signature date.\n- S09 — [White House digital-assets waiver for Sacks, March 5, 2025](https://www.whitehouse.gov/wp-content/uploads/2025/03/Memo-David-Sacks-3.5.2025-1.pdf).\n- S10 — [OCC Corporate Decision 1385, August 14, 2026](https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf).\n- S11 — [GAO-26-108131, April 28, 2026, with recommendation updates](https://www.gao.gov/products/gao-26-108131).\n- S12 — [GAO-26-108192, September 29, 2026](https://www.gao.gov/products/gao-26-108192).\n- S13 — [GAO-26-108403, August 5, 2026](https://www.gao.gov/products/gao-26-108403).\n- S14 — [NIST access-agreement announcement, August 29, 2024](https://www.nist.gov/news-events/news/2024/08/us-ai-safety-institute-signs-agreements-regarding-ai-safety-research).\n- S15 — [OCC Corporate Decision 1393, Agora National Trust Bank, September 18, 2026](https://occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1393.pdf).\n- Context — [Updated CRS IF13217, October 14, 2026, on a mirror](https://www.everycrsreport.com/reports/IF13217.html), used to discover primary references. Direct Congress.gov retrieval failed. No inference of truth rests solely on a search snippet or political press statement.\n\n## Assessment revision\n\nThe evidence supports a firmer conclusion than a purely prospective warning: executive leverage over a model provider has been exercised, a court has found retaliation in one proceeding, expanded collaboration has been announced, ethics exceptions have been issued, and audit failures are documented. Separate legal outcomes, safeguards and historical precedents materially limit broader conclusions. A unified scheme causing the outages and enriching officials through those incidents remains unestablished in this record.\n"
+    },
+    {
+      "component_id": "D03",
+      "filename": "Project_2025_AI_SI_Evidence_Addendum_02_2026-12-10.json",
+      "media_type": "application/json",
+      "sha256": "c443d5096a9c24a1ad4e904c22e282d9420c9aea8e4768c43f1b403c9e96a04e",
+      "byte_count": 20368,
+      "original_utf8_text": "{\n  \"schema_version\": \"1.0.0\",\n  \"document_id\": \"PROJECT_2025_AI_SI_EVIDENCE_ADDENDUM_02_2026-12-10\",\n  \"document_type\": \"machine_readable_evidence_addendum\",\n  \"title\": \"Evidence available now: executive AI control, oversight and financial interests\",\n  \"created_date\": \"2026-12-10\",\n  \"timezone\": \"America/Chicago\",\n  \"research_as_of\": \"2026-12-10\",\n  \"status\": \"READY_FOR_REVIEW\",\n  \"relationship\": {\n    \"operation\": \"ADDITIVE\",\n    \"supersedes_parent\": false,\n    \"parent_documents\": [\n      {\n        \"filename\": \"Project_2025_AI_SI_Assessment_2026-12-10.md\",\n        \"library_file_id\": \"libfile_fde3_f-2e7c2a4fff58819184d78f502452346d_593d67df72708191a0d5aedfb9fa5118\",\n        \"format\": \"text/markdown\",\n        \"role\": \"original_assessment\",\n        \"sha256\": \"e79e6a189a2a3fbd24bc5abeafee7e36cf6cbf4ecdf3b43252d4ede29facc212\",\n        \"bytes\": 12802\n      },\n      {\n        \"filename\": \"Available_Evidence_AI_Control_Oversight_2026-12-10.md\",\n        \"library_file_id\": \"libfile_fde3_f-c65f5b24ee808191a7081d83bf81e8d7_593d67df72708191a0d5aedfb9fa5118\",\n        \"format\": \"text/markdown\",\n        \"role\": \"new_evidence_narrative\",\n        \"sha256\": \"ccea0029f83ed97402d43e611662cd3f211c72bec94b3735d1fa2d6d9a1731c4\",\n        \"bytes\": 15507\n      }\n    ],\n    \"format_note\": \"The two identified parent artifacts are Markdown. No earlier JSON parent identifier was supplied or inferred.\"\n  },\n  \"scope\": {\n    \"included\": [\n      \"Existing implemented actions\",\n      \"Judicial findings and contrary outcomes\",\n      \"Company access commitments\",\n      \"Ethics exceptions\",\n      \"Regulatory comparison\",\n      \"Audit findings\",\n      \"Project 2025 institutional crosswalk\"\n    ],\n    \"excluded\": [\n      \"Forensic attribution of individual outages\",\n      \"Complete current litigation docket certification\",\n      \"Market impact or insider-trading calculation\",\n      \"Conclusion that all incidents form a single operation\"\n    ],\n    \"external_writes\": \"Only this requested review artifact was saved. No ERL, repository, agency, email or monitoring changes.\"\n  },\n  \"answer_to_user_question\": {\n    \"evidence_available_now\": true,\n    \"must_wait_for_further_crises\": false,\n    \"assessment_revision\": \"The earlier prospective framing understated existing evidence of exercised executive leverage and documented oversight failures.\",\n    \"remaining_gap_types\": [\n      \"Existing but undisclosed records\",\n      \"Implementation not independently demonstrated\",\n      \"Disputed legal or technical claims\",\n      \"Future actions not yet observable\"\n    ]\n  },\n  \"findings\": [\n    {\n      \"finding_id\": \"E01\",\n      \"title\": \"Implemented exclusion, restoration and retaliation ruling\",\n      \"evidence_classification\": \"AGENCY_ACTION_AND_JUDICIAL_FINDING\",\n      \"documented_finding\": \"GSA announced Anthropic removal on February 27 and restoration on April 3. The August 27 district-court opinion largely found unlawful retaliation, due-process and administrative-law violations in the challenged measures.\",\n      \"source_ids\": [\n        \"S01\",\n        \"S02\",\n        \"S03\"\n      ],\n      \"limitations\": [\n        \"Subject to appellate proceedings.\",\n        \"Does not invalidate every separate security designation.\",\n        \"Does not determine causes of unrelated outages.\"\n      ],\n      \"next_review_records\": [\n        \"Subsequent district and Ninth Circuit orders, stays and mandates.\",\n        \"Agency implementation records.\"\n      ],\n      \"record_support_confidence\": \"HIGH\",\n      \"confidence_scope\": \"Support in the reviewed record for the narrowly stated finding, not confidence in a broader causal theory.\"\n    },\n    {\n      \"finding_id\": \"E02\",\n      \"title\": \"Separate procurement exclusion upheld\",\n      \"evidence_classification\": \"JUDICIAL_FINDING_WITH_DISSENT\",\n      \"documented_finding\": \"The September 25 D.C. Circuit majority upheld the distinct Section 4713 exclusion; a judge dissented. The SEC prospectus reports rehearing requests and appeals in the litigation.\",\n      \"source_ids\": [\n        \"S04\",\n        \"S05\"\n      ],\n      \"limitations\": [\n        \"Distinct authority and proceeding from E01.\",\n        \"Latest merits decisions located, not a certified complete current docket.\"\n      ],\n      \"next_review_records\": [\n        \"Rehearing disposition, subsequent stays and mandate.\",\n        \"Precise scope of current implementation.\"\n      ],\n      \"record_support_confidence\": \"HIGH\",\n      \"confidence_scope\": \"Support in the reviewed record for the narrowly stated finding, not confidence in a broader causal theory.\"\n    },\n    {\n      \"finding_id\": \"E03\",\n      \"title\": \"Shutdown, selective restoration and expanded collaboration\",\n      \"evidence_classification\": \"COMPANY_PRIMARY_ACCOUNT_AND_COMMITMENTS\",\n      \"documented_finding\": \"Anthropic attributed its June shutdown to export controls. Its restoration announcement describes government-approved access and commitments for expanded evaluations, advance reporting, staff and compute.\",\n      \"source_ids\": [\n        \"S06\",\n        \"S07\"\n      ],\n      \"limitations\": [\n        \"Company account is not independent validation of its technical position.\",\n        \"Commitments do not prove complete delivery.\",\n        \"An exchange of concessions for restoration is not established.\"\n      ],\n      \"next_review_records\": [\n        \"Directive and technical assessment.\",\n        \"Executed collaboration agreements and amendments.\",\n        \"Selection criteria, staffing, compute and access records.\"\n      ],\n      \"record_support_confidence\": \"HIGH\",\n      \"confidence_scope\": \"Support in the reviewed record for the narrowly stated finding, not confidence in a broader causal theory.\"\n    },\n    {\n      \"finding_id\": \"E04\",\n      \"title\": \"Published AI and crypto ethics waivers\",\n      \"evidence_classification\": \"DOCUMENTED_BOUNDED_ETHICS_EXCEPTION\",\n      \"documented_finding\": \"White House waivers authorize Sacks participation in specified general policy matters affecting listed interests, with divestment measures, conditions and exclusions for specific-party matters.\",\n      \"source_ids\": [\n        \"S08\",\n        \"S09\"\n      ],\n      \"limitations\": [\n        \"Waivers do not themselves establish misconduct.\",\n        \"Contemporaneous schedules do not prove present holdings or compliance.\"\n      ],\n      \"next_review_records\": [\n        \"Updated holdings and completed divestment confirmations.\",\n        \"Recusal and participation records.\",\n        \"Condition-monitoring records.\"\n      ],\n      \"record_support_confidence\": \"HIGH\",\n      \"confidence_scope\": \"Support in the reviewed record for the narrowly stated finding, not confidence in a broader causal theory.\"\n    },\n    {\n      \"finding_id\": \"E05\",\n      \"title\": \"World Liberty conditional approval and peer comparison\",\n      \"evidence_classification\": \"REGULATORY_DECISION_WITH_COMPARATOR\",\n      \"documented_finding\": \"OCC conditionally approved World Liberty Trust Company on August 14 and recorded conflict concerns and passivity commitments. Agora received preliminary conditional approval in September; permission was not unique.\",\n      \"source_ids\": [\n        \"S10\",\n        \"S15\"\n      ],\n      \"limitations\": [\n        \"Preliminary approval is not permission to commence banking.\",\n        \"Favoritism is not established by approval alone.\",\n        \"Do not merge ownership of distinct World Liberty entities.\"\n      ],\n      \"next_review_records\": [\n        \"Comparable applications, timelines, conditions and communications.\",\n        \"Recusal, final approval and enforcement records.\",\n        \"Reconciled ownership and beneficial interests.\"\n      ],\n      \"record_support_confidence\": \"HIGH\",\n      \"confidence_scope\": \"Support in the reviewed record for the narrowly stated finding, not confidence in a broader causal theory.\"\n    },\n    {\n      \"finding_id\": \"E06\",\n      \"title\": \"Treasury access-control and information-handling failures\",\n      \"evidence_classification\": \"AUDIT_FINDING\",\n      \"documented_finding\": \"GAO documented inadvertent modification access and improperly transmitted payment information. It found no evidence of changes to system data; several recommendations remained open in October.\",\n      \"source_ids\": [\n        \"S11\"\n      ],\n      \"limitations\": [\n        \"Audited access occurred in 2025.\",\n        \"Does not establish altered payments or a connection to later outages.\"\n      ],\n      \"next_review_records\": [\n        \"Corrective-action evidence and recommendation closures.\",\n        \"Complete permissions, logs and incident handling records.\"\n      ],\n      \"record_support_confidence\": \"HIGH\",\n      \"confidence_scope\": \"Support in the reviewed record for the narrowly stated finding, not confidence in a broader causal theory.\"\n    },\n    {\n      \"finding_id\": \"E07\",\n      \"title\": \"Incomplete records prevented oversight assurance\",\n      \"evidence_classification\": \"AUDIT_FINDING_AND_DOCUMENTATION_GAP\",\n      \"documented_finding\": \"GAO reported insufficient detail on DOGE permissions across more than 23 systems and missing agency responses; a separate audit lacked EOP training and disclosure records.\",\n      \"source_ids\": [\n        \"S12\",\n        \"S13\"\n      ],\n      \"limitations\": [\n        \"Missing records do not prove the underlying training or disclosures never occurred.\",\n        \"Intent behind nonproduction is not established.\"\n      ],\n      \"next_review_records\": [\n        \"Complete requested agency production.\",\n        \"Reasons and responsibility for withholding.\",\n        \"Permissions, training, background-check and disclosure evidence.\"\n      ],\n      \"record_support_confidence\": \"HIGH\",\n      \"confidence_scope\": \"Support in the reviewed record for the narrowly stated finding, not confidence in a broader causal theory.\"\n    },\n    {\n      \"finding_id\": \"E08\",\n      \"title\": \"Government evaluation access predates current administration\",\n      \"evidence_classification\": \"HISTORICAL_COMPARATOR\",\n      \"documented_finding\": \"NIST announced pre- and post-release model access agreements in August 2024.\",\n      \"source_ids\": [\n        \"S14\"\n      ],\n      \"limitations\": [\n        \"Earlier collaboration does not establish equivalence to later coercive authorities or access terms.\"\n      ],\n      \"next_review_records\": [\n        \"Compare prior and current agreement scope, discretion, enforcement and partner selection.\"\n      ],\n      \"record_support_confidence\": \"HIGH\",\n      \"confidence_scope\": \"Support in the reviewed record for the narrowly stated finding, not confidence in a broader causal theory.\"\n    }\n  ],\n  \"project_2025_crosswalk\": [\n    {\n      \"printed_pages\": [\n        48\n      ],\n      \"mechanism\": \"Procurement leverage\",\n      \"finding_ids\": [\n        \"E01\",\n        \"E02\"\n      ],\n      \"relationship\": \"STRUCTURAL_ALIGNMENT_WITH_ACTUAL_CASE\",\n      \"direct_blueprint_causation_established\": false\n    },\n    {\n      \"printed_pages\": [\n        49\n      ],\n      \"mechanism\": \"Executive agency control\",\n      \"finding_ids\": [\n        \"E04\",\n        \"E05\"\n      ],\n      \"relationship\": \"INSTITUTIONAL_COMPARISON\",\n      \"direct_blueprint_causation_established\": false\n    },\n    {\n      \"printed_pages\": [\n        106\n      ],\n      \"mechanism\": \"Government AI capability\",\n      \"finding_ids\": [\n        \"E03\",\n        \"E08\"\n      ],\n      \"relationship\": \"ALIGNMENT_WITH_HISTORICAL_COUNTEREXAMPLE\",\n      \"direct_blueprint_causation_established\": false\n    },\n    {\n      \"printed_pages\": [],\n      \"mechanism\": \"Independent oversight visibility\",\n      \"finding_ids\": [\n        \"E06\",\n        \"E07\"\n      ],\n      \"relationship\": \"EMPIRICAL_EXTENSION_OF_PRIOR_ASSESSMENT\",\n      \"direct_blueprint_causation_established\": false\n    }\n  ],\n  \"availability_matrix\": [\n    {\n      \"question\": \"Exercised exclusion and judicial scrutiny\",\n      \"state\": \"PUBLIC_RECORD_AVAILABLE\",\n      \"finding_ids\": [\n        \"E01\",\n        \"E02\"\n      ]\n    },\n    {\n      \"question\": \"Expanded access collaboration\",\n      \"state\": \"PUBLIC_COMMITMENTS_IMPLEMENTATION_PARTLY_UNDISCLOSED\",\n      \"finding_ids\": [\n        \"E03\"\n      ]\n    },\n    {\n      \"question\": \"Ethics exceptions and approval decisions\",\n      \"state\": \"PUBLIC_RECORD_AVAILABLE_COMPLIANCE_PARTLY_UNDISCLOSED\",\n      \"finding_ids\": [\n        \"E04\",\n        \"E05\"\n      ]\n    },\n    {\n      \"question\": \"Oversight and security failures\",\n      \"state\": \"AUDITED_FINDINGS_AVAILABLE\",\n      \"finding_ids\": [\n        \"E06\",\n        \"E07\"\n      ]\n    },\n    {\n      \"question\": \"Preferential treatment or coercive bargains\",\n      \"state\": \"PARTLY_ASSESSABLE_ADDITIONAL_RECORDS_REQUIRED\",\n      \"finding_ids\": [\n        \"E01\",\n        \"E02\",\n        \"E03\",\n        \"E04\",\n        \"E05\"\n      ]\n    },\n    {\n      \"question\": \"Unified deliberate outage and market manipulation scheme\",\n      \"state\": \"NOT_ESTABLISHED_IN_REVIEWED_RECORD\",\n      \"finding_ids\": []\n    },\n    {\n      \"question\": \"Future abuse of new definitions or exceptions\",\n      \"state\": \"FUTURE_CONDUCT_NOT_YET_OBSERVABLE\",\n      \"finding_ids\": []\n    }\n  ],\n  \"review_questions\": [\n    \"Which judicial measures remain enforceable after subsequent orders, stays and mandates?\",\n    \"Were comparable models and providers evaluated using consistent standards?\",\n    \"What additional access was delivered under executed agreements?\",\n    \"Were access commitments conditions for restoration, or separately negotiated voluntary measures?\",\n    \"Did waiver holders comply with divestment, recusal and specific-party restrictions?\",\n    \"How do World Liberty processing, conditions and enforcement compare with peers?\",\n    \"Have audited access-control failures been corrected and verified?\",\n    \"Why were requested oversight records not produced, and who made those decisions?\",\n    \"Is any policy-dependent financial benefit traceable to an identified official?\",\n    \"Is there incident-specific evidence linking any actor to the outages, separate from timing?\"\n  ],\n  \"sources\": [\n    {\n      \"source_id\": \"S01\",\n      \"title\": \"GSA removal announcement, February 27, 2026\",\n      \"url\": \"https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-stands-with-president-trump-on-national-security-ai-directive-02272026\",\n      \"accessed_date\": \"2026-12-10\",\n      \"source_role\": \"government_primary_document\",\n      \"retrieval_note\": null\n    },\n    {\n      \"source_id\": \"S02\",\n      \"title\": \"GSA restoration announcement, April 3, 2026\",\n      \"url\": \"https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-issues-statement-on-anthropic-preliminary-injunction-04032026\",\n      \"accessed_date\": \"2026-12-10\",\n      \"source_role\": \"government_primary_document\",\n      \"retrieval_note\": null\n    },\n    {\n      \"source_id\": \"S03\",\n      \"title\": \"District court opinion, August 27, 2026, Dkt. 250, primary court document on a mirror\",\n      \"url\": \"https://business.cch.com/CybersecurityPrivacy/anthropicorder082826.pdf\",\n      \"accessed_date\": \"2026-12-10\",\n      \"source_role\": \"government_primary_document\",\n      \"retrieval_note\": \"Court-authored opinion read on a mirror; official metadata separately checked.\"\n    },\n    {\n      \"source_id\": \"S04\",\n      \"title\": \"D.C. Circuit opinion, September 25, 2026, cases 26-1049/26-1162\",\n      \"url\": \"https://www.govinfo.gov/content/pkg/USCOURTS-caDC-26-01049/pdf/USCOURTS-caDC-26-01049-0.pdf\",\n      \"accessed_date\": \"2026-12-10\",\n      \"source_role\": \"government_primary_document\",\n      \"retrieval_note\": null\n    },\n    {\n      \"source_id\": \"S05\",\n      \"title\": \"Anthropic SEC prospectus, litigation and export-control risk disclosures\",\n      \"url\": \"https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm\",\n      \"accessed_date\": \"2026-12-10\",\n      \"source_role\": \"company_primary_statement\",\n      \"retrieval_note\": null\n    },\n    {\n      \"source_id\": \"S06\",\n      \"title\": \"Anthropic directive statement, June 12, 2026\",\n      \"url\": \"https://www.anthropic.com/news/fable-mythos-access\",\n      \"accessed_date\": \"2026-12-10\",\n      \"source_role\": \"company_primary_statement\",\n      \"retrieval_note\": null\n    },\n    {\n      \"source_id\": \"S07\",\n      \"title\": \"Anthropic restoration and collaboration statement, June 30, 2026, updated July 1\",\n      \"url\": \"https://www.anthropic.com/news/redeploying-fable-5\",\n      \"accessed_date\": \"2026-12-10\",\n      \"source_role\": \"company_primary_statement\",\n      \"retrieval_note\": null\n    },\n    {\n      \"source_id\": \"S08\",\n      \"title\": \"White House AI-assets waiver for Sacks, published PDF\",\n      \"url\": \"https://www.whitehouse.gov/wp-content/uploads/2025/06/David-Sacks.pdf\",\n      \"accessed_date\": \"2026-12-10\",\n      \"source_role\": \"government_primary_document\",\n      \"retrieval_note\": null\n    },\n    {\n      \"source_id\": \"S09\",\n      \"title\": \"White House digital-assets waiver for Sacks, March 5, 2025\",\n      \"url\": \"https://www.whitehouse.gov/wp-content/uploads/2025/03/Memo-David-Sacks-3.5.2025-1.pdf\",\n      \"accessed_date\": \"2026-12-10\",\n      \"source_role\": \"government_primary_document\",\n      \"retrieval_note\": null\n    },\n    {\n      \"source_id\": \"S10\",\n      \"title\": \"OCC Corporate Decision 1385, August 14, 2026\",\n      \"url\": \"https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf\",\n      \"accessed_date\": \"2026-12-10\",\n      \"source_role\": \"government_primary_document\",\n      \"retrieval_note\": null\n    },\n    {\n      \"source_id\": \"S11\",\n      \"title\": \"GAO-26-108131, April 28, 2026, with recommendation updates\",\n      \"url\": \"https://www.gao.gov/products/gao-26-108131\",\n      \"accessed_date\": \"2026-12-10\",\n      \"source_role\": \"government_primary_document\",\n      \"retrieval_note\": null\n    },\n    {\n      \"source_id\": \"S12\",\n      \"title\": \"GAO-26-108192, September 29, 2026\",\n      \"url\": \"https://www.gao.gov/products/gao-26-108192\",\n      \"accessed_date\": \"2026-12-10\",\n      \"source_role\": \"government_primary_document\",\n      \"retrieval_note\": null\n    },\n    {\n      \"source_id\": \"S13\",\n      \"title\": \"GAO-26-108403, August 5, 2026\",\n      \"url\": \"https://www.gao.gov/products/gao-26-108403\",\n      \"accessed_date\": \"2026-12-10\",\n      \"source_role\": \"government_primary_document\",\n      \"retrieval_note\": null\n    },\n    {\n      \"source_id\": \"S14\",\n      \"title\": \"NIST access-agreement announcement, August 29, 2024\",\n      \"url\": \"https://www.nist.gov/news-events/news/2024/08/us-ai-safety-institute-signs-agreements-regarding-ai-safety-research\",\n      \"accessed_date\": \"2026-12-10\",\n      \"source_role\": \"government_primary_document\",\n      \"retrieval_note\": null\n    },\n    {\n      \"source_id\": \"S15\",\n      \"title\": \"OCC Corporate Decision 1393, Agora National Trust Bank, September 18, 2026\",\n      \"url\": \"https://occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1393.pdf\",\n      \"accessed_date\": \"2026-12-10\",\n      \"source_role\": \"government_primary_document\",\n      \"retrieval_note\": null\n    }\n  ],\n  \"additional_source_metadata\": {\n    \"S03\": {\n      \"official_metadata_url\": \"https://www.govinfo.gov/app/details/USCOURTS-cand-3_26-cv-01996/USCOURTS-cand-3_26-cv-01996-5\",\n      \"locator\": \"Dkt. 250, pp. 1–2, 53–59\"\n    },\n    \"S04\": {\n      \"locator\": \"Opinion pp. 4–9, 42–51; separate Section 4713 proceeding\"\n    },\n    \"S05\": {\n      \"locator\": \"Litigation and export-control risk disclosures; issuer account, not court docket\"\n    },\n    \"S07\": {\n      \"locator\": \"Restoration introduction and final government-partnership section\"\n    },\n    \"S08\": {\n      \"locator\": \"Sections III–VI; upload directory is not a signature-date finding\"\n    },\n    \"S09\": {\n      \"locator\": \"Sections V–VI and schedules\"\n    },\n    \"S10\": {\n      \"locator\": \"pp. 1–2, 5–7, 12–15\"\n    },\n    \"S11\": {\n      \"locator\": \"Findings and recommendation updates\"\n    },\n    \"S15\": {\n      \"locator\": \"pp. 1–3\"\n    }\n  },\n  \"provenance_limits\": [\n    \"This JSON structures research already completed; no new live source revalidation was performed in the formatting turn.\",\n    \"Parent hashes bind local input bytes, not the authenticity or immutability of external sources.\",\n    \"Source URLs are locators; full external documents are not embedded or independently hash-preserved.\",\n    \"Confidence labels apply to narrow record support, not unstated motives or a unified causal theory.\"\n  ]\n}\n",
+      "structured_content": {
+        "schema_version": "1.0.0",
+        "document_id": "PROJECT_2025_AI_SI_EVIDENCE_ADDENDUM_02_2026-12-10",
+        "document_type": "machine_readable_evidence_addendum",
+        "title": "Evidence available now: executive AI control, oversight and financial interests",
+        "created_date": "2026-12-10",
+        "timezone": "America/Chicago",
+        "research_as_of": "2026-12-10",
+        "status": "READY_FOR_REVIEW",
+        "relationship": {
+          "operation": "ADDITIVE",
+          "supersedes_parent": false,
+          "parent_documents": [
+            {
+              "filename": "Project_2025_AI_SI_Assessment_2026-12-10.md",
+              "library_file_id": "libfile_fde3_f-2e7c2a4fff58819184d78f502452346d_593d67df72708191a0d5aedfb9fa5118",
+              "format": "text/markdown",
+              "role": "original_assessment",
+              "sha256": "e79e6a189a2a3fbd24bc5abeafee7e36cf6cbf4ecdf3b43252d4ede29facc212",
+              "bytes": 12802
+            },
+            {
+              "filename": "Available_Evidence_AI_Control_Oversight_2026-12-10.md",
+              "library_file_id": "libfile_fde3_f-c65f5b24ee808191a7081d83bf81e8d7_593d67df72708191a0d5aedfb9fa5118",
+              "format": "text/markdown",
+              "role": "new_evidence_narrative",
+              "sha256": "ccea0029f83ed97402d43e611662cd3f211c72bec94b3735d1fa2d6d9a1731c4",
+              "bytes": 15507
+            }
+          ],
+          "format_note": "The two identified parent artifacts are Markdown. No earlier JSON parent identifier was supplied or inferred."
+        },
+        "scope": {
+          "included": [
+            "Existing implemented actions",
+            "Judicial findings and contrary outcomes",
+            "Company access commitments",
+            "Ethics exceptions",
+            "Regulatory comparison",
+            "Audit findings",
+            "Project 2025 institutional crosswalk"
+          ],
+          "excluded": [
+            "Forensic attribution of individual outages",
+            "Complete current litigation docket certification",
+            "Market impact or insider-trading calculation",
+            "Conclusion that all incidents form a single operation"
+          ],
+          "external_writes": "Only this requested review artifact was saved. No ERL, repository, agency, email or monitoring changes."
+        },
+        "answer_to_user_question": {
+          "evidence_available_now": true,
+          "must_wait_for_further_crises": false,
+          "assessment_revision": "The earlier prospective framing understated existing evidence of exercised executive leverage and documented oversight failures.",
+          "remaining_gap_types": [
+            "Existing but undisclosed records",
+            "Implementation not independently demonstrated",
+            "Disputed legal or technical claims",
+            "Future actions not yet observable"
+          ]
+        },
+        "findings": [
+          {
+            "finding_id": "E01",
+            "title": "Implemented exclusion, restoration and retaliation ruling",
+            "evidence_classification": "AGENCY_ACTION_AND_JUDICIAL_FINDING",
+            "documented_finding": "GSA announced Anthropic removal on February 27 and restoration on April 3. The August 27 district-court opinion largely found unlawful retaliation, due-process and administrative-law violations in the challenged measures.",
+            "source_ids": [
+              "S01",
+              "S02",
+              "S03"
+            ],
+            "limitations": [
+              "Subject to appellate proceedings.",
+              "Does not invalidate every separate security designation.",
+              "Does not determine causes of unrelated outages."
+            ],
+            "next_review_records": [
+              "Subsequent district and Ninth Circuit orders, stays and mandates.",
+              "Agency implementation records."
+            ],
+            "record_support_confidence": "HIGH",
+            "confidence_scope": "Support in the reviewed record for the narrowly stated finding, not confidence in a broader causal theory."
+          },
+          {
+            "finding_id": "E02",
+            "title": "Separate procurement exclusion upheld",
+            "evidence_classification": "JUDICIAL_FINDING_WITH_DISSENT",
+            "documented_finding": "The September 25 D.C. Circuit majority upheld the distinct Section 4713 exclusion; a judge dissented. The SEC prospectus reports rehearing requests and appeals in the litigation.",
+            "source_ids": [
+              "S04",
+              "S05"
+            ],
+            "limitations": [
+              "Distinct authority and proceeding from E01.",
+              "Latest merits decisions located, not a certified complete current docket."
+            ],
+            "next_review_records": [
+              "Rehearing disposition, subsequent stays and mandate.",
+              "Precise scope of current implementation."
+            ],
+            "record_support_confidence": "HIGH",
+            "confidence_scope": "Support in the reviewed record for the narrowly stated finding, not confidence in a broader causal theory."
+          },
+          {
+            "finding_id": "E03",
+            "title": "Shutdown, selective restoration and expanded collaboration",
+            "evidence_classification": "COMPANY_PRIMARY_ACCOUNT_AND_COMMITMENTS",
+            "documented_finding": "Anthropic attributed its June shutdown to export controls. Its restoration announcement describes government-approved access and commitments for expanded evaluations, advance reporting, staff and compute.",
+            "source_ids": [
+              "S06",
+              "S07"
+            ],
+            "limitations": [
+              "Company account is not independent validation of its technical position.",
+              "Commitments do not prove complete delivery.",
+              "An exchange of concessions for restoration is not established."
+            ],
+            "next_review_records": [
+              "Directive and technical assessment.",
+              "Executed collaboration agreements and amendments.",
+              "Selection criteria, staffing, compute and access records."
+            ],
+            "record_support_confidence": "HIGH",
+            "confidence_scope": "Support in the reviewed record for the narrowly stated finding, not confidence in a broader causal theory."
+          },
+          {
+            "finding_id": "E04",
+            "title": "Published AI and crypto ethics waivers",
+            "evidence_classification": "DOCUMENTED_BOUNDED_ETHICS_EXCEPTION",
+            "documented_finding": "White House waivers authorize Sacks participation in specified general policy matters affecting listed interests, with divestment measures, conditions and exclusions for specific-party matters.",
+            "source_ids": [
+              "S08",
+              "S09"
+            ],
+            "limitations": [
+              "Waivers do not themselves establish misconduct.",
+              "Contemporaneous schedules do not prove present holdings or compliance."
+            ],
+            "next_review_records": [
+              "Updated holdings and completed divestment confirmations.",
+              "Recusal and participation records.",
+              "Condition-monitoring records."
+            ],
+            "record_support_confidence": "HIGH",
+            "confidence_scope": "Support in the reviewed record for the narrowly stated finding, not confidence in a broader causal theory."
+          },
+          {
+            "finding_id": "E05",
+            "title": "World Liberty conditional approval and peer comparison",
+            "evidence_classification": "REGULATORY_DECISION_WITH_COMPARATOR",
+            "documented_finding": "OCC conditionally approved World Liberty Trust Company on August 14 and recorded conflict concerns and passivity commitments. Agora received preliminary conditional approval in September; permission was not unique.",
+            "source_ids": [
+              "S10",
+              "S15"
+            ],
+            "limitations": [
+              "Preliminary approval is not permission to commence banking.",
+              "Favoritism is not established by approval alone.",
+              "Do not merge ownership of distinct World Liberty entities."
+            ],
+            "next_review_records": [
+              "Comparable applications, timelines, conditions and communications.",
+              "Recusal, final approval and enforcement records.",
+              "Reconciled ownership and beneficial interests."
+            ],
+            "record_support_confidence": "HIGH",
+            "confidence_scope": "Support in the reviewed record for the narrowly stated finding, not confidence in a broader causal theory."
+          },
+          {
+            "finding_id": "E06",
+            "title": "Treasury access-control and information-handling failures",
+            "evidence_classification": "AUDIT_FINDING",
+            "documented_finding": "GAO documented inadvertent modification access and improperly transmitted payment information. It found no evidence of changes to system data; several recommendations remained open in October.",
+            "source_ids": [
+              "S11"
+            ],
+            "limitations": [
+              "Audited access occurred in 2025.",
+              "Does not establish altered payments or a connection to later outages."
+            ],
+            "next_review_records": [
+              "Corrective-action evidence and recommendation closures.",
+              "Complete permissions, logs and incident handling records."
+            ],
+            "record_support_confidence": "HIGH",
+            "confidence_scope": "Support in the reviewed record for the narrowly stated finding, not confidence in a broader causal theory."
+          },
+          {
+            "finding_id": "E07",
+            "title": "Incomplete records prevented oversight assurance",
+            "evidence_classification": "AUDIT_FINDING_AND_DOCUMENTATION_GAP",
+            "documented_finding": "GAO reported insufficient detail on DOGE permissions across more than 23 systems and missing agency responses; a separate audit lacked EOP training and disclosure records.",
+            "source_ids": [
+              "S12",
+              "S13"
+            ],
+            "limitations": [
+              "Missing records do not prove the underlying training or disclosures never occurred.",
+              "Intent behind nonproduction is not established."
+            ],
+            "next_review_records": [
+              "Complete requested agency production.",
+              "Reasons and responsibility for withholding.",
+              "Permissions, training, background-check and disclosure evidence."
+            ],
+            "record_support_confidence": "HIGH",
+            "confidence_scope": "Support in the reviewed record for the narrowly stated finding, not confidence in a broader causal theory."
+          },
+          {
+            "finding_id": "E08",
+            "title": "Government evaluation access predates current administration",
+            "evidence_classification": "HISTORICAL_COMPARATOR",
+            "documented_finding": "NIST announced pre- and post-release model access agreements in August 2024.",
+            "source_ids": [
+              "S14"
+            ],
+            "limitations": [
+              "Earlier collaboration does not establish equivalence to later coercive authorities or access terms."
+            ],
+            "next_review_records": [
+              "Compare prior and current agreement scope, discretion, enforcement and partner selection."
+            ],
+            "record_support_confidence": "HIGH",
+            "confidence_scope": "Support in the reviewed record for the narrowly stated finding, not confidence in a broader causal theory."
+          }
+        ],
+        "project_2025_crosswalk": [
+          {
+            "printed_pages": [
+              48
+            ],
+            "mechanism": "Procurement leverage",
+            "finding_ids": [
+              "E01",
+              "E02"
+            ],
+            "relationship": "STRUCTURAL_ALIGNMENT_WITH_ACTUAL_CASE",
+            "direct_blueprint_causation_established": false
+          },
+          {
+            "printed_pages": [
+              49
+            ],
+            "mechanism": "Executive agency control",
+            "finding_ids": [
+              "E04",
+              "E05"
+            ],
+            "relationship": "INSTITUTIONAL_COMPARISON",
+            "direct_blueprint_causation_established": false
+          },
+          {
+            "printed_pages": [
+              106
+            ],
+            "mechanism": "Government AI capability",
+            "finding_ids": [
+              "E03",
+              "E08"
+            ],
+            "relationship": "ALIGNMENT_WITH_HISTORICAL_COUNTEREXAMPLE",
+            "direct_blueprint_causation_established": false
+          },
+          {
+            "printed_pages": [],
+            "mechanism": "Independent oversight visibility",
+            "finding_ids": [
+              "E06",
+              "E07"
+            ],
+            "relationship": "EMPIRICAL_EXTENSION_OF_PRIOR_ASSESSMENT",
+            "direct_blueprint_causation_established": false
+          }
+        ],
+        "availability_matrix": [
+          {
+            "question": "Exercised exclusion and judicial scrutiny",
+            "state": "PUBLIC_RECORD_AVAILABLE",
+            "finding_ids": [
+              "E01",
+              "E02"
+            ]
+          },
+          {
+            "question": "Expanded access collaboration",
+            "state": "PUBLIC_COMMITMENTS_IMPLEMENTATION_PARTLY_UNDISCLOSED",
+            "finding_ids": [
+              "E03"
+            ]
+          },
+          {
+            "question": "Ethics exceptions and approval decisions",
+            "state": "PUBLIC_RECORD_AVAILABLE_COMPLIANCE_PARTLY_UNDISCLOSED",
+            "finding_ids": [
+              "E04",
+              "E05"
+            ]
+          },
+          {
+            "question": "Oversight and security failures",
+            "state": "AUDITED_FINDINGS_AVAILABLE",
+            "finding_ids": [
+              "E06",
+              "E07"
+            ]
+          },
+          {
+            "question": "Preferential treatment or coercive bargains",
+            "state": "PARTLY_ASSESSABLE_ADDITIONAL_RECORDS_REQUIRED",
+            "finding_ids": [
+              "E01",
+              "E02",
+              "E03",
+              "E04",
+              "E05"
+            ]
+          },
+          {
+            "question": "Unified deliberate outage and market manipulation scheme",
+            "state": "NOT_ESTABLISHED_IN_REVIEWED_RECORD",
+            "finding_ids": []
+          },
+          {
+            "question": "Future abuse of new definitions or exceptions",
+            "state": "FUTURE_CONDUCT_NOT_YET_OBSERVABLE",
+            "finding_ids": []
+          }
+        ],
+        "review_questions": [
+          "Which judicial measures remain enforceable after subsequent orders, stays and mandates?",
+          "Were comparable models and providers evaluated using consistent standards?",
+          "What additional access was delivered under executed agreements?",
+          "Were access commitments conditions for restoration, or separately negotiated voluntary measures?",
+          "Did waiver holders comply with divestment, recusal and specific-party restrictions?",
+          "How do World Liberty processing, conditions and enforcement compare with peers?",
+          "Have audited access-control failures been corrected and verified?",
+          "Why were requested oversight records not produced, and who made those decisions?",
+          "Is any policy-dependent financial benefit traceable to an identified official?",
+          "Is there incident-specific evidence linking any actor to the outages, separate from timing?"
+        ],
+        "sources": [
+          {
+            "source_id": "S01",
+            "title": "GSA removal announcement, February 27, 2026",
+            "url": "https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-stands-with-president-trump-on-national-security-ai-directive-02272026",
+            "accessed_date": "2026-12-10",
+            "source_role": "government_primary_document",
+            "retrieval_note": null
+          },
+          {
+            "source_id": "S02",
+            "title": "GSA restoration announcement, April 3, 2026",
+            "url": "https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-issues-statement-on-anthropic-preliminary-injunction-04032026",
+            "accessed_date": "2026-12-10",
+            "source_role": "government_primary_document",
+            "retrieval_note": null
+          },
+          {
+            "source_id": "S03",
+            "title": "District court opinion, August 27, 2026, Dkt. 250, primary court document on a mirror",
+            "url": "https://business.cch.com/CybersecurityPrivacy/anthropicorder082826.pdf",
+            "accessed_date": "2026-12-10",
+            "source_role": "government_primary_document",
+            "retrieval_note": "Court-authored opinion read on a mirror; official metadata separately checked."
+          },
+          {
+            "source_id": "S04",
+            "title": "D.C. Circuit opinion, September 25, 2026, cases 26-1049/26-1162",
+            "url": "https://www.govinfo.gov/content/pkg/USCOURTS-caDC-26-01049/pdf/USCOURTS-caDC-26-01049-0.pdf",
+            "accessed_date": "2026-12-10",
+            "source_role": "government_primary_document",
+            "retrieval_note": null
+          },
+          {
+            "source_id": "S05",
+            "title": "Anthropic SEC prospectus, litigation and export-control risk disclosures",
+            "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+            "accessed_date": "2026-12-10",
+            "source_role": "company_primary_statement",
+            "retrieval_note": null
+          },
+          {
+            "source_id": "S06",
+            "title": "Anthropic directive statement, June 12, 2026",
+            "url": "https://www.anthropic.com/news/fable-mythos-access",
+            "accessed_date": "2026-12-10",
+            "source_role": "company_primary_statement",
+            "retrieval_note": null
+          },
+          {
+            "source_id": "S07",
+            "title": "Anthropic restoration and collaboration statement, June 30, 2026, updated July 1",
+            "url": "https://www.anthropic.com/news/redeploying-fable-5",
+            "accessed_date": "2026-12-10",
+            "source_role": "company_primary_statement",
+            "retrieval_note": null
+          },
+          {
+            "source_id": "S08",
+            "title": "White House AI-assets waiver for Sacks, published PDF",
+            "url": "https://www.whitehouse.gov/wp-content/uploads/2025/06/David-Sacks.pdf",
+            "accessed_date": "2026-12-10",
+            "source_role": "government_primary_document",
+            "retrieval_note": null
+          },
+          {
+            "source_id": "S09",
+            "title": "White House digital-assets waiver for Sacks, March 5, 2025",
+            "url": "https://www.whitehouse.gov/wp-content/uploads/2025/03/Memo-David-Sacks-3.5.2025-1.pdf",
+            "accessed_date": "2026-12-10",
+            "source_role": "government_primary_document",
+            "retrieval_note": null
+          },
+          {
+            "source_id": "S10",
+            "title": "OCC Corporate Decision 1385, August 14, 2026",
+            "url": "https://www.occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1385.pdf",
+            "accessed_date": "2026-12-10",
+            "source_role": "government_primary_document",
+            "retrieval_note": null
+          },
+          {
+            "source_id": "S11",
+            "title": "GAO-26-108131, April 28, 2026, with recommendation updates",
+            "url": "https://www.gao.gov/products/gao-26-108131",
+            "accessed_date": "2026-12-10",
+            "source_role": "government_primary_document",
+            "retrieval_note": null
+          },
+          {
+            "source_id": "S12",
+            "title": "GAO-26-108192, September 29, 2026",
+            "url": "https://www.gao.gov/products/gao-26-108192",
+            "accessed_date": "2026-12-10",
+            "source_role": "government_primary_document",
+            "retrieval_note": null
+          },
+          {
+            "source_id": "S13",
+            "title": "GAO-26-108403, August 5, 2026",
+            "url": "https://www.gao.gov/products/gao-26-108403",
+            "accessed_date": "2026-12-10",
+            "source_role": "government_primary_document",
+            "retrieval_note": null
+          },
+          {
+            "source_id": "S14",
+            "title": "NIST access-agreement announcement, August 29, 2024",
+            "url": "https://www.nist.gov/news-events/news/2024/08/us-ai-safety-institute-signs-agreements-regarding-ai-safety-research",
+            "accessed_date": "2026-12-10",
+            "source_role": "government_primary_document",
+            "retrieval_note": null
+          },
+          {
+            "source_id": "S15",
+            "title": "OCC Corporate Decision 1393, Agora National Trust Bank, September 18, 2026",
+            "url": "https://occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1393.pdf",
+            "accessed_date": "2026-12-10",
+            "source_role": "government_primary_document",
+            "retrieval_note": null
+          }
+        ],
+        "additional_source_metadata": {
+          "S03": {
+            "official_metadata_url": "https://www.govinfo.gov/app/details/USCOURTS-cand-3_26-cv-01996/USCOURTS-cand-3_26-cv-01996-5",
+            "locator": "Dkt. 250, pp. 1–2, 53–59"
+          },
+          "S04": {
+            "locator": "Opinion pp. 4–9, 42–51; separate Section 4713 proceeding"
+          },
+          "S05": {
+            "locator": "Litigation and export-control risk disclosures; issuer account, not court docket"
+          },
+          "S07": {
+            "locator": "Restoration introduction and final government-partnership section"
+          },
+          "S08": {
+            "locator": "Sections III–VI; upload directory is not a signature-date finding"
+          },
+          "S09": {
+            "locator": "Sections V–VI and schedules"
+          },
+          "S10": {
+            "locator": "pp. 1–2, 5–7, 12–15"
+          },
+          "S11": {
+            "locator": "Findings and recommendation updates"
+          },
+          "S15": {
+            "locator": "pp. 1–3"
+          }
+        },
+        "provenance_limits": [
+          "This JSON structures research already completed; no new live source revalidation was performed in the formatting turn.",
+          "Parent hashes bind local input bytes, not the authenticity or immutability of external sources.",
+          "Source URLs are locators; full external documents are not embedded or independently hash-preserved.",
+          "Confidence labels apply to narrow record support, not unstated motives or a unified causal theory."
+        ]
+      }
+    }
+  ]
+}
