@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_5A89C230E35A6219",
+  "byte_length": 106521,
+  "candidate_path": "discovery_candidates/2026-12-12/CAND-ECA6FF29426C91357B46.json",
+  "capture_id": "CAP-ECA6FF29426C91357B46",
+  "capture_status": "captured",
+  "captured_at": "2026-12-12T12:27:08Z",
+  "content_sha256": "eca6ff29426c91357b46e2d1a02fd4b4a3607ef7c6096d1e71d9c6792e47f962",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-12/eca6ff29426c91357b46e2d1a02fd4b4a3607ef7c6096d1e71d9c6792e47f962.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/wrong-country-wrong-ballot-ice-hsi-agents-arrest-italian-national-illegal-voting"
+}

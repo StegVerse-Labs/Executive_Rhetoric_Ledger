@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_9BB136B55A013377",
+  "byte_length": 106543,
+  "candidate_path": "discovery_candidates/2026-12-12/CAND-FF76C8D48E031D836315.json",
+  "capture_id": "CAP-FF76C8D48E031D836315",
+  "capture_status": "captured",
+  "captured_at": "2026-12-12T12:27:08Z",
+  "content_sha256": "ff76c8d48e031d83631504da473fb9ef22ac450b9b7889a43232a0394df6dc58",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-12/ff76c8d48e031d83631504da473fb9ef22ac450b9b7889a43232a0394df6dc58.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/once-just-wasnt-enough-ice-takes-custody-repeat-immigration-offender"
+}

@@ -1,0 +1,499 @@
+{
+  "clusters": [
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-DFD1857ACFB9D0EF76EB",
+      "cluster_key": "b85bfe88f27e5c5e865609ccf6b9889bd98b7485e272db343f423e637ba57f47",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-0904D0DB05829C2D754C"
+      ],
+      "member_hashes": [
+        "0904d0db05829c2d754c34689f76ea958b247f1800e0696f603e176dcc3aa78a"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-9731241F911D7F979E62",
+      "cluster_key": "693b6f46b51c2f501d2cb8aaf4349fcb0afb3dca287ccdfeda9021c152d03236",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-0DF2D71E64D0DC926667"
+      ],
+      "member_hashes": [
+        "0df2d71e64d0dc926667ae88062497131a627f4c32674d2633fca3ac4951ab99"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-696945D4E380BFAE8370",
+      "cluster_key": "c4261c1b2b9bd42c3a17b1014c4654b3be3a67caf0e8ecab5ee883add10ec444",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-1152B6EFF359820A2394"
+      ],
+      "member_hashes": [
+        "1152b6eff359820a2394212f1b86d49bf4c24840bdf8bd66ed67fcfe56cb9c69"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-C33DDB4998381932B124",
+      "cluster_key": "af44ef3c01342ac3399a39bd2df28b8c3bb260aeb23a0b528ace8aed5c75fab0",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-2AD42444B0B812956EAA"
+      ],
+      "member_hashes": [
+        "2ad42444b0b812956eaaf9d5a27239621d2ecda5476dd5f8e05809c223e5f41f"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-398B2EFDBBCF208744A3",
+      "cluster_key": "1d3262be9ddbfa11ca7e39c3e310ede91fb6bf241cbc68d725f8335f32c1e232",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-2D93AA522141228F8A91"
+      ],
+      "member_hashes": [
+        "2d93aa522141228f8a9163eea93b9ea23cea685ce536a78186b1433be3edae5e"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-E8C41607460E3CA60A9D",
+      "cluster_key": "538addfc20c8523db35eff9636a82bc0701b459652d101e40e0ea40c1adf2f73",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-2E351E792C1D9BC7A943"
+      ],
+      "member_hashes": [
+        "2e351e792c1d9bc7a943c3aa9f137ae6b4bbd704bae2b923037e7eb213207f3d"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-E026DE6AE5548C96025C",
+      "cluster_key": "c26ad9fedfbc1770eae1d1fb11e04914a3859d8f4cf01b452f5219fd89971646",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-44CADB943AC3257DC734"
+      ],
+      "member_hashes": [
+        "44cadb943ac3257dc734829daad8775cb01b14a46f4514aad9d7b0b159dfe1f7"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-4FBEA2522CBADFD8CFC8",
+      "cluster_key": "5942331ac5ed5b72e0a856fcf65f10dfcba62b1dd502ea3e6647a71eee24f07b",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-63B4B28849D3C1CE5E95"
+      ],
+      "member_hashes": [
+        "63b4b28849d3c1ce5e956ce56dd451a0d0cdf12f61920b9f779796be7c3733f5"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-0F9FC5F85372C0558F9E",
+      "cluster_key": "a10a29b4e811e273007ca586b68c8984cb174ae3011fa3d193410bbf241c1465",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-65148491347BD0C39432"
+      ],
+      "member_hashes": [
+        "65148491347bd0c3943244e7cce8240c3405c489f379bb788f4ce6c17ba73300"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-7A67422003CF4DC46FDE",
+      "cluster_key": "f5b0b987f6f1f787a76f330ab5924af3ac0a829de2af4d09193241c896531fb8",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-6600930F8D2AB93847EE"
+      ],
+      "member_hashes": [
+        "6600930f8d2ab93847ee92f5b4f034605076f5a594f21a851d9042dde47ff9dc"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-FF2791E6471C9F2A10D6",
+      "cluster_key": "8d615942eb6518cc151c34f5aac9f42d24c35227ba1707d41b1e5877f28e015e",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-6820F5124CEF25EA68F4"
+      ],
+      "member_hashes": [
+        "6820f5124cef25ea68f4909a3bd639e4eb60045e877295beb0ebbedfe1371711"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-4D8B5E711CBE2F999A91",
+      "cluster_key": "b1bc88c1aaf1d83988adf7b7bf0820c30393b5d3357c83bddeb158eb9993d8a1",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-82838D5D1E725B718C9E"
+      ],
+      "member_hashes": [
+        "82838d5d1e725b718c9e15bcadaf613ddb8ed46ec898c6aeb3fc963676faf894"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-84326602A6BDA6B5F467",
+      "cluster_key": "9f4b5d9ddf0bd47ac67c167dca95be016baddfd5373a2e5b86782cfaca343403",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-82A4C198F9E23538DCF5"
+      ],
+      "member_hashes": [
+        "82a4c198f9e23538dcf50a351c27e2f42458fc694a4a036a21eef00042e5ebba"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-0091CE2FBF65BA1E502D",
+      "cluster_key": "a486be90476d5672fbede04de0ce783704a37f90aa1014d0b6cc43afedcda275",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-85E0DDD30D65F9696F22"
+      ],
+      "member_hashes": [
+        "85e0ddd30d65f9696f228e648bd296304d455a7a2045867cef496d4909f3f60b"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-D4BFAFADB038BF103A84",
+      "cluster_key": "127d8671fda7025b0dd13047e7943119df722f101306c8990babc7333089e346",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-8614C620BF10C59BC97E"
+      ],
+      "member_hashes": [
+        "8614c620bf10c59bc97ecf47ab407327f549648bb5c0d0369180617d71667df3"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-CB6ABD34C679888BE371",
+      "cluster_key": "2fa0ff01cc62f2abb73dd9daf1175276e2595b78cdeb49b1560d2b6e97789a51",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-88C43B825CC72F384232"
+      ],
+      "member_hashes": [
+        "88c43b825cc72f3842326ce973acdb86bf81be47df316c5d7279cd93075cfbba"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-A227FE390C094347EA78",
+      "cluster_key": "8b4a2f06ca6e492e73df38aa34376b9a9755054ecd3f19eb54e22d4c6257a908",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-8CD59663E7B305293DA5"
+      ],
+      "member_hashes": [
+        "8cd59663e7b305293da583febaed2d1f217abc42033f828935aabf667f19e12c"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-29B137DD91E0E4D484EA",
+      "cluster_key": "e4cdef1e6748d17e8a572894ef01c1e2c4524ec1e8e0c1d3d69167c7811fd159",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-9C0A4CF3D81577498826"
+      ],
+      "member_hashes": [
+        "9c0a4cf3d81577498826b51e4ee1fd32f79e7edb8ec3067923aed8b00cfd1385"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-DD5E8DA8E3B6ACD2E7B7",
+      "cluster_key": "eae29a09d94fc103a6cb1c759a6ba96025cbe14ae9440948925ccca1238dfe2c",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-A2855A32EBF184334079"
+      ],
+      "member_hashes": [
+        "a2855a32ebf184334079a5e96b9751f752dbf72f7b566a198cc7e4cc417dfb2f"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-39348C664F07BAC310A1",
+      "cluster_key": "4f1326af160041db5287180a5d7a907425637d6c1370cf9ee6da0066d003fe4f",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-A56EA195E3D251B93E62"
+      ],
+      "member_hashes": [
+        "a56ea195e3d251b93e627da4cea4e02b5b3fdb4327d7970634f5c02ad0c4cb93"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-D5497A38B5CD5F86ECD2",
+      "cluster_key": "8db9a8074bfc9e31229ec7edefcad2a1f0123da3c0893dad81a8e9d68b5a939d",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-A851BF8A816C5473CC5E"
+      ],
+      "member_hashes": [
+        "a851bf8a816c5473cc5e267ccc7c79ba2a55507dd33eb925c6a888843f674a80"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-4B3A29F0D3ECFDA6A8E0",
+      "cluster_key": "7ed61760d69e06bf83e7f954f83e5462235be357780f8c2e7ce5f3fb50a4efb4",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-B8E57E75775F6B4ECD3F"
+      ],
+      "member_hashes": [
+        "b8e57e75775f6b4ecd3fc1b4be8d431977e526d2b9a210143317425042e8ccd2"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-87FA202C92512E728B4E",
+      "cluster_key": "eb8f861fdda337d6ccc5eb0aa78cc3f27f853b1c08aa450e0bdacd49e9204d11",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-EAA1854B2E669594E304"
+      ],
+      "member_hashes": [
+        "eaa1854b2e669594e304786047ca6325946be4423c470d0a5d5dc0b1da23a2c4"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-3A075534132D806961CD",
+      "cluster_key": "ad6ff2feb071500ed455fa05b852586e86ec07cf77c30acf8df39cf89cca97b5",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-EB7A6C4152B311178245"
+      ],
+      "member_hashes": [
+        "eb7a6c4152b311178245c5911b8e6afeed60c240737e3e669e57d68881b2a628"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-06D2D0F808CB003D5EDE",
+      "cluster_key": "356f05c0a63e416d4fd9821143a0ef26a7a9c94a6c0e5ff3c7b89b260abe8f6d",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-ECA6FF29426C91357B46"
+      ],
+      "member_hashes": [
+        "eca6ff29426c91357b46e2d1a02fd4b4a3607ef7c6096d1e71d9c6792e47f962"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    },
+    {
+      "automation_authority": {
+        "may_group": true,
+        "may_merge_records": false,
+        "may_promote": false
+      },
+      "cluster_id": "CLUSTER-D472DFF789B6056157A7",
+      "cluster_key": "16193b0f025e4fb683a670ba39b08aefd86923a99bd9785b80d2c25ea1591b4c",
+      "cluster_status": "candidate-cluster",
+      "member_candidate_ids": [
+        "CAND-FF76C8D48E031D836315"
+      ],
+      "member_hashes": [
+        "ff76c8d48e031d83631504da473fb9ef22ac450b9b7889a43232a0394df6dc58"
+      ],
+      "minimum_similarity": 1.0,
+      "review_status": "cluster-review-required",
+      "similarity_method": "normalized-token-jaccard"
+    }
+  ],
+  "threshold": 0.72
+}

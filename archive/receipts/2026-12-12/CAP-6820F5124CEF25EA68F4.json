@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_215A413A3C85123A",
+  "byte_length": 105618,
+  "candidate_path": "discovery_candidates/2026-12-12/CAND-6820F5124CEF25EA68F4.json",
+  "capture_id": "CAP-6820F5124CEF25EA68F4",
+  "capture_status": "captured",
+  "captured_at": "2026-12-12T12:27:08Z",
+  "content_sha256": "6820f5124cef25ea68f4909a3bd639e4eb60045e877295beb0ebbedfe1371711",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-12/6820f5124cef25ea68f4909a3bd639e4eb60045e877295beb0ebbedfe1371711.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/ice-arrests-illegal-voter-charged-multiple-theft-offenses"
+}

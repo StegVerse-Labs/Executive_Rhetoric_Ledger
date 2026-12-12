@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_CBP_MEDIA_RELEASES_DBF94789EDC047E9",
+  "byte_length": 114311,
+  "candidate_path": "discovery_candidates/2026-12-12/CAND-A2855A32EBF184334079.json",
+  "capture_id": "CAP-A2855A32EBF184334079",
+  "capture_status": "captured",
+  "captured_at": "2026-12-12T12:27:08Z",
+  "content_sha256": "a2855a32ebf184334079a5e96b9751f752dbf72f7b566a198cc7e4cc417dfb2f",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-12/a2855a32ebf184334079a5e96b9751f752dbf72f7b566a198cc7e4cc417dfb2f.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.cbp.gov/newsroom/local-media-release/border-patrol-thwarts-smuggling-attempt-javier-vega-jr-checkpoint"
+}

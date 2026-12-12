@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_78A2103768B24FB4",
+  "byte_length": 108841,
+  "candidate_path": "discovery_candidates/2026-12-12/CAND-82838D5D1E725B718C9E.json",
+  "capture_id": "CAP-82838D5D1E725B718C9E",
+  "capture_status": "captured",
+  "captured_at": "2026-12-12T12:27:08Z",
+  "content_sha256": "82838d5d1e725b718c9e15bcadaf613ddb8ed46ec898c6aeb3fc963676faf894",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-12/82838d5d1e725b718c9e15bcadaf613ddb8ed46ec898c6aeb3fc963676faf894.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/ice-philadelphia-arrests-violent-criminal-previously-removed-us"
+}

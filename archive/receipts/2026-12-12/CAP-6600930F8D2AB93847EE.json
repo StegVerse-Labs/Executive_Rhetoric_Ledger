@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_5073CDFF22A99D7A",
+  "byte_length": 105378,
+  "candidate_path": "discovery_candidates/2026-12-12/CAND-6600930F8D2AB93847EE.json",
+  "capture_id": "CAP-6600930F8D2AB93847EE",
+  "capture_status": "captured",
+  "captured_at": "2026-12-12T12:27:08Z",
+  "content_sha256": "6600930f8d2ab93847ee92f5b4f034605076f5a594f21a851d9042dde47ff9dc",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-12/6600930f8d2ab93847ee92f5b4f034605076f5a594f21a851d9042dde47ff9dc.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/ice-arrests-convicted-drunk-driver-illegal-voter"
+}

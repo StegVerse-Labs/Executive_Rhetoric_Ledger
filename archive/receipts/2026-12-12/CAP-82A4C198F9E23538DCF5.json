@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_85875454981ED7FF",
+  "byte_length": 109083,
+  "candidate_path": "discovery_candidates/2026-12-12/CAND-82A4C198F9E23538DCF5.json",
+  "capture_id": "CAP-82A4C198F9E23538DCF5",
+  "capture_status": "captured",
+  "captured_at": "2026-12-12T12:27:08Z",
+  "content_sha256": "82a4c198f9e23538dcf50a351c27e2f42458fc694a4a036a21eef00042e5ebba",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-12/82a4c198f9e23538dcf50a351c27e2f42458fc694a4a036a21eef00042e5ebba.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/hsi-and-ero-omaha-arrest-motherdaughter-fugitive-team-wanted-100-foreign-warrants-and"
+}

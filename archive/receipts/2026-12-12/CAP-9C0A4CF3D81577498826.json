@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_CBP_MEDIA_RELEASES_6A3736ED466C90FD",
+  "byte_length": 115570,
+  "candidate_path": "discovery_candidates/2026-12-12/CAND-9C0A4CF3D81577498826.json",
+  "capture_id": "CAP-9C0A4CF3D81577498826",
+  "capture_status": "captured",
+  "captured_at": "2026-12-12T12:27:08Z",
+  "content_sha256": "9c0a4cf3d81577498826b51e4ee1fd32f79e7edb8ec3067923aed8b00cfd1385",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-12/9c0a4cf3d81577498826b51e4ee1fd32f79e7edb8ec3067923aed8b00cfd1385.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.cbp.gov/newsroom/national-media-release/air-and-marine-operations-interdicts-vessel-carrying-21-aliens"
+}

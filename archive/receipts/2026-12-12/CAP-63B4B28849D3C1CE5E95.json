@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_2C3C49B55CB3C2A3",
+  "byte_length": 108399,
+  "candidate_path": "discovery_candidates/2026-12-12/CAND-63B4B28849D3C1CE5E95.json",
+  "capture_id": "CAP-63B4B28849D3C1CE5E95",
+  "capture_status": "captured",
+  "captured_at": "2026-12-12T12:27:08Z",
+  "content_sha256": "63b4b28849d3c1ce5e956ce56dd451a0d0cdf12f61920b9f779796be7c3733f5",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-12/63b4b28849d3c1ce5e956ce56dd451a0d0cdf12f61920b9f779796be7c3733f5.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/ice-newark-arrests-guatemalan-sexual-predator-repeat-immigration-violator"
+}

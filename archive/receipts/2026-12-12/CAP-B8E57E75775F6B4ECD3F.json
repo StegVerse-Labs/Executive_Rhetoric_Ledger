@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_98001C046FDDA034",
+  "byte_length": 105919,
+  "candidate_path": "discovery_candidates/2026-12-12/CAND-B8E57E75775F6B4ECD3F.json",
+  "capture_id": "CAP-B8E57E75775F6B4ECD3F",
+  "capture_status": "captured",
+  "captured_at": "2026-12-12T12:27:08Z",
+  "content_sha256": "b8e57e75775f6b4ecd3fc1b4be8d431977e526d2b9a210143317425042e8ccd2",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-12/b8e57e75775f6b4ecd3fc1b4be8d431977e526d2b9a210143317425042e8ccd2.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/60-illegal-aliens-arrested-during-hsi-enforcement-operation"
+}

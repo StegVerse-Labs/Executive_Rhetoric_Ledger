@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_B87272BF837E472D",
+  "byte_length": 107127,
+  "candidate_path": "discovery_candidates/2026-12-12/CAND-EAA1854B2E669594E304.json",
+  "capture_id": "CAP-EAA1854B2E669594E304",
+  "capture_status": "captured",
+  "captured_at": "2026-12-12T12:27:08Z",
+  "content_sha256": "eaa1854b2e669594e304786047ca6325946be4423c470d0a5d5dc0b1da23a2c4",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-12/eaa1854b2e669594e304786047ca6325946be4423c470d0a5d5dc0b1da23a2c4.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/ice-hsi-chicago-arrests-canadian-national-illegal-voting"
+}

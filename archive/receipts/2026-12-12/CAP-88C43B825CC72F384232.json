@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_CBP_MEDIA_RELEASES_BF6F986D3DA8BA14",
+  "byte_length": 114156,
+  "candidate_path": "discovery_candidates/2026-12-12/CAND-88C43B825CC72F384232.json",
+  "capture_id": "CAP-88C43B825CC72F384232",
+  "capture_status": "captured",
+  "captured_at": "2026-12-12T12:27:08Z",
+  "content_sha256": "88c43b825cc72f3842326ce973acdb86bf81be47df316c5d7279cd93075cfbba",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-12/88c43b825cc72f3842326ce973acdb86bf81be47df316c5d7279cd93075cfbba.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.cbp.gov/newsroom/local-media-release/cbp-assists-local-law-enforcement-locating-missing-6-year-old-catalina"
+}

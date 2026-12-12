@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_7D5AD479CE5EC1F8",
+  "byte_length": 113907,
+  "candidate_path": "discovery_candidates/2026-12-12/CAND-65148491347BD0C39432.json",
+  "capture_id": "CAP-65148491347BD0C39432",
+  "capture_status": "captured",
+  "captured_at": "2026-12-12T12:27:08Z",
+  "content_sha256": "65148491347bd0c3943244e7cce8240c3405c489f379bb788f4ce6c17ba73300",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-12/65148491347bd0c3943244e7cce8240c3405c489f379bb788f4ce6c17ba73300.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement"
+}
