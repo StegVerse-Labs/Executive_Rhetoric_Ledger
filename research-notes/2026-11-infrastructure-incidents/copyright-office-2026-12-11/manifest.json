@@ -1,0 +1,37 @@
+{
+  "schema": "stegverse.erl.kv-artifact/v1",
+  "artifact_id": "ERL-2026-12-11-COPYRIGHT-OFFICE-AUTHORITY",
+  "artifact_class": "ERL_RESEARCH_ARTIFACT",
+  "captured_at": "2026-12-12T06:20:25Z",
+  "source": {
+    "title": "Funding legislation and Copyright Office appointment authority",
+    "publisher": "Owner-authorized ERL intake",
+    "primary_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520eah/html/BILLS-119hr1520eah.htm",
+    "published_at": null,
+    "author": "ChatGPT / CODEX"
+  },
+  "storage": {
+    "kv_instance_id": "Ecosystem-KV",
+    "lane": "02_Research/ERL",
+    "credential_material_present": false
+  },
+  "objects": [
+    {
+      "filename": "copyright-office-authority-intake.json",
+      "role": "source_bounded_intake",
+      "media_type": "application/json",
+      "size_bytes": 5906,
+      "sha256": "ae62aed914ba9c7dec4c25313f223e962d511eef20b5a712668a587aa9befc63"
+    }
+  ],
+  "relationships": [
+    {
+      "relationship": "BOUNDED_INTAKE_OWNER",
+      "target_ref": "https://github.com/StegVerse-Labs/Executive_Rhetoric_Ledger/issues/269"
+    },
+    {
+      "relationship": "PROJECT2025_CONTEXT",
+      "target_ref": "https://github.com/StegVerse-Labs/Executive_Rhetoric_Ledger/issues/240"
+    }
+  ]
+}

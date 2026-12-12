@@ -1,0 +1,150 @@
+{
+  "schema": "stegverse.erl.legislative-intake/v1",
+  "record_id": "NOV26-040",
+  "title": "Funding legislation and Copyright Office appointment authority",
+  "filed_at_utc": "2026-12-12T06:20:25Z",
+  "event_date": "2026-12-11",
+  "entry_authorization": "User: Add to ERL.",
+  "classification": "LEGISLATIVE_DEVELOPMENT_SOURCE_BOUNDED_INTAKE",
+  "canonical_goal_task_id": null,
+  "cosv": null,
+  "registry_generation_observed": 424,
+  "owners": {
+    "intake": "https://github.com/StegVerse-Labs/Executive_Rhetoric_Ledger/issues/269",
+    "project2025": "https://github.com/StegVerse-Labs/Executive_Rhetoric_Ledger/issues/240"
+  },
+  "legislative_status": {
+    "house_action_date": "2026-12-09",
+    "senate_passage_report_date": "2026-12-11",
+    "presidential_signature": "NOT_CONFIRMED_BY_RETRIEVED_SOURCES",
+    "enactment": "NOT_PROMOTED_FROM_PASSAGE",
+    "implementation": "NOT_ESTABLISHED"
+  },
+  "claims": [
+    {
+      "id": "C1",
+      "statement": "Division B section 211 incorporates H.R.10204 as engrossed in the House on September 14, 2026.",
+      "support": [
+        "S1"
+      ],
+      "posture": "PRIMARY_TEXT_OBSERVED"
+    },
+    {
+      "id": "C2",
+      "statement": "Section 6 removes Library supervisory authority over the Copyright Office and provides presidential appointment of the Register with Senate advice and consent.",
+      "support": [
+        "S2"
+      ],
+      "posture": "PRIMARY_TEXT_OBSERVED"
+    },
+    {
+      "id": "C3",
+      "statement": "The Register must be a US citizen with a copyright-law background; the term is ten years, with possible additional five-year terms. Committee leaders recommend three candidates whom the President may consider.",
+      "support": [
+        "S2"
+      ],
+      "posture": "PRIMARY_TEXT_OBSERVED"
+    },
+    {
+      "id": "C4",
+      "statement": "Sections 2 and 5 move Librarian of Congress and GPO leadership appointment toward congressional mechanisms; the package does not move every legislative-branch appointment toward the President.",
+      "support": [
+        "S2"
+      ],
+      "posture": "PRIMARY_TEXT_OBSERVED"
+    },
+    {
+      "id": "C5",
+      "statement": "The House adopted H.Res.1689, providing concurrence in the Senate amendment to H.R.1520 with an amendment, 344 to 74 on December 9.",
+      "support": [
+        "S3"
+      ],
+      "posture": "PRIMARY_VOTE_RECORD_OBSERVED"
+    },
+    {
+      "id": "C6",
+      "statement": "Reuters reports Senate approval on December 11, 82 to 14, and transmission to the President.",
+      "support": [
+        "S4"
+      ],
+      "posture": "REPORTED_PASSAGE_OFFICIAL_SENATE_ROLLCALL_NOT_CAPTURED"
+    },
+    {
+      "id": "C7",
+      "statement": "Changing appointment authority can change who shapes Copyright Office advice and administration affecting AI copyright disputes. It does not itself resolve judicial fair-use questions or establish a causal link to outages.",
+      "support": [
+        "S2"
+      ],
+      "posture": "BOUNDED_ANALYSIS_NOT_INDEPENDENT_FINDING"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "kind": "primary_legislative_text",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520eah/html/BILLS-119hr1520eah.htm",
+      "locator": "Division B, section 211",
+      "date": "2026-12-09",
+      "source_native_bytes_custodied": false
+    },
+    {
+      "id": "S2",
+      "kind": "primary_legislative_text",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10204eh/html/BILLS-119hr10204eh.htm",
+      "locator": "Sections 2, 5 and 6",
+      "date": "2026-09-14",
+      "source_native_bytes_custodied": false
+    },
+    {
+      "id": "S3",
+      "kind": "primary_house_vote",
+      "url": "https://clerk.house.gov/Votes/2026343?Page=1",
+      "locator": "Roll call 343, H.Res.1689 concurrence mechanism",
+      "date": "2026-12-09",
+      "source_native_bytes_custodied": false
+    },
+    {
+      "id": "S4",
+      "kind": "reported_senate_passage",
+      "url": "https://www.reuters.com/legal/government/us-senate-poised-pass-spending-bill-avert-government-shutdown-2026-12-11/",
+      "date": "2026-12-11",
+      "source_native_bytes_custodied": false
+    },
+    {
+      "id": "S5",
+      "kind": "reported_copyright_analysis",
+      "url": "https://www.reuters.com/legal/litigation/potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-2026-12-11/",
+      "date": "2026-12-11",
+      "source_native_bytes_custodied": false
+    },
+    {
+      "id": "S6",
+      "kind": "user_supplied_source_lead",
+      "url": "https://www.msn.com/en-us/news/news/content/ar-AA2joaeB?ocid=sapphireappshare",
+      "date": null,
+      "source_native_bytes_custodied": false
+    }
+  ],
+  "related_record_ids": [
+    "NOV26-022",
+    "NOV26-027",
+    "NOV26-036",
+    "NOV26-037",
+    "NOV26-039"
+  ],
+  "relationship": "INSTITUTIONAL_AUTHORITY_AND_AI_COPYRIGHT_CONTEXT_NOT_OUTAGE_CAUSATION",
+  "project2025_comparison": {
+    "posture": "STRUCTURAL_COMPARISON_PENDING_INDEPENDENT_REVIEW",
+    "observation": "Direct presidential appointment of the Register is relevant to executive-control research. Countervailing congressional appointment changes and Senate confirmation must remain visible.",
+    "exact_project2025_directive_match": "NOT_ESTABLISHED_BY_THIS_FILING"
+  },
+  "unknowns_and_next_evidence": [
+    "Retrieve enrolled text, presidential signature or public-law record before marking enacted.",
+    "Capture official Senate roll call and reconcile any subsequent amendments.",
+    "Track nominations, confirmations, removals, Office policy changes and litigation outcomes as separate later events.",
+    "Independent review of the Project 2025 comparison and any claimed causal relationships."
+  ],
+  "finding_authorized": false,
+  "publication_authorized": false,
+  "source_custody": "Retrieved-text observations and source pointers; no native-source byte custody claimed."
+}

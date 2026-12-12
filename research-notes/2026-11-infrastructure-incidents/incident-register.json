@@ -758,6 +758,11 @@
           "record_id": "NOV26-039",
           "path": "research-notes/2026-11-infrastructure-incidents/ai-si-project2025-2026-12-10/relationships.json",
           "relationship": "RESEARCH_CONTEXT_NOT_CAUSAL_ATTRIBUTION"
+        },
+        {
+          "record_id": "NOV26-040",
+          "path": "research-notes/2026-11-infrastructure-incidents/copyright-office-2026-12-11/copyright-office-authority-intake.json",
+          "relationship": "INSTITUTIONAL_AUTHORITY_CONTEXT_NOT_CAUSAL_ATTRIBUTION"
         }
       ]
     },
@@ -912,6 +917,11 @@
           "record_id": "NOV26-039",
           "path": "research-notes/2026-11-infrastructure-incidents/ai-si-project2025-2026-12-10/relationships.json",
           "relationship": "RESEARCH_CONTEXT_NOT_CAUSAL_ATTRIBUTION"
+        },
+        {
+          "record_id": "NOV26-040",
+          "path": "research-notes/2026-11-infrastructure-incidents/copyright-office-2026-12-11/copyright-office-authority-intake.json",
+          "relationship": "INSTITUTIONAL_AUTHORITY_CONTEXT_NOT_CAUSAL_ATTRIBUTION"
         }
       ]
     },
@@ -1241,6 +1251,11 @@
           "record_id": "NOV26-039",
           "path": "research-notes/2026-11-infrastructure-incidents/ai-si-project2025-2026-12-10/relationships.json",
           "relationship": "RESEARCH_CONTEXT_NOT_CAUSAL_ATTRIBUTION"
+        },
+        {
+          "record_id": "NOV26-040",
+          "path": "research-notes/2026-11-infrastructure-incidents/copyright-office-2026-12-11/copyright-office-authority-intake.json",
+          "relationship": "INSTITUTIONAL_AUTHORITY_CONTEXT_NOT_CAUSAL_ATTRIBUTION"
         }
       ]
     },
@@ -1284,6 +1299,11 @@
           "record_id": "NOV26-039",
           "path": "research-notes/2026-11-infrastructure-incidents/ai-si-project2025-2026-12-10/relationships.json",
           "relationship": "RESEARCH_CONTEXT_NOT_CAUSAL_ATTRIBUTION"
+        },
+        {
+          "record_id": "NOV26-040",
+          "path": "research-notes/2026-11-infrastructure-incidents/copyright-office-2026-12-11/copyright-office-authority-intake.json",
+          "relationship": "INSTITUTIONAL_AUTHORITY_CONTEXT_NOT_CAUSAL_ATTRIBUTION"
         }
       ]
     },
@@ -1375,6 +1395,90 @@
       "ai_role": "NO_NEW_INCIDENT_SPECIFIC_AI_FINDING",
       "shared_cause": "NOT_ESTABLISHED_BY_THIS_INTAKE",
       "finding_authorized": false,
+      "publication_authorized": false,
+      "related_analysis": [
+        {
+          "record_id": "NOV26-040",
+          "path": "research-notes/2026-11-infrastructure-incidents/copyright-office-2026-12-11/copyright-office-authority-intake.json",
+          "relationship": "INSTITUTIONAL_AUTHORITY_CONTEXT_NOT_CAUSAL_ATTRIBUTION"
+        }
+      ]
+    },
+    {
+      "id": "NOV26-040",
+      "title": "Funding legislation and Copyright Office appointment authority",
+      "record_class": "legislative_institutional_authority_change",
+      "event_date": "2026-12-11",
+      "event_time_utc": null,
+      "first_public_report_date": "2026-12-11",
+      "evidence_posture": "PRIMARY_BILL_TEXT_AND_REPORTED_SENATE_PASSAGE_SIGNATURE_UNCONFIRMED",
+      "source_bounded_statement": "Funding legislation incorporates a Copyright Office restructuring provision: presidential appointment of the Register with Senate confirmation. Passage, signature and implementation are separate states.",
+      "sources": [
+        {
+          "id": "S1",
+          "kind": "primary_legislative_text",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1520eah/html/BILLS-119hr1520eah.htm",
+          "locator": "Division B, section 211",
+          "date": "2026-12-09",
+          "source_native_bytes_custodied": false
+        },
+        {
+          "id": "S2",
+          "kind": "primary_legislative_text",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr10204eh/html/BILLS-119hr10204eh.htm",
+          "locator": "Sections 2, 5 and 6",
+          "date": "2026-09-14",
+          "source_native_bytes_custodied": false
+        },
+        {
+          "id": "S3",
+          "kind": "primary_house_vote",
+          "url": "https://clerk.house.gov/Votes/2026343?Page=1",
+          "locator": "Roll call 343, H.Res.1689 concurrence mechanism",
+          "date": "2026-12-09",
+          "source_native_bytes_custodied": false
+        },
+        {
+          "id": "S4",
+          "kind": "reported_senate_passage",
+          "url": "https://www.reuters.com/legal/government/us-senate-poised-pass-spending-bill-avert-government-shutdown-2026-12-11/",
+          "date": "2026-12-11",
+          "source_native_bytes_custodied": false
+        },
+        {
+          "id": "S5",
+          "kind": "reported_copyright_analysis",
+          "url": "https://www.reuters.com/legal/litigation/potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-2026-12-11/",
+          "date": "2026-12-11",
+          "source_native_bytes_custodied": false
+        },
+        {
+          "id": "S6",
+          "kind": "user_supplied_source_lead",
+          "url": "https://www.msn.com/en-us/news/news/content/ar-AA2joaeB?ocid=sapphireappshare",
+          "date": null,
+          "source_native_bytes_custodied": false
+        }
+      ],
+      "artifact_path": "research-notes/2026-11-infrastructure-incidents/copyright-office-2026-12-11/copyright-office-authority-intake.json",
+      "related_record_ids": [
+        "NOV26-022",
+        "NOV26-027",
+        "NOV26-036",
+        "NOV26-037",
+        "NOV26-039"
+      ],
+      "project_2025_record": "https://github.com/StegVerse-Labs/Executive_Rhetoric_Ledger/issues/240",
+      "unknowns_and_next_evidence": [
+        "Retrieve enrolled text, presidential signature or public-law record before marking enacted.",
+        "Capture official Senate roll call and reconcile any subsequent amendments.",
+        "Track nominations, confirmations, removals, Office policy changes and litigation outcomes as separate later events.",
+        "Independent review of the Project 2025 comparison and any claimed causal relationships."
+      ],
+      "actor_attribution": "NOT_AN_INTRUSION_RECORD",
+      "ai_role": "AI_COPYRIGHT_POLICY_CONTEXT",
+      "shared_cause": "NOT_ESTABLISHED_BY_THIS_INTAKE",
+      "finding_authorized": false,
       "publication_authorized": false
     }
   ],
@@ -1433,6 +1537,16 @@
       "new_record_count": 39,
       "change": "Preserved original package and added relevance links; no prior evidence postures promoted.",
       "authorization": "Add this combined file to ERL and link it to the related outage, AI/SI policy, and Project 2025 records."
+    },
+    {
+      "filed_at_utc": "2026-12-12T06:20:25Z",
+      "record_ids_added": [
+        "NOV26-040"
+      ],
+      "prior_record_count": 39,
+      "new_record_count": 40,
+      "authorization": "User: Add to ERL.",
+      "change": "Added legislative development and contextual links; signature unconfirmed."
     }
   ]
 }
