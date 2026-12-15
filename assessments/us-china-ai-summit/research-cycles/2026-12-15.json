@@ -2,7 +2,7 @@
   "coverage_state": "BOUNDED_CONFIGURED_URL_ATTEMPTS",
   "execution_state": "SOURCE_ACQUISITION_COMPLETE_REVIEW_REQUIRED",
   "finding_authorized": false,
-  "generated_at": "2026-12-15T05:21:31.839521Z",
+  "generated_at": "2026-12-15T17:17:41.644693Z",
   "group_id": "ERL-RC-US-CN-AI-SUMMIT-2026",
   "items": [
     {
@@ -32,12 +32,12 @@
           "verbatim_source_context": null
         }
       ],
-      "retrieved_at": "2026-12-15T05:21:31.839521Z",
-      "source_capture_path": "assessments/us-china-ai-summit/source-captures/ERL-USCN-WH-STATE-VISIT-SCHEDULE-20260921.491ad8afdbf4e8723a33caaf2807d6e9ae59129ee8f7402c942f42bedc49768c.native",
+      "retrieved_at": "2026-12-15T17:17:41.644693Z",
+      "source_capture_path": "assessments/us-china-ai-summit/source-captures/ERL-USCN-WH-STATE-VISIT-SCHEDULE-20260921.7f6ffcc5a24b51fe4acaa0bd65be05d8aef8081ad79a65184c9a73f022e0ef9e.native",
       "source_id": "ERL-USCN-WH-STATE-VISIT-SCHEDULE-20260921",
       "source_posture": "official-us-visit-schedule",
-      "source_sha256": "491ad8afdbf4e8723a33caaf2807d6e9ae59129ee8f7402c942f42bedc49768c",
-      "source_size_bytes": 301758,
+      "source_sha256": "7f6ffcc5a24b51fe4acaa0bd65be05d8aef8081ad79a65184c9a73f022e0ef9e",
+      "source_size_bytes": 301853,
       "text_extraction": "HTML_PLAIN_TEXT",
       "url": "https://www.whitehouse.gov/briefings-statements/2026/09/first-lady-melania-trump-releases-details-ahead-of-his-excellency-xi-jinping-president-of-the-peoples-republic-of-china-and-madame-peng-liyuans-visit-to-the-white-house/"
     },
@@ -68,11 +68,11 @@
           "verbatim_source_context": null
         }
       ],
-      "retrieved_at": "2026-12-15T05:21:31.839521Z",
-      "source_capture_path": "assessments/us-china-ai-summit/source-captures/ERL-USCN-WH-STATE-VISIT-RECAP-20260925.7fc0fcea8ccf725fb98a1be3b514bc34910cf81eb3ce89f0c4670acfb9fee85e.native",
+      "retrieved_at": "2026-12-15T17:17:41.644693Z",
+      "source_capture_path": "assessments/us-china-ai-summit/source-captures/ERL-USCN-WH-STATE-VISIT-RECAP-20260925.c72f01a1cc0a749db4cd704c4cc2fc022f97365e2df4f641ca67e3cb2708e565.native",
       "source_id": "ERL-USCN-WH-STATE-VISIT-RECAP-20260925",
       "source_posture": "official-us-visit-recap",
-      "source_sha256": "7fc0fcea8ccf725fb98a1be3b514bc34910cf81eb3ce89f0c4670acfb9fee85e",
+      "source_sha256": "c72f01a1cc0a749db4cd704c4cc2fc022f97365e2df4f641ca67e3cb2708e565",
       "source_size_bytes": 301364,
       "text_extraction": "HTML_PLAIN_TEXT",
       "url": "https://www.whitehouse.gov/releases/2026/09/president-trump-first-lady-conclude-historic-china-state-visit/"
@@ -104,7 +104,7 @@
           "verbatim_source_context": null
         }
       ],
-      "retrieved_at": "2026-12-15T05:21:31.839521Z",
+      "retrieved_at": "2026-12-15T17:17:41.644693Z",
       "source_capture_path": "assessments/us-china-ai-summit/source-captures/ERL-USCN-FMPRC-XI-TRUMP-TALKS-20260925.43e48349768e72fb83a01a3c4d77cf367e9cb2b2c10d5c3fc043d43a00b34b5b.native",
       "source_id": "ERL-USCN-FMPRC-XI-TRUMP-TALKS-20260925",
       "source_posture": "official-prc-diplomatic-readout",
@@ -146,12 +146,12 @@
           "verbatim_source_context": null
         }
       ],
-      "retrieved_at": "2026-12-15T05:21:31.839521Z",
-      "source_capture_path": "assessments/us-china-ai-summit/source-captures/ERL-USCN-WH-STATE-VISIT-FACT-SHEET-20260925.137a2ac192894dd13b7131c36d8ac5efd3afc377ae6b951d7db1da9ca3968a37.native",
+      "retrieved_at": "2026-12-15T17:17:41.644693Z",
+      "source_capture_path": "assessments/us-china-ai-summit/source-captures/ERL-USCN-WH-STATE-VISIT-FACT-SHEET-20260925.44749dcf7513bd4dbe30556971efd0ead954ccafa0018178fbb70426b5400b9f.native",
       "source_id": "ERL-USCN-WH-STATE-VISIT-FACT-SHEET-20260925",
       "source_posture": "official-us-diplomatic-fact-sheet",
-      "source_sha256": "137a2ac192894dd13b7131c36d8ac5efd3afc377ae6b951d7db1da9ca3968a37",
-      "source_size_bytes": 302150,
+      "source_sha256": "44749dcf7513bd4dbe30556971efd0ead954ccafa0018178fbb70426b5400b9f",
+      "source_size_bytes": 272942,
       "text_extraction": "HTML_PLAIN_TEXT",
       "url": "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-advances-a-fair-and-reciprocal-relationship-with-china-while-hosting-historic-state-visit/"
     },
@@ -176,11 +176,11 @@
           "verbatim_source_context": null
         }
       ],
-      "retrieved_at": "2026-12-15T05:21:31.839521Z",
-      "source_capture_path": "assessments/us-china-ai-summit/source-captures/ERL-USCN-BIS-H200-EXPORT-POLICY-20260113.00975d36b4cf981e63fdebb266168cca153a4ffd654dbdec4fc9966072337afc.native",
+      "retrieved_at": "2026-12-15T17:17:41.644693Z",
+      "source_capture_path": "assessments/us-china-ai-summit/source-captures/ERL-USCN-BIS-H200-EXPORT-POLICY-20260113.a73d3f55f102f2952b2431a0d0da47686ec1682318aa544c77f6920ea976fb1e.native",
       "source_id": "ERL-USCN-BIS-H200-EXPORT-POLICY-20260113",
       "source_posture": "official-us-export-policy",
-      "source_sha256": "00975d36b4cf981e63fdebb266168cca153a4ffd654dbdec4fc9966072337afc",
+      "source_sha256": "a73d3f55f102f2952b2431a0d0da47686ec1682318aa544c77f6920ea976fb1e",
       "source_size_bytes": 53019,
       "text_extraction": "HTML_PLAIN_TEXT",
       "url": "https://www.bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china"
@@ -206,12 +206,12 @@
           "verbatim_source_context": "First Lady Melania Trump Releases Details on the State Dinner with His Excellency Xi Jinping, President of The People’s Republic of China, and Madame Peng Liyuan – The White House Sk"
         }
       ],
-      "retrieved_at": "2026-12-15T05:21:31.839521Z",
-      "source_capture_path": "assessments/us-china-ai-summit/source-captures/ERL-USCN-WH-STATE-DINNER-NOTICE-20260924.69455fb695b868d09de4d5c04c1deb7fa13433115fe45636db3c8edc5f4e828c.native",
+      "retrieved_at": "2026-12-15T17:17:41.644693Z",
+      "source_capture_path": "assessments/us-china-ai-summit/source-captures/ERL-USCN-WH-STATE-DINNER-NOTICE-20260924.83ec184d392163e1744505f8483f7be0f9e708170031bd39efc7f7fa58897875.native",
       "source_id": "ERL-USCN-WH-STATE-DINNER-NOTICE-20260924",
       "source_posture": "official-us-event-announcement",
-      "source_sha256": "69455fb695b868d09de4d5c04c1deb7fa13433115fe45636db3c8edc5f4e828c",
-      "source_size_bytes": 265955,
+      "source_sha256": "83ec184d392163e1744505f8483f7be0f9e708170031bd39efc7f7fa58897875",
+      "source_size_bytes": 266050,
       "text_extraction": "HTML_PLAIN_TEXT",
       "url": "https://www.whitehouse.gov/briefings-statements/2026/09/first-lady-melania-trump-releases-details-on-the-state-dinner-with-his-excellency-xi-jinping-president-of-the-peoples-republic-of-china-and-madame-peng-liyuan/"
     },
@@ -242,7 +242,7 @@
           "verbatim_source_context": "长合作清单，也需要压缩问题清单。只要秉持平等、尊重、互惠的精神，就能找到解决问题的出路。希望双方相向而行，坚持互利共赢导向，推动中美经贸关系持续稳定向好发展。 习近平指出，中美都是人工智能大国，双方有竞争，更可以合作，应该各展所长而不是相互设防。双方可以继续开展人工智能对话，就其风险和收益进行交流，共同防范人工智能被滥用恶用。要保持人类对人工智能技术的管控，秉持以人为本、向上向善理念，让人工智能为人类的进步服务。 习近平强调，中方维护国家统一和领土完整的立场是"
         }
       ],
-      "retrieved_at": "2026-12-15T05:21:31.839521Z",
+      "retrieved_at": "2026-12-15T17:17:41.644693Z",
       "source_capture_path": "assessments/us-china-ai-summit/source-captures/ERL-USCN-FMPRC-CHINESE-XI-TRUMP-TALKS-20260925.d67f7b600494e96ba6eb53f5811943846147233be33015111be4532e93ae6b43.native",
       "source_id": "ERL-USCN-FMPRC-CHINESE-XI-TRUMP-TALKS-20260925",
       "source_posture": "official-prc-original-language",
@@ -284,7 +284,7 @@
           "verbatim_source_context": "，联合破获多起涉新精神活性物质及前体化学品案件，在两国抓获数十名相关犯罪嫌疑人。 七、双方同意建立中美人工智能对话，交流人工智能相关风险和惠益。下次对话将于今年11月举行。双方同意建立人工智能事件的沟通渠道。 八、美方欢迎中方租借给美国亚特兰大动物园的一对大熊猫抵美。 此外，中美两军还同意尽快签署加强危机沟通与预防的谅解备忘录，继续合作搜寻在华美军失踪人员遗骸。 相关附件 相关新闻 "
         }
       ],
-      "retrieved_at": "2026-12-15T05:21:31.839521Z",
+      "retrieved_at": "2026-12-15T17:17:41.644693Z",
       "source_capture_path": "assessments/us-china-ai-summit/source-captures/ERL-USCN-FMPRC-EIGHT-POINT-AGREEMENT-20260926.4f6b3f6a61c27baf58dcfef98b2394831b258970ca3e6b5b0b9d808d7b0198e6.native",
       "source_id": "ERL-USCN-FMPRC-EIGHT-POINT-AGREEMENT-20260926",
       "source_posture": "official-prc-bilateral-outcome-list",
