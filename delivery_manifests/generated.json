@@ -4,7 +4,7 @@
     "may_claim_delivery": false,
     "may_prepare": true
   },
-  "delivery_id": "DELIVERY-715BDC8518DFD134F391",
+  "delivery_id": "DELIVERY-ECA0FFAC002F04AD292D",
   "destinations": [
     {
       "acknowledgment": null,
@@ -45,13 +45,13 @@
       "delivery_status": "prepared",
       "repository": "StegVerse-Labs/Trumpality",
       "source_path": "person_specific_projections/trumpality.json",
-      "source_sha256": "19e0e67f5202ad4ab4ca78eb52f50c23d870c13e5752f190cb6ed3a54d89d8f7",
+      "source_sha256": "afaebb940dddbc992dd15123132b1b09a202d7e042f58840fad9fedaf69d36f3",
       "target_path": "data/receipts/ledger_reviewed_projections/latest.json"
     }
   ],
-  "generated_at": "2026-12-16T12:22:41Z",
+  "generated_at": "2026-12-17T12:21:54Z",
   "source_publication": {
     "path": "publication/compendium.json",
-    "sha256": "715bdc8518dfd134f391063f6c237f04149d0704aa3e91d66eee18b7f3a2c4fa"
+    "sha256": "eca0ffac002f04ad292d19c791bf3ac527a5ebe7dde18aa9223af06f39e0cca7"
   }
 }
