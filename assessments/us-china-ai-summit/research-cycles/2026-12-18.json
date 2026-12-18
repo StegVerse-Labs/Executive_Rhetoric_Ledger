@@ -2,7 +2,7 @@
   "coverage_state": "BOUNDED_CONFIGURED_URL_ATTEMPTS",
   "execution_state": "SOURCE_ACQUISITION_COMPLETE_REVIEW_REQUIRED",
   "finding_authorized": false,
-  "generated_at": "2026-12-18T05:15:23.026787Z",
+  "generated_at": "2026-12-18T17:15:01.367137Z",
   "group_id": "ERL-RC-US-CN-AI-SUMMIT-2026",
   "items": [
     {
@@ -32,7 +32,7 @@
           "verbatim_source_context": null
         }
       ],
-      "retrieved_at": "2026-12-18T05:15:23.026787Z",
+      "retrieved_at": "2026-12-18T17:15:01.367137Z",
       "source_capture_path": "assessments/us-china-ai-summit/source-captures/ERL-USCN-WH-STATE-VISIT-SCHEDULE-20260921.b930e2c090bd304fd9d69ec458e3fa74467abcb951ca0d11057a08e1f3c950b0.native",
       "source_id": "ERL-USCN-WH-STATE-VISIT-SCHEDULE-20260921",
       "source_posture": "official-us-visit-schedule",
@@ -68,12 +68,12 @@
           "verbatim_source_context": null
         }
       ],
-      "retrieved_at": "2026-12-18T05:15:23.026787Z",
-      "source_capture_path": "assessments/us-china-ai-summit/source-captures/ERL-USCN-WH-STATE-VISIT-RECAP-20260925.1a7ff8a4f1a7640003eb2a740c30e57b39fa8e72fc5fbd4c8293787efd3beb9d.native",
+      "retrieved_at": "2026-12-18T17:15:01.367137Z",
+      "source_capture_path": "assessments/us-china-ai-summit/source-captures/ERL-USCN-WH-STATE-VISIT-RECAP-20260925.a0a4cf7aaf704e58efd04592dfafc782f0478008c77060eaff68bbd5810bda8d.native",
       "source_id": "ERL-USCN-WH-STATE-VISIT-RECAP-20260925",
       "source_posture": "official-us-visit-recap",
-      "source_sha256": "1a7ff8a4f1a7640003eb2a740c30e57b39fa8e72fc5fbd4c8293787efd3beb9d",
-      "source_size_bytes": 330761,
+      "source_sha256": "a0a4cf7aaf704e58efd04592dfafc782f0478008c77060eaff68bbd5810bda8d",
+      "source_size_bytes": 301459,
       "text_extraction": "HTML_PLAIN_TEXT",
       "url": "https://www.whitehouse.gov/releases/2026/09/president-trump-first-lady-conclude-historic-china-state-visit/"
     },
@@ -104,7 +104,7 @@
           "verbatim_source_context": null
         }
       ],
-      "retrieved_at": "2026-12-18T05:15:23.026787Z",
+      "retrieved_at": "2026-12-18T17:15:01.367137Z",
       "source_capture_path": "assessments/us-china-ai-summit/source-captures/ERL-USCN-FMPRC-XI-TRUMP-TALKS-20260925.43e48349768e72fb83a01a3c4d77cf367e9cb2b2c10d5c3fc043d43a00b34b5b.native",
       "source_id": "ERL-USCN-FMPRC-XI-TRUMP-TALKS-20260925",
       "source_posture": "official-prc-diplomatic-readout",
@@ -146,11 +146,11 @@
           "verbatim_source_context": null
         }
       ],
-      "retrieved_at": "2026-12-18T05:15:23.026787Z",
-      "source_capture_path": "assessments/us-china-ai-summit/source-captures/ERL-USCN-WH-STATE-VISIT-FACT-SHEET-20260925.583c951acb24f994ff1bc6be14bfa657cdf15ecf122f89790edf1e7eae971546.native",
+      "retrieved_at": "2026-12-18T17:15:01.367137Z",
+      "source_capture_path": "assessments/us-china-ai-summit/source-captures/ERL-USCN-WH-STATE-VISIT-FACT-SHEET-20260925.9e9768bf90618be649514dce83991a66279b8a5de941ad1727aeaa7217a8dceb.native",
       "source_id": "ERL-USCN-WH-STATE-VISIT-FACT-SHEET-20260925",
       "source_posture": "official-us-diplomatic-fact-sheet",
-      "source_sha256": "583c951acb24f994ff1bc6be14bfa657cdf15ecf122f89790edf1e7eae971546",
+      "source_sha256": "9e9768bf90618be649514dce83991a66279b8a5de941ad1727aeaa7217a8dceb",
       "source_size_bytes": 272942,
       "text_extraction": "HTML_PLAIN_TEXT",
       "url": "https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-advances-a-fair-and-reciprocal-relationship-with-china-while-hosting-historic-state-visit/"
@@ -176,11 +176,11 @@
           "verbatim_source_context": null
         }
       ],
-      "retrieved_at": "2026-12-18T05:15:23.026787Z",
-      "source_capture_path": "assessments/us-china-ai-summit/source-captures/ERL-USCN-BIS-H200-EXPORT-POLICY-20260113.ac6945731be7c2b2adfa478d7a3ef133f741a9db1219e1acf5a7893cd9728d97.native",
+      "retrieved_at": "2026-12-18T17:15:01.367137Z",
+      "source_capture_path": "assessments/us-china-ai-summit/source-captures/ERL-USCN-BIS-H200-EXPORT-POLICY-20260113.18c2421c84fe5ad0c6a63826b8e287bbb43230d19615d6c27337c56ee4249b0f.native",
       "source_id": "ERL-USCN-BIS-H200-EXPORT-POLICY-20260113",
       "source_posture": "official-us-export-policy",
-      "source_sha256": "ac6945731be7c2b2adfa478d7a3ef133f741a9db1219e1acf5a7893cd9728d97",
+      "source_sha256": "18c2421c84fe5ad0c6a63826b8e287bbb43230d19615d6c27337c56ee4249b0f",
       "source_size_bytes": 53019,
       "text_extraction": "HTML_PLAIN_TEXT",
       "url": "https://www.bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china"
@@ -206,7 +206,7 @@
           "verbatim_source_context": "First Lady Melania Trump Releases Details on the State Dinner with His Excellency Xi Jinping, President of The People’s Republic of China, and Madame Peng Liyuan – The White House Sk"
         }
       ],
-      "retrieved_at": "2026-12-18T05:15:23.026787Z",
+      "retrieved_at": "2026-12-18T17:15:01.367137Z",
       "source_capture_path": "assessments/us-china-ai-summit/source-captures/ERL-USCN-WH-STATE-DINNER-NOTICE-20260924.83ec184d392163e1744505f8483f7be0f9e708170031bd39efc7f7fa58897875.native",
       "source_id": "ERL-USCN-WH-STATE-DINNER-NOTICE-20260924",
       "source_posture": "official-us-event-announcement",
@@ -242,7 +242,7 @@
           "verbatim_source_context": "长合作清单，也需要压缩问题清单。只要秉持平等、尊重、互惠的精神，就能找到解决问题的出路。希望双方相向而行，坚持互利共赢导向，推动中美经贸关系持续稳定向好发展。 习近平指出，中美都是人工智能大国，双方有竞争，更可以合作，应该各展所长而不是相互设防。双方可以继续开展人工智能对话，就其风险和收益进行交流，共同防范人工智能被滥用恶用。要保持人类对人工智能技术的管控，秉持以人为本、向上向善理念，让人工智能为人类的进步服务。 习近平强调，中方维护国家统一和领土完整的立场是"
         }
       ],
-      "retrieved_at": "2026-12-18T05:15:23.026787Z",
+      "retrieved_at": "2026-12-18T17:15:01.367137Z",
       "source_capture_path": "assessments/us-china-ai-summit/source-captures/ERL-USCN-FMPRC-CHINESE-XI-TRUMP-TALKS-20260925.d67f7b600494e96ba6eb53f5811943846147233be33015111be4532e93ae6b43.native",
       "source_id": "ERL-USCN-FMPRC-CHINESE-XI-TRUMP-TALKS-20260925",
       "source_posture": "official-prc-original-language",
@@ -284,7 +284,7 @@
           "verbatim_source_context": "，联合破获多起涉新精神活性物质及前体化学品案件，在两国抓获数十名相关犯罪嫌疑人。 七、双方同意建立中美人工智能对话，交流人工智能相关风险和惠益。下次对话将于今年11月举行。双方同意建立人工智能事件的沟通渠道。 八、美方欢迎中方租借给美国亚特兰大动物园的一对大熊猫抵美。 此外，中美两军还同意尽快签署加强危机沟通与预防的谅解备忘录，继续合作搜寻在华美军失踪人员遗骸。 相关附件 相关新闻 "
         }
       ],
-      "retrieved_at": "2026-12-18T05:15:23.026787Z",
+      "retrieved_at": "2026-12-18T17:15:01.367137Z",
       "source_capture_path": "assessments/us-china-ai-summit/source-captures/ERL-USCN-FMPRC-EIGHT-POINT-AGREEMENT-20260926.4f6b3f6a61c27baf58dcfef98b2394831b258970ca3e6b5b0b9d808d7b0198e6.native",
       "source_id": "ERL-USCN-FMPRC-EIGHT-POINT-AGREEMENT-20260926",
       "source_posture": "official-prc-bilateral-outcome-list",
