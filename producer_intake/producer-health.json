@@ -1,0 +1,36 @@
+{
+  "authority": {
+    "may_acknowledge": true,
+    "may_deprecate": false,
+    "may_promote": false,
+    "may_retrieve": true,
+    "may_retry": true
+  },
+  "generated_at": "2026-07-20T14:00:00Z",
+  "producers": [
+    {
+      "attempts": 0,
+      "last_error": null,
+      "manifest_path": "exports/executive-rhetoric-ledger/manifest.json",
+      "manifest_sha256": "882a9af76f8ebb953d63a1faba901a7e7241b94a85c7dec0dfdaf811cff92df5",
+      "next_retry_at": null,
+      "producer_commit": "faac2be01d2a33996d358f9e1e9ff98fc9f82e01",
+      "quarantined_records": 0,
+      "repository": "StegVerse-Labs/Administrations",
+      "retrieved_records": 1,
+      "status": "healthy"
+    },
+    {
+      "attempts": 0,
+      "last_error": null,
+      "manifest_path": "datasets/exports/executive-rhetoric-ledger/manifest.json",
+      "manifest_sha256": "9ff3c08341dbb8da728f015c501beb540ced6a341da0f4119035723fce44fd4f",
+      "next_retry_at": null,
+      "producer_commit": "41cc85c9963057080ad8f9f19e8b6cb6a734249b",
+      "quarantined_records": 0,
+      "repository": "StegVerse-Labs/Trumpality",
+      "retrieved_records": 102,
+      "status": "healthy"
+    }
+  ]
+}

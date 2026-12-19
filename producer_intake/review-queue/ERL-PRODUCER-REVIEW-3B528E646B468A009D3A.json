@@ -1,0 +1,16 @@
+{
+  "acknowledgment": "producer_intake/acknowledgments/StegVerse-Labs__Trumpality/ERL-INTAKE-9B3007A2551F1E4716FCEEBC.json",
+  "authority": {
+    "automation_may_approve": false,
+    "automation_may_assign": true,
+    "automation_may_promote": false,
+    "automation_may_publish": false
+  },
+  "export_sha256": "e5ea79b4cda090351c047d8b5a4b2fbb4486c9c080d4264b6463ff46fe881ddc",
+  "generated_at": "2026-12-19T18:18:51.422682Z",
+  "intake_result": "producer_intake/results/ERL-INTAKE-9B3007A2551F1E4716FCEEBC.json",
+  "producer_repository": "StegVerse-Labs/Trumpality",
+  "review_packet_id": "ERL-PRODUCER-REVIEW-3B528E646B468A009D3A",
+  "review_status": "pending",
+  "source": "producer-intake"
+}
