@@ -1,0 +1,15 @@
+{
+  "automation_authority": {
+    "captured": true,
+    "promoted": false,
+    "proposed": true
+  },
+  "candidate_id": "CAND-29A8B42C997D7183963F",
+  "candidate_status": "candidate-review-required",
+  "claimed_use": "discovery-candidate",
+  "content_sha256": "29a8b42c997d7183963ffb67a40ec00f39fbf9e9bb9d50b79d94331975fb402a",
+  "normalized_payload": null,
+  "review_notes": "Capture proves retained source content and provenance only; it does not establish truth or final ledger classification.",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/rico-drug-trafficking-and-murder-charges-filed-against-13-alleged-father-killers-gang"
+}

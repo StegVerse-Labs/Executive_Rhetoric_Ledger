@@ -1,0 +1,15 @@
+{
+  "automation_authority": {
+    "captured": true,
+    "promoted": false,
+    "proposed": true
+  },
+  "candidate_id": "CAND-26EB0E2AD432614EE3DF",
+  "candidate_status": "candidate-review-required",
+  "claimed_use": "discovery-candidate",
+  "content_sha256": "26eb0e2ad432614ee3df84fa8fd8d13b336d95f71e8a8c58029ab3f15d45d8bf",
+  "normalized_payload": null,
+  "review_notes": "Capture proves retained source content and provenance only; it does not establish truth or final ledger classification.",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement"
+}

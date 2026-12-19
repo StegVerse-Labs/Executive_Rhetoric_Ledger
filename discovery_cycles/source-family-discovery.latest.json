@@ -1,0 +1,79 @@
+{
+  "authority": {
+    "human_review_required": true,
+    "may_capture": true,
+    "may_discover": true,
+    "may_promote": false
+  },
+  "discovered_at": "2026-12-19T12:20:52Z",
+  "enabled_family_count": 4,
+  "execution_status": "PASS",
+  "failed_family_count": 0,
+  "families": [
+    {
+      "candidate_urls": [],
+      "discovered_count": 0,
+      "error": null,
+      "family_id": "FEDERAL_REGISTER_DHS",
+      "fetch_status": "PASS",
+      "index_sha256": "a2e931561e8d243d2a0cab1e1f6266373803712716fa4f7239b682003207479a",
+      "index_url": "https://www.federalregister.gov/agencies/homeland-security-department",
+      "promotion_authority": false
+    },
+    {
+      "candidate_urls": [],
+      "discovered_count": 0,
+      "error": null,
+      "family_id": "DOJ_PRESS_RELEASES",
+      "fetch_status": "PASS",
+      "index_sha256": "b5eb76307f2f5903f88052776ee4224a59e0f95dc6fa10f539f9ed885bbad4b4",
+      "index_url": "https://www.justice.gov/news/press-releases",
+      "promotion_authority": false
+    },
+    {
+      "candidate_urls": [
+        "https://www.ice.gov/news/releases/ice-arrests-violent-agitator-suspected-brutally-assaulting-deportation-officer",
+        "https://www.ice.gov/news/releases/hsi-interagency-partners-conduct-stem-opt-compliance-operation-national-capital",
+        "https://www.ice.gov/news/releases/illegal-alien-charged-assault-ice-officers",
+        "https://www.ice.gov/news/releases/california-county-official-barges-mens-restroom-male-ice-officers-were-using",
+        "https://www.ice.gov/news/releases/rico-drug-trafficking-and-murder-charges-filed-against-13-alleged-father-killers-gang",
+        "https://www.ice.gov/news/releases/ice-arrests-2-aliens-voter-fraud-new-york",
+        "https://www.ice.gov/news/releases/ice-arrests-alien-new-york-allegedly-illegally-voting-2024-presidential-election",
+        "https://www.ice.gov/news/releases/hsi-denver-led-investigation-leads-seizure-domain-used-alleged-cybercrimes",
+        "https://www.ice.gov/news/releases/hsi-and-ero-omaha-arrest-motherdaughter-fugitive-team-wanted-100-foreign-warrants-and",
+        "https://www.ice.gov/news/releases/ice-hsi-chicago-arrests-canadian-national-illegal-voting",
+        "https://www.ice.gov/news/releases/60-illegal-aliens-arrested-during-hsi-enforcement-operation",
+        "https://www.ice.gov/news/releases/heroes-among-us-deportation-officers-actions-save-lives-following-fatal-shooting",
+        "https://www.ice.gov/news/releases/ice-arrests-convicted-child-rapist-pennsylvania",
+        "https://www.ice.gov/news/releases/ice-law-enforcement-partners-arrest-dozens-indiana-during-targeted-enforcement",
+        "https://www.ice.gov/news/releases/ice-arrests-convicted-sex-criminal-who-victimized-child-utah",
+        "https://www.ice.gov/news/releases/once-just-wasnt-enough-ice-takes-custody-repeat-immigration-offender",
+        "https://www.ice.gov/news/releases/ice-newark-arrests-guatemalan-sexual-predator-repeat-immigration-violator"
+      ],
+      "discovered_count": 17,
+      "error": null,
+      "family_id": "ICE_NEWSROOM",
+      "fetch_status": "PASS",
+      "index_sha256": "facfeec56ff9bfa08a8bd99f06dac312c79a3116d4b35cd016ba039ebdf3ea3e",
+      "index_url": "https://www.ice.gov/newsroom",
+      "promotion_authority": false
+    },
+    {
+      "candidate_urls": [
+        "https://www.cbp.gov/newsroom/stats/cbp-enforcement-statistics",
+        "https://www.cbp.gov/newsroom/local-media-release/laredo-port-entry-continue-extended-saturday-operational-hours-world"
+      ],
+      "discovered_count": 2,
+      "error": null,
+      "family_id": "CBP_MEDIA_RELEASES",
+      "fetch_status": "PASS",
+      "index_sha256": "ba161aed105dfaacac2361f8e84a94173b45ab0a6bb6559da7bf543dd71b1e75",
+      "index_url": "https://www.cbp.gov/newsroom/media-releases/all",
+      "promotion_authority": false
+    }
+  ],
+  "new_adapter_count": 19,
+  "runtime_adapter_count": 23,
+  "schema": "stegverse.executive_rhetoric_ledger.source_family_discovery.v2",
+  "successful_family_count": 4
+}

@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_4B69752BFC4085F4",
+  "byte_length": 106144,
+  "candidate_path": "discovery_candidates/2026-12-19/CAND-FCEA1FAACB639310A6F8.json",
+  "capture_id": "CAP-FCEA1FAACB639310A6F8",
+  "capture_status": "captured",
+  "captured_at": "2026-12-19T12:20:52Z",
+  "content_sha256": "fcea1faacb639310a6f852f47cdfdd77ed89ac1ef9623896d759a68d44fef249",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-19/fcea1faacb639310a6f852f47cdfdd77ed89ac1ef9623896d759a68d44fef249.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/heroes-among-us-deportation-officers-actions-save-lives-following-fatal-shooting"
+}

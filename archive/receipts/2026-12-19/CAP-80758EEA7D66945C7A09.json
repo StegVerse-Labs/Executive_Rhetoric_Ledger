@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_3C3CEC720F3BF41C",
+  "byte_length": 106458,
+  "candidate_path": "discovery_candidates/2026-12-19/CAND-80758EEA7D66945C7A09.json",
+  "capture_id": "CAP-80758EEA7D66945C7A09",
+  "capture_status": "captured",
+  "captured_at": "2026-12-19T12:20:52Z",
+  "content_sha256": "80758eea7d66945c7a09cbe5bfb7ddf39bd553b0c815644c72e6985b9f143413",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-19/80758eea7d66945c7a09cbe5bfb7ddf39bd553b0c815644c72e6985b9f143413.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/ice-arrests-alien-new-york-allegedly-illegally-voting-2024-presidential-election"
+}

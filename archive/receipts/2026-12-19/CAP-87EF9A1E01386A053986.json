@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_F80556BC7423FFE3",
+  "byte_length": 106069,
+  "candidate_path": "discovery_candidates/2026-12-19/CAND-87EF9A1E01386A053986.json",
+  "capture_id": "CAP-87EF9A1E01386A053986",
+  "capture_status": "captured",
+  "captured_at": "2026-12-19T12:20:52Z",
+  "content_sha256": "87ef9a1e01386a05398686cef98236c2ab41571f5033a05c21ec75530a80957f",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-19/87ef9a1e01386a05398686cef98236c2ab41571f5033a05c21ec75530a80957f.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/ice-arrests-2-aliens-voter-fraud-new-york"
+}

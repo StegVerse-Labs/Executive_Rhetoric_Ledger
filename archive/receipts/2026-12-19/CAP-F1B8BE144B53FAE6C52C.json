@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_CBP_MEDIA_RELEASES_6A80B8ADBDE6D76D",
+  "byte_length": 118680,
+  "candidate_path": "discovery_candidates/2026-12-19/CAND-F1B8BE144B53FAE6C52C.json",
+  "capture_id": "CAP-F1B8BE144B53FAE6C52C",
+  "capture_status": "captured",
+  "captured_at": "2026-12-19T12:20:52Z",
+  "content_sha256": "f1b8be144b53fae6c52c8d9087178fd0781bfdc9b4bb9cc9044d00cd68bb1b61",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-19/f1b8be144b53fae6c52c8d9087178fd0781bfdc9b4bb9cc9044d00cd68bb1b61.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.cbp.gov/newsroom/local-media-release/laredo-port-entry-continue-extended-saturday-operational-hours-world"
+}

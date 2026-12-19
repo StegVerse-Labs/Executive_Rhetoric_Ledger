@@ -1,0 +1,15 @@
+{
+  "automation_authority": {
+    "captured": true,
+    "promoted": false,
+    "proposed": true
+  },
+  "candidate_id": "CAND-EED24312A97D80C19C0A",
+  "candidate_status": "candidate-review-required",
+  "claimed_use": "discovery-candidate",
+  "content_sha256": "eed24312a97d80c19c0ab1a340fbb090c2f6920d331cb2cb0dd8d4f6a53fb117",
+  "normalized_payload": null,
+  "review_notes": "Capture proves retained source content and provenance only; it does not establish truth or final ledger classification.",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/hsi-and-ero-omaha-arrest-motherdaughter-fugitive-team-wanted-100-foreign-warrants-and"
+}

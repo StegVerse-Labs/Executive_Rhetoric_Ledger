@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_B5C435D4290A1635",
+  "byte_length": 109454,
+  "candidate_path": "discovery_candidates/2026-12-19/CAND-630745711247E3BE1DD0.json",
+  "capture_id": "CAP-630745711247E3BE1DD0",
+  "capture_status": "captured",
+  "captured_at": "2026-12-19T12:20:52Z",
+  "content_sha256": "630745711247e3be1dd0e3d5b9dc201d81bca34d3a46842ef52a64089d5920bb",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-19/630745711247e3be1dd0e3d5b9dc201d81bca34d3a46842ef52a64089d5920bb.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/hsi-interagency-partners-conduct-stem-opt-compliance-operation-national-capital"
+}

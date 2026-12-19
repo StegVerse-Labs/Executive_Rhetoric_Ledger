@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_F828171586905593",
+  "byte_length": 108226,
+  "candidate_path": "discovery_candidates/2026-12-19/CAND-FEDD3F81854EB9A30D3A.json",
+  "capture_id": "CAP-FEDD3F81854EB9A30D3A",
+  "capture_status": "captured",
+  "captured_at": "2026-12-19T12:20:52Z",
+  "content_sha256": "fedd3f81854eb9a30d3ab5e273cf6faad95288248de46d369bf8cf2fafa391e7",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-19/fedd3f81854eb9a30d3ab5e273cf6faad95288248de46d369bf8cf2fafa391e7.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/hsi-denver-led-investigation-leads-seizure-domain-used-alleged-cybercrimes"
+}

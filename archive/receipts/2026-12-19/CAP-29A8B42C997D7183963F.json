@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_9517B43CA1BA734F",
+  "byte_length": 116181,
+  "candidate_path": "discovery_candidates/2026-12-19/CAND-29A8B42C997D7183963F.json",
+  "capture_id": "CAP-29A8B42C997D7183963F",
+  "capture_status": "captured",
+  "captured_at": "2026-12-19T12:20:52Z",
+  "content_sha256": "29a8b42c997d7183963ffb67a40ec00f39fbf9e9bb9d50b79d94331975fb402a",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-19/29a8b42c997d7183963ffb67a40ec00f39fbf9e9bb9d50b79d94331975fb402a.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/rico-drug-trafficking-and-murder-charges-filed-against-13-alleged-father-killers-gang"
+}

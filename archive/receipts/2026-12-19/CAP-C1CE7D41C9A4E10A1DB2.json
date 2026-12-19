@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_DF24841BB0EFB108",
+  "byte_length": 108104,
+  "candidate_path": "discovery_candidates/2026-12-19/CAND-C1CE7D41C9A4E10A1DB2.json",
+  "capture_id": "CAP-C1CE7D41C9A4E10A1DB2",
+  "capture_status": "captured",
+  "captured_at": "2026-12-19T12:20:52Z",
+  "content_sha256": "c1ce7d41c9a4e10a1db2e02106b0df21dba6929deef49e35b0bf23f8e1c6e043",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-19/c1ce7d41c9a4e10a1db2e02106b0df21dba6929deef49e35b0bf23f8e1c6e043.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/ice-arrests-convicted-child-rapist-pennsylvania"
+}
