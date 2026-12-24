@@ -14,7 +14,7 @@
   "results": [
     {
       "receipt": "assessments/uap-media/evidence/official-records/UAP-OFFICIAL-NASA-STUDY-2023.native.receipt.json",
-      "sha256": "63d656b6d3076c99217d85a56efeb9c7ddd7d405ee5f5b51b2bdb1ef785ba8a5",
+      "sha256": "444e115d34c28c1649d439ae227cc04dc61c261f5bd531b568d4fe3dc010ce18",
       "source_id": "UAP-OFFICIAL-NASA-STUDY-2023",
       "status": "COMPLETE"
     },
@@ -37,13 +37,13 @@
     },
     {
       "receipt": "assessments/uap-media/evidence/media-primary/UAP-MEDIA-NETFLIX-ENCOUNTERS-2023.native.receipt.json",
-      "sha256": "b00b0220fce7a23cc521408d3706b476b0bb49fa0c6f75fadf57be523cd1b154",
+      "sha256": "a2bff264e914d2d2dff40398edc39ffcbbf113fd4e5d2ed8e87ccfbc68277db4",
       "source_id": "UAP-MEDIA-NETFLIX-ENCOUNTERS-2023",
       "status": "COMPLETE"
     },
     {
       "receipt": "assessments/uap-media/evidence/media-primary/UAP-MEDIA-NETFLIX-INVESTIGATION-ALIEN-2024.native.receipt.json",
-      "sha256": "c891ae7d57af6342670fa1472918d1639f19eddbf1cac44977335eed08ba812f",
+      "sha256": "993dca5ebad4776ffbcdc4203a0fc05bd85d05b79605a5116a6aac3408a268e0",
       "source_id": "UAP-MEDIA-NETFLIX-INVESTIGATION-ALIEN-2024",
       "status": "COMPLETE"
     }
