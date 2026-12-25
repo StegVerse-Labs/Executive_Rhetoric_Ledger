@@ -41,6 +41,10 @@ LANE_DOC = Path("research-candidates/2026-08-21-trump-family-crypto-rhetoric-mar
 LANE_DIR = Path("research-data/trumpality-acquisition") / GROUP_ID
 PENDING = LANE_DIR / "pending-candidates.jsonl"
 SCANS = LANE_DIR / "scan-ledger.jsonl"
+# GitHub refuses files over 100 MiB, so scans continue in numbered files. SCANS is part 000000.
+SCAN_PART_DIR = LANE_DIR / "scan-ledger"
+SCAN_PART_RE = re.compile(r"^scan-ledger-([0-9]{6})\.jsonl$")
+SCAN_PART_BYTES = 90 * 1024 * 1024
 QUARANTINE = LANE_DIR / "quarantine.jsonl"
 RECEIPTS = LANE_DIR / "intake-receipts.jsonl"
 READBACK = LANE_DIR / "readback.json"
@@ -79,6 +83,39 @@ def append_jsonl(path: Path, rows: list[dict[str, Any]]) -> None:
     with path.open("a", encoding="utf-8") as handle:
         for row in rows:
             handle.write(json.dumps(row, sort_keys=True) + "\n")
+
+
+def scan_paths(root: Path) -> list[Path]:
+    """The scan ledger in order: scan-ledger.jsonl, then contiguous numbered parts from 000001."""
+    directory = root / SCAN_PART_DIR
+    parts = sorted(directory.iterdir()) if directory.exists() else []
+    for number, path in enumerate(parts, start=1):
+        match = SCAN_PART_RE.fullmatch(path.name)
+        if match is None or int(match.group(1)) != number or path.is_symlink() or not path.is_file():
+            raise ValueError("scan ledger parts must be regular files, contiguous from 000001")
+    return ([root / SCANS] if (root / SCANS).exists() else []) + parts
+
+
+def read_scans(root: Path) -> list[dict[str, Any]]:
+    return [row for path in scan_paths(root) for row in read_jsonl(path)]
+
+
+def append_scans(root: Path, rows: list[dict[str, Any]]) -> None:
+    """Append to the last part only; start a new part before one would pass SCAN_PART_BYTES."""
+    paths = scan_paths(root)
+    path = paths[-1] if paths else root / SCANS
+    number = len(paths) - 1 if (root / SCANS).exists() else len(paths)
+    size = path.stat().st_size if path.exists() else 0
+    batch: list[dict[str, Any]] = []
+    for row in rows:
+        length = len(json.dumps(row, sort_keys=True).encode("utf-8")) + 1
+        if size and size + length > SCAN_PART_BYTES:
+            append_jsonl(path, batch)
+            batch, size, number = [], 0, number + 1
+            path = root / SCAN_PART_DIR / f"scan-ledger-{number:06d}.jsonl"
+        batch.append(row)
+        size += length
+    append_jsonl(path, batch)
 
 
 def pending_state(root: Path) -> dict[str, Any]:
@@ -261,11 +298,14 @@ def intake(root: Path, commit: str, source_dir: Path | None) -> dict[str, Any]:
     mapped = erl_mapped_trajectories(root)
     by_receipt = {r.get("receipt_id"): r for r in producer_receipts}
 
-    pending_path, scans_path = root / PENDING, root / SCANS
+    pending_path = root / PENDING
     before = pending_path.read_bytes() if pending_path.exists() else b""
     known = {row["candidate_id"] for row in parse_jsonl(before)} if before else set()
     quarantined_ids = {row.get("candidate_id") for row in read_jsonl(root / QUARANTINE)}
-    known_scans = {row["receipt_id"] for row in read_jsonl(scans_path)}
+    try:
+        known_scans = {row["receipt_id"] for row in read_scans(root)}
+    except (ValueError, KeyError) as exc:
+        fail_closed(root, action, predecessor, "SCAN_LEDGER_INVALID", "the scan ledger is scan-ledger.jsonl followed by contiguous, complete parts", f"restore {SCAN_PART_DIR.as_posix()}/ from its last committed state ({type(exc).__name__})", "scan ledger parts are unreadable")
 
     provenance = {
         "producer_repository": PRODUCER_REPO,
@@ -320,7 +360,7 @@ def intake(root: Path, commit: str, source_dir: Path | None) -> dict[str, Any]:
 
     append_jsonl(pending_path, accepted)
     append_jsonl(root / QUARANTINE, quarantined)
-    append_jsonl(scans_path, new_scans)
+    append_scans(root, new_scans)
     after = pending_path.read_bytes() if pending_path.exists() else b""
     if not after.startswith(before):
         fail_closed(root, action, predecessor, "PENDING_HISTORY_REWRITTEN", "pending-candidates.jsonl after intake begins with its exact prior bytes", "restore pending-candidates.jsonl from its last intake receipt and rerun", "pending candidate history was rewritten")
@@ -364,7 +404,10 @@ def readback(root: Path) -> dict[str, Any]:
         if len(prefix) != r["pending_bytes_after"] or sha256(prefix) != r["pending_sha256_after"]:
             fail_closed(root, action, predecessor, "PENDING_HISTORY_DIVERGED", "every intake receipt's pending_sha256_after matches the same-length prefix of pending-candidates.jsonl", f"restore pending-candidates.jsonl to the bytes recorded at producer commit {r['producer_commit']}", f"pending history diverges from intake at {r['producer_commit']}")
     candidates = parse_jsonl(pending_bytes)
-    scans = read_jsonl(root / SCANS)
+    try:
+        scans = read_scans(root)
+    except ValueError as exc:
+        fail_closed(root, action, predecessor, "SCAN_LEDGER_INVALID", "the scan ledger is scan-ledger.jsonl followed by contiguous, complete parts", f"restore {SCAN_PART_DIR.as_posix()}/ from its last committed state ({type(exc).__name__})", "scan ledger parts are unreadable")
     lanes: dict[str, dict[str, Any]] = defaultdict(lambda: {"pending_candidates": [], "scan_results": Counter()})
     for c in candidates:
         for t in c["trajectory_ids"]:

@@ -215,6 +215,44 @@ class TrumpalityIntakeTest(unittest.TestCase):
                 self.assertFalse(failure["consequence_committed"])
                 self.assertTrue(all(failure.get(k) for k in ACTIONABLE))
 
+    def test_scan_ledger_rolls_into_parts_without_touching_earlier_bytes(self):
+        mod, erl = self.mod, self.erl
+        producer = self.tmp / "p"
+        rows = [receipt(f"R{n}", "REQ-1", "NO_UPDATE") for n in range(12)]
+        write_producer(producer, [], rows[:2])
+        mod.intake(erl, COMMIT_1, producer)
+        legacy = (erl / mod.SCANS).read_bytes()
+        mod.SCAN_PART_BYTES = len(legacy) + 10  # No room for a third row in any file.
+        for count in (5, 5, 12):  # The repeat adds nothing.
+            write_producer(producer, [], rows[:count])
+            mod.intake(erl, COMMIT_2, producer)
+        paths = mod.scan_paths(erl)
+        self.assertEqual((erl / mod.SCANS).read_bytes(), legacy)
+        self.assertEqual([p.name for p in paths[1:]], [f"scan-ledger-{n:06d}.jsonl" for n in range(1, 6)])
+        self.assertTrue(all(p.stat().st_size <= mod.SCAN_PART_BYTES for p in paths))
+        self.assertEqual([row["receipt_id"] for row in mod.read_scans(erl)], [row["receipt_id"] for row in rows])
+        self.assertEqual(mod.readback(erl)["scan_record_count"], 12)
+
+    def test_broken_scan_parts_fail_closed_before_any_intake_effect(self):
+        for case in ("gap", "bad_name", "invalid_json", "missing_id"):
+            with self.subTest(case=case):
+                mod, erl = self.mod, self.tmp / case
+                doc = erl / mod.LANE_DOC
+                doc.parent.mkdir(parents=True)
+                doc.write_text("## Lane J\n")
+                producer = self.tmp / f"p-{case}"
+                write_producer(producer, [candidate("C1")], [receipt("R1", "REQ-1", "CANDIDATES_IDENTIFIED")])
+                parts = erl / mod.SCAN_PART_DIR
+                parts.mkdir(parents=True)
+                name = {"gap": "scan-ledger-000002.jsonl", "bad_name": "tail.jsonl"}.get(case, "scan-ledger-000001.jsonl")
+                (parts / name).write_text({"invalid_json": "{bad}\n", "missing_id": "{}\n"}.get(case, '{"receipt_id":"R0"}\n'))
+                with self.assertRaisesRegex(SystemExit, "FAIL_CLOSED"):
+                    mod.intake(erl, COMMIT_1, producer)
+                failure = json.loads((erl / mod.DISPOSITIONS).read_text().splitlines()[-1])
+                self.assertEqual(failure["failure_code"], "SCAN_LEDGER_INVALID")
+                self.assertTrue(all(failure.get(k) for k in ACTIONABLE))
+                self.assertFalse(any((erl / n).exists() for n in (mod.PENDING, mod.SCANS, mod.RECEIPTS)))
+
     def remote_fixture(self):
         parts = {"research/research_receipts/research_receipts-000000.jsonl": b'{"receipt_id":"R1"}\n',
                  "research/research_receipts/research_receipts-000001.jsonl": b'{"receipt_id":"R2"}\n'}

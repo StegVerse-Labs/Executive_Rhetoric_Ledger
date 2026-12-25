@@ -71,6 +71,16 @@ Local results and the companion PR's exact head/CI must be filed on ERL #223,
 Trumpality #22, the producer PR #23 and the registry-resolved home/pairing
 surfaces. Source preparation by CODEX is not independent non-author acceptance.
 
+## Scan ledger parts (2026-12-25)
+
+`scan-ledger.jsonl` was 93,930,794 bytes and grows about 0.9 MB per producer
+cycle, so this repository would have met GitHub's 100 MiB limit about 12 cycles
+after the producer recovered. New scans now continue in
+`scan-ledger/scan-ledger-000001.jsonl` and up. The existing file is part 000000
+and its bytes do not change. Only the last part grows, and none passes 90 MiB.
+A gap, an unknown name or an unreadable part is `SCAN_LEDGER_INVALID` and stops
+the intake before it writes anything except the FAIL_CLOSED disposition.
+
 ## Remaining work and integration order
 
 1. Review this companion consumer source and producer PR #23 together, including
