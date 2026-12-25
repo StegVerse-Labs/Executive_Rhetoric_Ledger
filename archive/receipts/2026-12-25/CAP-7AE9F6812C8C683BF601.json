@@ -1,0 +1,14 @@
+{
+  "adapter_id": "SCSJ_REISINI_ROOS_CASE_PAGE",
+  "byte_length": 301973,
+  "candidate_path": "discovery_candidates/2026-12-25/CAND-7AE9F6812C8C683BF601.json",
+  "capture_id": "CAP-7AE9F6812C8C683BF601",
+  "capture_status": "captured",
+  "captured_at": "2026-12-25T12:23:13Z",
+  "content_sha256": "7ae9f6812c8c683bf601d5f8ebc6530305d81d8457909f1e5e458d732cf065bf",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-25/7ae9f6812c8c683bf601d5f8ebc6530305d81d8457909f1e5e458d732cf065bf.html",
+  "review_status": "candidate-review-required",
+  "source_class": "advocacy-record",
+  "source_uri": "https://southerncoalition.org/case/reisini-roos-v-u-s-department-of-homeland-security-et-al/"
+}

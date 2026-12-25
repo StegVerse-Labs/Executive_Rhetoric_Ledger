@@ -1,0 +1,15 @@
+{
+  "automation_authority": {
+    "captured": true,
+    "promoted": false,
+    "proposed": true
+  },
+  "candidate_id": "CAND-EBB94C35C9A2BE9A0BA6",
+  "candidate_status": "candidate-review-required",
+  "claimed_use": "discovery-candidate",
+  "content_sha256": "ebb94c35c9a2be9a0ba6f6bb411ba49c8fad455bfbd8f35ea443d0f52dbe1c85",
+  "normalized_payload": null,
+  "review_notes": "Capture proves retained source content and provenance only; it does not establish truth or final ledger classification.",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/us-citizen-arrested-viciously-assaulting-ice-officer-during-lawful-enforcement"
+}

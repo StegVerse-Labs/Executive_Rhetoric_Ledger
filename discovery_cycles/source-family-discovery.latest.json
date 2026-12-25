@@ -1,0 +1,76 @@
+{
+  "authority": {
+    "human_review_required": true,
+    "may_capture": true,
+    "may_discover": true,
+    "may_promote": false
+  },
+  "discovered_at": "2026-12-25T12:23:13Z",
+  "enabled_family_count": 4,
+  "execution_status": "PASS",
+  "failed_family_count": 1,
+  "families": [
+    {
+      "candidate_urls": [],
+      "discovered_count": 0,
+      "error": null,
+      "family_id": "FEDERAL_REGISTER_DHS",
+      "fetch_status": "PASS",
+      "index_sha256": "b8cf8206a4999efd465f0ce3d7711e00750e7abc5e4291893c00140c5d06b1a7",
+      "index_url": "https://www.federalregister.gov/agencies/homeland-security-department",
+      "promotion_authority": false
+    },
+    {
+      "candidate_urls": [],
+      "discovered_count": 0,
+      "error": "HTTP 404: Not Found",
+      "family_id": "DOJ_PRESS_RELEASES",
+      "fetch_status": "FAILED",
+      "index_sha256": null,
+      "index_url": "https://www.justice.gov/news/press-releases",
+      "promotion_authority": false
+    },
+    {
+      "candidate_urls": [
+        "https://www.ice.gov/news/releases/us-citizen-arrested-viciously-assaulting-ice-officer-during-lawful-enforcement",
+        "https://www.ice.gov/news/releases/ice-arrests-violent-agitator-suspected-brutally-assaulting-deportation-officer",
+        "https://www.ice.gov/news/releases/hsi-interagency-partners-conduct-stem-opt-compliance-operation-national-capital",
+        "https://www.ice.gov/news/releases/illegal-alien-charged-assault-ice-officers",
+        "https://www.ice.gov/news/releases/california-county-official-barges-mens-restroom-male-ice-officers-were-using",
+        "https://www.ice.gov/news/releases/rico-drug-trafficking-and-murder-charges-filed-against-13-alleged-father-killers-gang",
+        "https://www.ice.gov/news/releases/ice-arrests-2-aliens-voter-fraud-new-york",
+        "https://www.ice.gov/news/releases/ice-arrests-alien-new-york-allegedly-illegally-voting-2024-presidential-election",
+        "https://www.ice.gov/news/releases/hsi-denver-led-investigation-leads-seizure-domain-used-alleged-cybercrimes",
+        "https://www.ice.gov/news/releases/hsi-and-ero-omaha-arrest-motherdaughter-fugitive-team-wanted-100-foreign-warrants-and",
+        "https://www.ice.gov/news/releases/ice-hsi-chicago-arrests-canadian-national-illegal-voting",
+        "https://www.ice.gov/news/releases/60-illegal-aliens-arrested-during-hsi-enforcement-operation"
+      ],
+      "discovered_count": 12,
+      "error": null,
+      "family_id": "ICE_NEWSROOM",
+      "fetch_status": "PASS",
+      "index_sha256": "8eea59957b0b8b5014a8b2de49bc4cfb09a1f5a96cdd243d5ee4b204413285d0",
+      "index_url": "https://www.ice.gov/newsroom",
+      "promotion_authority": false
+    },
+    {
+      "candidate_urls": [
+        "https://www.cbp.gov/newsroom/stats/cbp-enforcement-statistics",
+        "https://www.cbp.gov/newsroom/local-media-release/san-diego-sector-border-patrol-agents-seize-over-23-pounds-heroin",
+        "https://www.cbp.gov/newsroom/local-media-release/us-border-patrol-agents-brave-severe-weather-treacherous-mountain",
+        "https://www.cbp.gov/newsroom/local-media-release/tucson-sector-border-patrol-agents-arrest-smuggling-suspect-naco-port"
+      ],
+      "discovered_count": 4,
+      "error": null,
+      "family_id": "CBP_MEDIA_RELEASES",
+      "fetch_status": "PASS",
+      "index_sha256": "742b09b4889fc5bdb7c271628a8e955808d2c087bddfa0ac79d15e32ff7300cf",
+      "index_url": "https://www.cbp.gov/newsroom/media-releases/all",
+      "promotion_authority": false
+    }
+  ],
+  "new_adapter_count": 16,
+  "runtime_adapter_count": 20,
+  "schema": "stegverse.executive_rhetoric_ledger.source_family_discovery.v2",
+  "successful_family_count": 3
+}

@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_CBP_MEDIA_RELEASES_FCA4100EB6B2A126",
+  "byte_length": 113858,
+  "candidate_path": "discovery_candidates/2026-12-25/CAND-34211BC5401DA4E73C69.json",
+  "capture_id": "CAP-34211BC5401DA4E73C69",
+  "capture_status": "captured",
+  "captured_at": "2026-12-25T12:23:13Z",
+  "content_sha256": "34211bc5401da4e73c6918718b3f194989585040df1fcab49b61e24388b52d52",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-25/34211bc5401da4e73c6918718b3f194989585040df1fcab49b61e24388b52d52.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.cbp.gov/newsroom/local-media-release/tucson-sector-border-patrol-agents-arrest-smuggling-suspect-naco-port"
+}

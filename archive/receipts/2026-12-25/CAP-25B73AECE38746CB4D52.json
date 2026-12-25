@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_F2FF53EF2D134C75",
+  "byte_length": 106098,
+  "candidate_path": "discovery_candidates/2026-12-25/CAND-25B73AECE38746CB4D52.json",
+  "capture_id": "CAP-25B73AECE38746CB4D52",
+  "capture_status": "captured",
+  "captured_at": "2026-12-25T12:23:13Z",
+  "content_sha256": "25b73aece38746cb4d52c4cf00776c3e134a5041120326419782440f45d3f596",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2026-12-25/25b73aece38746cb4d52c4cf00776c3e134a5041120326419782440f45d3f596.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/ice-arrests-violent-agitator-suspected-brutally-assaulting-deportation-officer"
+}
