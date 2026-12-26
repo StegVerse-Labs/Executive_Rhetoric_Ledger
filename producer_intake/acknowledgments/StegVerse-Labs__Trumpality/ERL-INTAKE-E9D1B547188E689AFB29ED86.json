@@ -1,0 +1,16 @@
+{
+  "acknowledgment_id": "ERL-ACK-2AA45C3019A3D1BA90AC",
+  "authority": {
+    "may_acknowledge_receipt": true,
+    "may_classify_final": false,
+    "may_promote": false,
+    "may_publish": false
+  },
+  "export_path": "producer_intake/incoming/StegVerse-Labs__Trumpality/2b40cae9662633aed6f3644a6cadb20ffc6c5a9e2db17595c4824fb985eb4295.json",
+  "export_sha256": "2b40cae9662633aed6f3644a6cadb20ffc6c5a9e2db17595c4824fb985eb4295",
+  "generated_at": "2026-12-26T06:23:49.722680Z",
+  "intake_id": "ERL-INTAKE-E9D1B547188E689AFB29ED86",
+  "producer_repository": "StegVerse-Labs/Trumpality",
+  "review_required": true,
+  "state": "received"
+}
