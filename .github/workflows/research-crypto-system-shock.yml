@@ -50,6 +50,22 @@ jobs:
           print({'status':'PASS','lane_id':p['lane_id'],'execution_authority':'NONE'})
           PY
 
+      # The artifact expires after 90 days. The job log is readable without artifact storage, so a
+      # seat with Drive access can file this line in the Ecosystem KV (02_Research/ERL).
+      - name: Print the full receipt for KV filing
+        run: |
+          python - <<'PY'
+          import hashlib, json, pathlib
+          out = pathlib.Path('reports/crypto-system-shock')
+          raw = (out / 'latest-research-receipt.json').read_bytes()
+          window = (out / '2026-08-22-venue-window.json').read_bytes()
+          print('ERL_RESEARCH_RECEIPT ' + json.dumps({
+              'receipt': json.loads(raw),
+              'receipt_file_sha256': hashlib.sha256(raw).hexdigest(),
+              'window_file_sha256': hashlib.sha256(window).hexdigest(),
+          }, sort_keys=True, separators=(',', ':')))
+          PY
+
       - name: Upload research receipts
         uses: actions/upload-artifact@v4
         with:
