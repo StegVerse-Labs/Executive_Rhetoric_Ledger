@@ -1,0 +1,149 @@
+name: Research results rescue (CC-CHAT-R120, temporary)
+
+# Temporary. Ticket CRYPTO_RESEARCH_RESULTS_EXPIRING_UNSTORED
+# (StegVerse-Labs/.github#3507, comment 8078689230, Item C).
+# The hourly crypto research run keeps its results only as 90-day artifacts,
+# so one expires every hour. This reads every unexpired one, oldest first,
+# records each archive's SHA-256, and uploads fresh copies so the 90-day clock
+# starts again for all of them at once. The archives are stored exactly as
+# GitHub serves them; nothing is unpacked into the copies.
+# It changes no source file and commits nothing. Not for merge: close the pull
+# request once the copies are confirmed. This is custody for 90 days, not the
+# Ecosystem KV store the ticket asks for.
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/research-results-rescue.yml"
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  rescue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      ARTIFACT_NAME: erl-crypto-system-shock-research
+      BUCKET_SIZE: "300"
+      # Leave this many API requests for the repository's other jobs.
+      RESERVE: "150"
+    steps:
+      - name: List every unexpired archive, oldest first
+        run: |
+          set -euo pipefail
+          gh api --paginate "repos/$REPO/actions/artifacts?name=$ARTIFACT_NAME&per_page=100" \
+            --jq '.artifacts[] | select(.expired == false) | [.id, .size_in_bytes, .created_at, .expires_at, .workflow_run.id, (.digest // "")] | @tsv' \
+            | sort -t "$(printf '\t')" -k4,4 -k1,1n > all.tsv
+          echo "unexpired archives: $(wc -l < all.tsv)"
+          head -n 3 all.tsv
+          tail -n 1 all.tsv
+      - name: Download and hash
+        run: |
+          set -euo pipefail
+          mkdir -p keep
+          : > keep/MANIFEST.tsv
+          n=0; stopped=""
+          while IFS="$(printf '\t')" read -r id size created expires run digest; do
+            if [ $(( n % 50 )) -eq 0 ]; then
+              remaining="$(gh api rate_limit --jq '.resources.core.remaining')"
+              if [ "$remaining" -lt "$RESERVE" ]; then
+                stopped="request budget low ($remaining left) after $n archives"
+                break
+              fi
+            fi
+            bucket="$(printf 'bucket-%02d' $(( n / BUCKET_SIZE )))"
+            mkdir -p "keep/$bucket"
+            out="keep/$bucket/$id.zip"
+            if ! gh api "repos/$REPO/actions/artifacts/$id/zip" > "$out"; then
+              echo "::warning title=RESCUE::archive $id could not be downloaded"
+              rm -f "$out"
+              continue
+            fi
+            got="$(stat -c %s "$out")"
+            sha="$(sha256sum "$out" | cut -d' ' -f1)"
+            match="size-ok"; if [ "$got" != "$size" ]; then match="SIZE-DIFFERS"; fi
+            listed="${digest#sha256:}"
+            if [ -n "$listed" ] && [ "$listed" != "$sha" ]; then match="DIGEST-DIFFERS"; fi
+            printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$id" "$run" "$created" "$expires" "$got" "$sha" "$bucket" "$match" >> keep/MANIFEST.tsv
+            n=$(( n + 1 ))
+          done < all.tsv
+          total="$(wc -l < all.tsv)"
+          bad="$(awk -F '\t' '$8 != "size-ok"' keep/MANIFEST.tsv | wc -l)"
+          first="$(head -n 1 keep/MANIFEST.tsv | cut -f4)"
+          last="$(tail -n 1 keep/MANIFEST.tsv | cut -f4)"
+          manifest_sha="$(sha256sum keep/MANIFEST.tsv | cut -d' ' -f1)"
+          echo "::notice title=RESCUE SUMMARY::copied $n of $total unexpired archives; $bad with a size or digest mismatch; expiries covered $first to $last; MANIFEST.tsv sha256 $manifest_sha"
+          if [ -n "$stopped" ]; then
+            echo "::warning title=RESCUE STOPPED EARLY::$stopped; the newest $(( total - n )) archives were not copied"
+          fi
+          # Three archives other lanes copied by hand, for an independent match.
+          for id in 10926668860 10939060393 10942714224; do
+            line="$(awk -F '\t' -v id="$id" '$1 == id {print $6 " (" $5 " bytes)"}' keep/MANIFEST.tsv)"
+            echo "::notice title=RESCUE CHECK $id::${line:-not among the copies}"
+          done
+          {
+            echo "### Research results rescue"
+            echo
+            echo "Copied $n of $total. Mismatches: $bad. Expiries covered: $first to $last."
+            echo
+            echo "MANIFEST.tsv sha256: \`$manifest_sha\`"
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload manifest
+        uses: actions/upload-artifact@v4
+        with:
+          name: rescued-crypto-research-${{ github.run_id }}-manifest
+          path: keep/MANIFEST.tsv
+          retention-days: 90
+          if-no-files-found: error
+      - name: Upload bucket 00
+        uses: actions/upload-artifact@v4
+        with:
+          name: rescued-crypto-research-${{ github.run_id }}-bucket-00
+          path: keep/bucket-00
+          retention-days: 90
+          compression-level: 0
+          if-no-files-found: ignore
+      - name: Upload bucket 01
+        uses: actions/upload-artifact@v4
+        with:
+          name: rescued-crypto-research-${{ github.run_id }}-bucket-01
+          path: keep/bucket-01
+          retention-days: 90
+          compression-level: 0
+          if-no-files-found: ignore
+      - name: Upload bucket 02
+        uses: actions/upload-artifact@v4
+        with:
+          name: rescued-crypto-research-${{ github.run_id }}-bucket-02
+          path: keep/bucket-02
+          retention-days: 90
+          compression-level: 0
+          if-no-files-found: ignore
+      - name: Upload bucket 03
+        uses: actions/upload-artifact@v4
+        with:
+          name: rescued-crypto-research-${{ github.run_id }}-bucket-03
+          path: keep/bucket-03
+          retention-days: 90
+          compression-level: 0
+          if-no-files-found: ignore
+      - name: Upload bucket 04
+        uses: actions/upload-artifact@v4
+        with:
+          name: rescued-crypto-research-${{ github.run_id }}-bucket-04
+          path: keep/bucket-04
+          retention-days: 90
+          compression-level: 0
+          if-no-files-found: ignore
+      - name: Upload bucket 05
+        uses: actions/upload-artifact@v4
+        with:
+          name: rescued-crypto-research-${{ github.run_id }}-bucket-05
+          path: keep/bucket-05
+          retention-days: 90
+          compression-level: 0
+          if-no-files-found: ignore
