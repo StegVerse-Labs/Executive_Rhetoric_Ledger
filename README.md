@@ -365,3 +365,16 @@ Relevant outage and AI/SI records carry additive links; [Project 2025 intake #24
 The [source-bounded intake](research-notes/2026-11-infrastructure-incidents/copyright-office-2026-12-11/copyright-office-authority-intake.json) records funding legislation incorporating H.R.10204 through Division B section 211. The Register would be appointed by the President with Senate confirmation and a ten-year term; congressional appointment changes for Library/GPO leadership remain explicit. Senate passage is reported December 11; presidential signature and implementation are not confirmed by the retrieved sources. The register now contains **40 typed records**, not 40 outages.
 
 Links to NOV26-022/027/036/037/039 and [Project 2025 #240](https://github.com/StegVerse-Labs/Executive_Rhetoric_Ledger/issues/240) express institutional-authority research relevance, not outage causation or an exact Project 2025 directive match. Generation 424 supplies no applicable incident-intake Goal/COSV. Bounded owner remains #269; independent review and enactment follow-up remain open.
+
+
+### Trumpality segmented receipt intake — companion source preparation
+
+Trumpality receipt-ledger repair PR #23 replaces the single receipt file with
+numbered segments. ERL intake must retain legacy support and read the segmented
+stream at one pinned producer commit before that producer change is integrated.
+The companion consumer rejects incomplete/mixed layouts and invalid blob
+identities before intake effects, preserving the logical receipt hash and
+append-only readback. This is source preparation; authorized integration and
+producer/consumer runtime receipts remain pending. See
+[the bounded handoff](docs/TRUMPALITY_SEGMENTED_RECEIPT_INTAKE_MIRROR_HANDOFF.md)
+for the existing Goal, evidence, exact boundaries and integration order.

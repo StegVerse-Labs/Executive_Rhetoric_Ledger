@@ -801,3 +801,18 @@ Four new source records cover that attribution report, the separately reported C
 Owner-authorized filing retains the [original ZIP](research-notes/2026-11-infrastructure-incidents/market-timeline-2026-12-02/NVIDIA_Outages_Iran_Market_Timeline_2026-12-02.zip) and a [decision reconstruction](research-notes/2026-11-infrastructure-incidents/market-timeline-2026-12-02/SI_AI_DECISION_RECONSTRUCTION_2026-12-02.md). The unchanged ZIP holds the 37-entry/31-instrument analysis; its SHA-256 is `18d810fc3530a4b5d535a97f08dff495d29a9ea172dabe7c0d3cdcb0ccec9b29`. The incident register now contains **38 typed records**, preserving the prior 34 and appending evidence to NOV26-022.
 
 EO 14434's September 29 directive and initial statutory scope are now authenticated. November 28 was a proposed-legislation submission deadline to the President, not an automatic new definition. Pre-deadline agency implementation and the reported November 28 SEC intention are recorded separately. The owner's breach-or-implementation hypothesis remains a hypothesis requiring incident-specific forensic and change-management evidence. No successor definition, independent review or sovereign custody is claimed. Generation 354 still supplies no incident-specific canonical Goal/COSV; bounded owner #269 and existing owner-reconciliation request remain the continuation surfaces.
+
+
+## Trumpality segmented receipt consumer compatibility — 2026-11-18
+
+Existing Goal `ERL-RC-TRUMP-FAMILY-CRYPTO-MARKET-2026` (G326 ACTIVE /
+UNCLAIMED; COSV `10100000110012`), ERL #223 and Trumpality #22 retain ownership.
+Bounded continuation:
+`docs/TRUMPALITY_SEGMENTED_RECEIPT_INTAKE_MIRROR_HANDOFF.md`. The companion
+consumer preparation is required before integration of Trumpality PR #23's
+segmented-only producer; legacy and segmented input both reconstruct the same
+logical byte stream with per-part custody in new receipts. Eight unittest
+methods and twelve offline captured-data checks pass. Producer writer
+transaction/format adoption, native incident admission, protected integration
+and live producer/ERL readback remain separate owner obligations. No research
+finding, runtime authority, completion, release or propagation is granted.
