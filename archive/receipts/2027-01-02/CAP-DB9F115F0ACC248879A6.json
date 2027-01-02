@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_D8308BD560C3741A",
+  "byte_length": 103172,
+  "candidate_path": "discovery_candidates/2027-01-02/CAND-DB9F115F0ACC248879A6.json",
+  "capture_id": "CAP-DB9F115F0ACC248879A6",
+  "capture_status": "captured",
+  "captured_at": "2027-01-02T12:21:20Z",
+  "content_sha256": "db9f115f0acc248879a689b4a1fc26b818ece4c57259d67c115a350a04f92367",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2027-01-02/db9f115f0acc248879a689b4a1fc26b818ece4c57259d67c115a350a04f92367.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/ice-san-francisco-arrests-indian-national-convicted-child-cruelty-and-sexual-battery"
+}

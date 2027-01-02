@@ -1,0 +1,14 @@
+{
+  "adapter_id": "SCSJ_REISINI_ROOS_FTCA_ANNOUNCEMENT",
+  "byte_length": 286514,
+  "candidate_path": "discovery_candidates/2027-01-02/CAND-C9C36080EEF6691A9C37.json",
+  "capture_id": "CAP-C9C36080EEF6691A9C37",
+  "capture_status": "captured",
+  "captured_at": "2027-01-02T12:21:20Z",
+  "content_sha256": "c9c36080eef6691a9c375470c7383856f7e4f3baa125f703740a97a7830252af",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2027-01-02/c9c36080eef6691a9c375470c7383856f7e4f3baa125f703740a97a7830252af.html",
+  "review_status": "candidate-review-required",
+  "source_class": "advocacy-record",
+  "source_uri": "https://southerncoalition.org/two-women-assaulted-arrested-during-operation-charlottes-web-file-federal-claims-against-immigration-agents/"
+}

@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_3CE67C905527E0CD",
+  "byte_length": 105653,
+  "candidate_path": "discovery_candidates/2027-01-02/CAND-156CFCCF8C2B79679B30.json",
+  "capture_id": "CAP-156CFCCF8C2B79679B30",
+  "capture_status": "captured",
+  "captured_at": "2027-01-02T12:21:20Z",
+  "content_sha256": "156cfccf8c2b79679b3025d0bdbdd7e224598750dff83b7d49192ba1f0506c19",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2027-01-02/156cfccf8c2b79679b3025d0bdbdd7e224598750dff83b7d49192ba1f0506c19.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/california-county-official-barges-mens-restroom-male-ice-officers-were-using"
+}

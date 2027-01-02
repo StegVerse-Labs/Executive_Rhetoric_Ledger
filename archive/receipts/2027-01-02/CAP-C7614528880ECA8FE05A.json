@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_CBP_MEDIA_RELEASES_00B439FF3BE7C8B0",
+  "byte_length": 218579,
+  "candidate_path": "discovery_candidates/2027-01-02/CAND-C7614528880ECA8FE05A.json",
+  "capture_id": "CAP-C7614528880ECA8FE05A",
+  "capture_status": "captured",
+  "captured_at": "2027-01-02T12:21:20Z",
+  "content_sha256": "c7614528880eca8fe05a5e49a71a2c994242de97148891fd17e15d00c9cb1974",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2027-01-02/c7614528880eca8fe05a5e49a71a2c994242de97148891fd17e15d00c9cb1974.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.cbp.gov/newsroom/stats/cbp-enforcement-statistics"
+}

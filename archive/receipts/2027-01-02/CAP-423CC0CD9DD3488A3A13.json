@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_943524CF16197359",
+  "byte_length": 105188,
+  "candidate_path": "discovery_candidates/2027-01-02/CAND-423CC0CD9DD3488A3A13.json",
+  "capture_id": "CAP-423CC0CD9DD3488A3A13",
+  "capture_status": "captured",
+  "captured_at": "2027-01-02T12:21:20Z",
+  "content_sha256": "423cc0cd9dd3488a3a13eaa251ba9e2bc0363804cbaae4167d410af8eceb31c7",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2027-01-02/423cc0cd9dd3488a3a13eaa251ba9e2bc0363804cbaae4167d410af8eceb31c7.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/us-citizen-arrested-viciously-assaulting-ice-officer-during-lawful-enforcement"
+}

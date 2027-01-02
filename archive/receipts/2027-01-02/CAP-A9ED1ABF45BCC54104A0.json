@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_97F733E0ABB15CD7",
+  "byte_length": 103852,
+  "candidate_path": "discovery_candidates/2027-01-02/CAND-A9ED1ABF45BCC54104A0.json",
+  "capture_id": "CAP-A9ED1ABF45BCC54104A0",
+  "capture_status": "captured",
+  "captured_at": "2027-01-02T12:21:20Z",
+  "content_sha256": "a9ed1abf45bcc54104a0aa876aaff758523d918898303360a7145baf3f5f24fe",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2027-01-02/a9ed1abf45bcc54104a0aa876aaff758523d918898303360a7145baf3f5f24fe.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/illegal-alien-charged-assault-ice-officers"
+}

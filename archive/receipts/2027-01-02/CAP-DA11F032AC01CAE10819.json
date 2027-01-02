@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_CBP_MEDIA_RELEASES_3D2BD458875FE401",
+  "byte_length": 115059,
+  "candidate_path": "discovery_candidates/2027-01-02/CAND-DA11F032AC01CAE10819.json",
+  "capture_id": "CAP-DA11F032AC01CAE10819",
+  "capture_status": "captured",
+  "captured_at": "2027-01-02T12:21:20Z",
+  "content_sha256": "da11f032ac01cae1081908d910890230dc27f6b0f8e5ee6e3c22a2feda08a998",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2027-01-02/da11f032ac01cae1081908d910890230dc27f6b0f8e5ee6e3c22a2feda08a998.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.cbp.gov/newsroom/local-media-release/us-border-patrol-agents-brave-severe-weather-treacherous-mountain"
+}

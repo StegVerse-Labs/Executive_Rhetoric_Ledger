@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_ICE_NEWSROOM_CD5D5AFDF522FBCD",
+  "byte_length": 104937,
+  "candidate_path": "discovery_candidates/2027-01-02/CAND-6129DAD8B6962363B1A1.json",
+  "capture_id": "CAP-6129DAD8B6962363B1A1",
+  "capture_status": "captured",
+  "captured_at": "2027-01-02T12:21:20Z",
+  "content_sha256": "6129dad8b6962363b1a1c70370bc3cf536d06d1f6f18a4427b4e3f40f447b1b4",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2027-01-02/6129dad8b6962363b1a1c70370bc3cf536d06d1f6f18a4427b4e3f40f447b1b4.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/ice-lodges-detainer-rideshare-driver-arrested-sexually-assaulting-autistic-woman"
+}

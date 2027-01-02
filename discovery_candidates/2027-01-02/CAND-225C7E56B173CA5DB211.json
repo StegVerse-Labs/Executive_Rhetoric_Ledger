@@ -1,0 +1,15 @@
+{
+  "automation_authority": {
+    "captured": true,
+    "promoted": false,
+    "proposed": true
+  },
+  "candidate_id": "CAND-225C7E56B173CA5DB211",
+  "candidate_status": "candidate-review-required",
+  "claimed_use": "discovery-candidate",
+  "content_sha256": "225c7e56b173ca5db2112ac944b05ef8ab5ece9eb391a46fce7e273cec89a7af",
+  "normalized_payload": null,
+  "review_notes": "Capture proves retained source content and provenance only; it does not establish truth or final ledger classification.",
+  "source_class": "official-government",
+  "source_uri": "https://www.ice.gov/news/releases/53-alleged-murderers-rapists-pedophiles-and-more-arrested-during-3-day-ice-operation"
+}

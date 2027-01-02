@@ -1,0 +1,378 @@
+{
+  "receipts": [
+    {
+      "automation_authority": {
+        "may_prepare": true,
+        "may_promote": false,
+        "may_record_decision": false
+      },
+      "decision_receipt_refs": [],
+      "decision_state": "awaiting-review",
+      "evidence_refs": [
+        "discovery_candidates/2027-01-02/CAND-02D19A6FFD4454301ECB.json"
+      ],
+      "promotion_state": "not-authorized",
+      "proposed_class": "rhetoric_record",
+      "receipt_id": "PROMO-3E93DA13CD56199A6B37",
+      "review_assignment_ref": "review_assignments/generated.json#REVIEW-CDEBA1C40CEC783B611A",
+      "subject_id": "CAND-02D19A6FFD4454301ECB"
+    },
+    {
+      "automation_authority": {
+        "may_prepare": true,
+        "may_promote": false,
+        "may_record_decision": false
+      },
+      "decision_receipt_refs": [],
+      "decision_state": "awaiting-review",
+      "evidence_refs": [
+        "discovery_candidates/2027-01-02/CAND-1152B6EFF359820A2394.json"
+      ],
+      "promotion_state": "not-authorized",
+      "proposed_class": "rhetoric_record",
+      "receipt_id": "PROMO-EA37DE768FCB6873A5DD",
+      "review_assignment_ref": "review_assignments/generated.json#REVIEW-0AB22F886D66DD547DDF",
+      "subject_id": "CAND-1152B6EFF359820A2394"
+    },
+    {
+      "automation_authority": {
+        "may_prepare": true,
+        "may_promote": false,
+        "may_record_decision": false
+      },
+      "decision_receipt_refs": [],
+      "decision_state": "awaiting-review",
+      "evidence_refs": [
+        "discovery_candidates/2027-01-02/CAND-156CFCCF8C2B79679B30.json"
+      ],
+      "promotion_state": "not-authorized",
+      "proposed_class": "rhetoric_record",
+      "receipt_id": "PROMO-F631A6F5398C7338A788",
+      "review_assignment_ref": "review_assignments/generated.json#REVIEW-3B80BE06609C419A1FDE",
+      "subject_id": "CAND-156CFCCF8C2B79679B30"
+    },
+    {
+      "automation_authority": {
+        "may_prepare": true,
+        "may_promote": false,
+        "may_record_decision": false
+      },
+      "decision_receipt_refs": [],
+      "decision_state": "awaiting-review",
+      "evidence_refs": [
+        "discovery_candidates/2027-01-02/CAND-15B0BAD7FC7EC9D59EAB.json"
+      ],
+      "promotion_state": "not-authorized",
+      "proposed_class": "rhetoric_record",
+      "receipt_id": "PROMO-C49C0DB844256E03419E",
+      "review_assignment_ref": "review_assignments/generated.json#REVIEW-5DA586AA09ADAEDEB8C1",
+      "subject_id": "CAND-15B0BAD7FC7EC9D59EAB"
+    },
+    {
+      "automation_authority": {
+        "may_prepare": true,
+        "may_promote": false,
+        "may_record_decision": false
+      },
+      "decision_receipt_refs": [],
+      "decision_state": "awaiting-review",
+      "evidence_refs": [
+        "discovery_candidates/2027-01-02/CAND-225C7E56B173CA5DB211.json"
+      ],
+      "promotion_state": "not-authorized",
+      "proposed_class": "rhetoric_record",
+      "receipt_id": "PROMO-024D74444CB8DF84628A",
+      "review_assignment_ref": "review_assignments/generated.json#REVIEW-FC46AF305D478631E713",
+      "subject_id": "CAND-225C7E56B173CA5DB211"
+    },
+    {
+      "automation_authority": {
+        "may_prepare": true,
+        "may_promote": false,
+        "may_record_decision": false
+      },
+      "decision_receipt_refs": [],
+      "decision_state": "awaiting-review",
+      "evidence_refs": [
+        "discovery_candidates/2027-01-02/CAND-423CC0CD9DD3488A3A13.json"
+      ],
+      "promotion_state": "not-authorized",
+      "proposed_class": "rhetoric_record",
+      "receipt_id": "PROMO-42629B64304EC5D57BD6",
+      "review_assignment_ref": "review_assignments/generated.json#REVIEW-909E2FD7AA45FB1568B7",
+      "subject_id": "CAND-423CC0CD9DD3488A3A13"
+    },
+    {
+      "automation_authority": {
+        "may_prepare": true,
+        "may_promote": false,
+        "may_record_decision": false
+      },
+      "decision_receipt_refs": [],
+      "decision_state": "awaiting-review",
+      "evidence_refs": [
+        "discovery_candidates/2027-01-02/CAND-6129DAD8B6962363B1A1.json"
+      ],
+      "promotion_state": "not-authorized",
+      "proposed_class": "rhetoric_record",
+      "receipt_id": "PROMO-B5F47800E8429D3B8EF7",
+      "review_assignment_ref": "review_assignments/generated.json#REVIEW-2AE684588DD87DC55B06",
+      "subject_id": "CAND-6129DAD8B6962363B1A1"
+    },
+    {
+      "automation_authority": {
+        "may_prepare": true,
+        "may_promote": false,
+        "may_record_decision": false
+      },
+      "decision_receipt_refs": [],
+      "decision_state": "awaiting-review",
+      "evidence_refs": [
+        "discovery_candidates/2027-01-02/CAND-67B28D11EC2F16CFAE93.json"
+      ],
+      "promotion_state": "not-authorized",
+      "proposed_class": "rhetoric_record",
+      "receipt_id": "PROMO-6D4D2A1545CC56B670BE",
+      "review_assignment_ref": "review_assignments/generated.json#REVIEW-5754BD1C4C4635956E0E",
+      "subject_id": "CAND-67B28D11EC2F16CFAE93"
+    },
+    {
+      "automation_authority": {
+        "may_prepare": true,
+        "may_promote": false,
+        "may_record_decision": false
+      },
+      "decision_receipt_refs": [],
+      "decision_state": "awaiting-review",
+      "evidence_refs": [
+        "discovery_candidates/2027-01-02/CAND-6CCE1F3179C20F7C876C.json"
+      ],
+      "promotion_state": "not-authorized",
+      "proposed_class": "rhetoric_record",
+      "receipt_id": "PROMO-0520518366284AEB7498",
+      "review_assignment_ref": "review_assignments/generated.json#REVIEW-42F14DEA4213E671DF3D",
+      "subject_id": "CAND-6CCE1F3179C20F7C876C"
+    },
+    {
+      "automation_authority": {
+        "may_prepare": true,
+        "may_promote": false,
+        "may_record_decision": false
+      },
+      "decision_receipt_refs": [],
+      "decision_state": "awaiting-review",
+      "evidence_refs": [
+        "discovery_candidates/2027-01-02/CAND-7FD4319D28AF7F736AF9.json"
+      ],
+      "promotion_state": "not-authorized",
+      "proposed_class": "rhetoric_record",
+      "receipt_id": "PROMO-4FD19AEAC5A6C312EBC3",
+      "review_assignment_ref": "review_assignments/generated.json#REVIEW-18B2E80118A8FEF7FF1E",
+      "subject_id": "CAND-7FD4319D28AF7F736AF9"
+    },
+    {
+      "automation_authority": {
+        "may_prepare": true,
+        "may_promote": false,
+        "may_record_decision": false
+      },
+      "decision_receipt_refs": [],
+      "decision_state": "awaiting-review",
+      "evidence_refs": [
+        "discovery_candidates/2027-01-02/CAND-849AD2521E74BEE11E45.json"
+      ],
+      "promotion_state": "not-authorized",
+      "proposed_class": "rhetoric_record",
+      "receipt_id": "PROMO-7AEC0CABD1F14ACD7FA0",
+      "review_assignment_ref": "review_assignments/generated.json#REVIEW-2BCCE5BE2D21B92DEA3C",
+      "subject_id": "CAND-849AD2521E74BEE11E45"
+    },
+    {
+      "automation_authority": {
+        "may_prepare": true,
+        "may_promote": false,
+        "may_record_decision": false
+      },
+      "decision_receipt_refs": [],
+      "decision_state": "awaiting-review",
+      "evidence_refs": [
+        "discovery_candidates/2027-01-02/CAND-A9ED1ABF45BCC54104A0.json"
+      ],
+      "promotion_state": "not-authorized",
+      "proposed_class": "rhetoric_record",
+      "receipt_id": "PROMO-60B10D225BC87B4A4138",
+      "review_assignment_ref": "review_assignments/generated.json#REVIEW-E2B7409FF7725F1725CA",
+      "subject_id": "CAND-A9ED1ABF45BCC54104A0"
+    },
+    {
+      "automation_authority": {
+        "may_prepare": true,
+        "may_promote": false,
+        "may_record_decision": false
+      },
+      "decision_receipt_refs": [],
+      "decision_state": "awaiting-review",
+      "evidence_refs": [
+        "discovery_candidates/2027-01-02/CAND-B0759C7AA520A5FCD1CE.json"
+      ],
+      "promotion_state": "not-authorized",
+      "proposed_class": "rhetoric_record",
+      "receipt_id": "PROMO-11C8EA0B8834132163EA",
+      "review_assignment_ref": "review_assignments/generated.json#REVIEW-9C913B9D65061D289A57",
+      "subject_id": "CAND-B0759C7AA520A5FCD1CE"
+    },
+    {
+      "automation_authority": {
+        "may_prepare": true,
+        "may_promote": false,
+        "may_record_decision": false
+      },
+      "decision_receipt_refs": [],
+      "decision_state": "awaiting-review",
+      "evidence_refs": [
+        "discovery_candidates/2027-01-02/CAND-BC6AA9647F5ABA99518B.json"
+      ],
+      "promotion_state": "not-authorized",
+      "proposed_class": "rhetoric_record",
+      "receipt_id": "PROMO-BCA7ED8533564BFB8659",
+      "review_assignment_ref": "review_assignments/generated.json#REVIEW-1D8602C73512753069FD",
+      "subject_id": "CAND-BC6AA9647F5ABA99518B"
+    },
+    {
+      "automation_authority": {
+        "may_prepare": true,
+        "may_promote": false,
+        "may_record_decision": false
+      },
+      "decision_receipt_refs": [],
+      "decision_state": "awaiting-review",
+      "evidence_refs": [
+        "discovery_candidates/2027-01-02/CAND-C7614528880ECA8FE05A.json"
+      ],
+      "promotion_state": "not-authorized",
+      "proposed_class": "rhetoric_record",
+      "receipt_id": "PROMO-1B5FAF8DC0ACF138CA2C",
+      "review_assignment_ref": "review_assignments/generated.json#REVIEW-98EA335738DD3590EB07",
+      "subject_id": "CAND-C7614528880ECA8FE05A"
+    },
+    {
+      "automation_authority": {
+        "may_prepare": true,
+        "may_promote": false,
+        "may_record_decision": false
+      },
+      "decision_receipt_refs": [],
+      "decision_state": "awaiting-review",
+      "evidence_refs": [
+        "discovery_candidates/2027-01-02/CAND-C9C36080EEF6691A9C37.json"
+      ],
+      "promotion_state": "not-authorized",
+      "proposed_class": "rhetoric_record",
+      "receipt_id": "PROMO-9097EB604922FEB9D09E",
+      "review_assignment_ref": "review_assignments/generated.json#REVIEW-EFF19D490413AF059501",
+      "subject_id": "CAND-C9C36080EEF6691A9C37"
+    },
+    {
+      "automation_authority": {
+        "may_prepare": true,
+        "may_promote": false,
+        "may_record_decision": false
+      },
+      "decision_receipt_refs": [],
+      "decision_state": "awaiting-review",
+      "evidence_refs": [
+        "discovery_candidates/2027-01-02/CAND-DA11F032AC01CAE10819.json"
+      ],
+      "promotion_state": "not-authorized",
+      "proposed_class": "rhetoric_record",
+      "receipt_id": "PROMO-BE6FADEDAF795509374A",
+      "review_assignment_ref": "review_assignments/generated.json#REVIEW-B3F3481F2FB0405CBA75",
+      "subject_id": "CAND-DA11F032AC01CAE10819"
+    },
+    {
+      "automation_authority": {
+        "may_prepare": true,
+        "may_promote": false,
+        "may_record_decision": false
+      },
+      "decision_receipt_refs": [],
+      "decision_state": "awaiting-review",
+      "evidence_refs": [
+        "discovery_candidates/2027-01-02/CAND-DB9F115F0ACC248879A6.json"
+      ],
+      "promotion_state": "not-authorized",
+      "proposed_class": "rhetoric_record",
+      "receipt_id": "PROMO-AAFC99D89D8673FD8393",
+      "review_assignment_ref": "review_assignments/generated.json#REVIEW-82B0A164B3DD174E90B0",
+      "subject_id": "CAND-DB9F115F0ACC248879A6"
+    },
+    {
+      "automation_authority": {
+        "may_prepare": true,
+        "may_promote": false,
+        "may_record_decision": false
+      },
+      "decision_receipt_refs": [],
+      "decision_state": "awaiting-review",
+      "evidence_refs": [
+        "discovery_candidates/2027-01-02/CAND-EB8035C0E7C506EC5A35.json"
+      ],
+      "promotion_state": "not-authorized",
+      "proposed_class": "rhetoric_record",
+      "receipt_id": "PROMO-BF34E74EB1934BE7FBDB",
+      "review_assignment_ref": "review_assignments/generated.json#REVIEW-D2D9FD2A7B1FD3DAEB37",
+      "subject_id": "CAND-EB8035C0E7C506EC5A35"
+    },
+    {
+      "automation_authority": {
+        "may_prepare": true,
+        "may_promote": false,
+        "may_record_decision": false
+      },
+      "decision_receipt_refs": [],
+      "decision_state": "awaiting-review",
+      "evidence_refs": [
+        "discovery_candidates/2027-01-02/CAND-EE4EDCAF1F62232BD455.json"
+      ],
+      "promotion_state": "not-authorized",
+      "proposed_class": "rhetoric_record",
+      "receipt_id": "PROMO-C604C158E93C02716C77",
+      "review_assignment_ref": "review_assignments/generated.json#REVIEW-D1A27C92F1B982F27502",
+      "subject_id": "CAND-EE4EDCAF1F62232BD455"
+    },
+    {
+      "automation_authority": {
+        "may_prepare": true,
+        "may_promote": false,
+        "may_record_decision": false
+      },
+      "decision_receipt_refs": [],
+      "decision_state": "awaiting-review",
+      "evidence_refs": [
+        "discovery_candidates/2027-01-02/CAND-FB5C2EE360016E45B5D5.json"
+      ],
+      "promotion_state": "not-authorized",
+      "proposed_class": "rhetoric_record",
+      "receipt_id": "PROMO-6198E8EC811EE789B292",
+      "review_assignment_ref": "review_assignments/generated.json#REVIEW-EA0C5CC3FD099AC7CBCB",
+      "subject_id": "CAND-FB5C2EE360016E45B5D5"
+    },
+    {
+      "automation_authority": {
+        "may_prepare": true,
+        "may_promote": false,
+        "may_record_decision": false
+      },
+      "decision_receipt_refs": [],
+      "decision_state": "awaiting-review",
+      "evidence_refs": [
+        "discovery_candidates/ruben-ray-martinez/latest.json"
+      ],
+      "promotion_state": "not-authorized",
+      "proposed_class": "rhetoric_record",
+      "receipt_id": "PROMO-5F21B78670DD8647B31B",
+      "review_assignment_ref": "review_assignments/generated.json#REVIEW-74429FE61AC467F7C597",
+      "subject_id": "discovery_candidates/ruben-ray-martinez/latest.json"
+    }
+  ]
+}

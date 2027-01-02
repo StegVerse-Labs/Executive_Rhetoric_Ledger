@@ -1,0 +1,14 @@
+{
+  "adapter_id": "DISCOVERED_CBP_MEDIA_RELEASES_F8FE8FD04D2AEFD3",
+  "byte_length": 115782,
+  "candidate_path": "discovery_candidates/2027-01-02/CAND-67B28D11EC2F16CFAE93.json",
+  "capture_id": "CAP-67B28D11EC2F16CFAE93",
+  "capture_status": "captured",
+  "captured_at": "2027-01-02T12:21:20Z",
+  "content_sha256": "67b28d11ec2f16cfae93f01a05ae7845fb37b1cdf8f0e09f8b83f52c61988e8a",
+  "content_type": "text/html",
+  "raw_archive_path": "archive/captures/2027-01-02/67b28d11ec2f16cfae93f01a05ae7845fb37b1cdf8f0e09f8b83f52c61988e8a.html",
+  "review_status": "candidate-review-required",
+  "source_class": "official-government",
+  "source_uri": "https://www.cbp.gov/newsroom/local-media-release/san-diego-sector-border-patrol-agents-seize-over-23-pounds-heroin"
+}
